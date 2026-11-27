@@ -1,6 +1,6 @@
 # Manuscript figures rebuilt from the study data
 
-The [source comparison](source_figure_comparison.json) checks every plotted field and compares each rebuilt PDF with the released file, extracted text and pixels at 144 dpi. The separate [baseline check](baseline_comparison.tsv) rendered all seven figures from archived plotting inputs.
+The [source comparison](source_figure_comparison.json) checks every plotted field and compares each rebuilt PDF with the released file, extracted text and pixels at 144 dpi. The separate [baseline check](baseline_comparison.tsv) rendered all seven figures from archived plotting inputs. Figures 5 to 7 and the graphical abstract were added with Part C and are drawn from [its tables](../part_c/); this comparison covers the seven earlier figures.
 
 | Figure | Evidence from the rerun |
 | --- | --- |

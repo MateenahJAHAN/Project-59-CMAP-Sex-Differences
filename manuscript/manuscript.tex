@@ -159,9 +159,28 @@ panel-level tests detected no association with Y expression or XIST. The
 pooled Y estimate remained compatible with a difference whose magnitude
 exceeded the 20\% margin, the XIST vehicle control raised a calibration
 concern, and post hoc simulations showed low sensitivity. The
-drug-response analysis is inconclusive. Measured expression and recorded
-donor sex describe different properties of a cell line and should be
-reported separately.
+drug-response analysis is inconclusive.
+
+In post hoc analyses, we also applied a published rule for calling Y
+loss in single cells to the Tahoe-100M vehicle cells. It called a median
+of 31\% of the cells of lines that express Y genes Y-negative. In the
+deepest cells of 9 of these lines, the median share rose from 2\% to
+78\% when their counts were thinned. Between lines, the only replicated
+expression differences outside the Y chromosome were lower expression of
+pseudoautosomal and other X-linked genes, the pattern expected if those
+lines had lost one copy of these genes; copy number was not measured. In
+A549, cells in which none of the 8 Y genes was detected had about
+5.5-fold lower expression of other Y genes, consistent with a
+subpopulation with lower Y expression in that culture; with the
+karyotype of its seed stock, this suggests loss of the Y chromosome.
+Measured expression and recorded donor sex describe different properties
+of a
+cell line and should be reported separately.
+
+\section*{Graphical abstract}\label{graphical-abstract}
+\addcontentsline{toc}{section}{Graphical abstract}
+
+\noindent\includegraphics[width=1\linewidth,alt={Graphical abstract in four blocks. Data: vehicle cells from Tahoe-100M (2,205,786 cells, 50 lines), EmeraldBay (100,253 cells, 52 lines) and sci-Plex (23,570 cells, 3 lines), bulk RNA-seq and STR typing of other cultures, and LINCS2020 drug response for 41 lines and 114 compounds. Measurement: XIST against the Y score for the 50 Tahoe-100M lines, marked by donor label, with the cut-offs that define the patterns Y only, XIST only and neither. Findings: 27 of 49 labelled lines lack the pattern usually associated with their donor label; 47 of 49 patterns agree with bulk RNA-seq of other cultures; no association with drug response was detected and that analysis is inconclusive; per-cell calls of Y loss follow depth, with a median of 31 percent of cells called Y-negative in lines that express Y; 12 genes differ between lines with and without Y expression, all pseudoautosomal; in A549, cells with none of the 8 marker Y genes detected have about 5.5-fold lower expression of other Y genes. Resource: an expression-state table of 1,123 cell lines and 1,694 records, with code, plans and a source-data replay in the public repository.}]{figures/graphical_abstract.pdf}
 
 \section{Introduction}\label{introduction}
 
@@ -187,7 +206,9 @@ Cancer cells can also lose or destabilize the inactive X chromosome
 documented these discrepancies and examined associations between
 measured chromosome expression and gene essentiality (Shah, McCormack
 and Bradbury 2014; Flynn, Chang and Altman 2021; Shohat, Vol and Shifman
-2022; Plaisier et al.~2025, preprint).
+2022; Plaisier et al.~2025, preprint). Single-cell studies of tumours
+call Y loss cell by cell (Chen et al.~2025; Fan et al.~2026), and one
+atlas lists the genes that differ with it (Fan et al.~2026).
 
 We classify Y-gene and XIST expression in vehicle cells from Tahoe-100M,
 EmeraldBay, Tahoe Therapeutics' second atlas of 52 cell lines (Table S2;
@@ -201,6 +222,10 @@ expression calls from external RNA-seq. Earlier exploratory analyses of
 these data are described in Note S19. Throughout, donor sex refers to
 the recorded attribute, and marker patterns refer to measured expression
 (Heidari et al.~2016; Boulicault et al.~2025).
+After these analyses were complete, we used the same cells and lines to
+test a published per-cell call of Y loss and to compare gene expression
+by Y or XIST status between lines, and by Y status between the cells of
+a line (Part C).
 
 \begin{figure}
 \centering
@@ -288,7 +313,8 @@ assays}\label{agreement-across-cultures-and-assays}
 The label-independent expression patterns agreed with external bulk
 RNA-seq of other cultures for 47 of 49 lines (Figure 3A; Table 2). The
 two different patterns were COLO 205, near the Y cut-off, and the
-low-confidence NCI-H596, called from 345 cells (Note S9). State names agreed for 46 of 49 lines. Both cultures of A498
+low-confidence NCI-H596, called from 345 cells (Note S9). State names
+agreed for 46 of 49 lines. Both cultures of A498
 expressed XIST alone. Tahoe calls this pattern discordant in a male-labelled
 line. The bulk RNA-seq rule calls the same pattern XX-like regardless of donor label.
 
@@ -388,10 +414,12 @@ calls from Tahoe-100M, EmeraldBay and sci-Plex and bulk RNA-seq calls
 for lines screened in LINCS2020, GDSC2 or PRISM. The 140 LINCS2020 names
 with external RNA-seq contribute 139 rows after two names for NCI-H1975
 are merged. Of 128 donor-labelled LINCS2020 lines with a resolved RNA-seq
-state, 61 were classified as Y-lost, XIST-lost or discordant (Note S10). Across the broader annotation comparison, the CMap and
+state, 61 were classified as Y-lost, XIST-lost or discordant (Note S10).
+Across the broader annotation comparison, the CMap and
 Cellosaurus labels agreed for all 141 named lines checked. The
 correlation between inferred L1000 and CCLE Y scores used the 124 lines
-with both scores (Spearman 0.21; Note S1). Among GDSC2 and PRISM lines with RNA measurements,
+with both scores (Spearman 0.21; Note S1). Among GDSC2 and PRISM lines
+with RNA measurements,
 Y expression was low in 272 of 579 male-labelled lines and XIST was low
 in 125 of 300 female-labelled lines (Note S10).
 
@@ -406,7 +434,8 @@ and could be doublets or misassigned cells (Figure S1; Note S11).
 A549 and SW48 had more marker-negative cells than expected under a
 homogeneous model. The estimators were not specific enough to establish
 distinct subpopulations, and their outputs differed across cultures
-(Figure S2; Notes S12 and S13).
+(Figure S2; Notes S12 and S13). Part C examines A549 again with other
+Y genes and an autosomal control.
 
 \subsection{Part B: drug response by measured expression
 pattern}\label{part-b-drug-response-by-measured-expression-pattern}
@@ -586,6 +615,243 @@ XIST (Note S18; Table S14). Subtracting a line's level-5 vehicle
 response can add a shared component to every compound, which complicates
 the interpretation.
 
+\subsection{Part C: calls for single cells, and expression by Y
+status (post hoc)}\label{part-c-calls-for-single-cells-and-expression-by-y-status}
+
+\subsubsection{Per-cell calls of Y loss and sequencing
+depth}\label{per-cell-calls-of-y-loss-follow-sequencing-depth}
+
+XYcellAtlas, a single-cell atlas of tumours, reports for each cell type
+the share of cells called as having lost the Y chromosome (Fan et
+al.~2026). The
+calls rest on the Y transcripts detected in one cell. The Tahoe-100M
+vehicle cells allow a direct check, because each cell was assigned to a
+line by genotype and Part A gives each line a Y call, which agreed with
+AMELY in its STR profile for 48 of the 50 lines. We applied the
+published rule to the 2,205,786 vehicle
+cells: a per-cell score summed over the Y genes, a threshold at the
+valley of its kernel density, and a random forest trained on the
+resulting labels (Methods; Note S20).
+
+The valley fell in the gap between cells with no Y UMI and cells with
+one (Figure 5A). The rule therefore called a cell Y-negative when no UMI
+of the 8 Y genes was detected; the threshold and the rule ``no Y UMI''
+called 205 of the 2,205,786 cells differently. The random forest
+reproduced its training labels in held-out cells (accuracy 0.999994).
+This accuracy measures agreement with the threshold labels rather than
+with the Y status of the cells.
+
+In the 15 Y-present lines, which have a high Y score and AMELY in their
+STR profile (Methods), a median of 31\% of cells were called Y-negative
+(range 18\% to 43\%), and the share differed between the 14 plates
+(Figure 5C). In the 28 Y-absent lines, with a low Y score and no AMELY,
+a median of 3.6\% of cells were called Y-positive (range 2.4\% to
+4.8\%). The score separated cells of the two groups of lines with an
+area under the receiver operating characteristic (ROC) curve (AUC) of
+0.84 (95\% interval from
+resampling lines, 0.81 to 0.86). The AUC rose from 0.72 for cells with
+fewer than 1,000 UMIs to 0.96 for cells with at least 8,000 (Figure 5B;
+Table S15).
+
+In 9 Y-present lines, a median of 2\% of the cells with at least 8,000
+UMIs were called Y-negative. After those cells were thinned to 4,000,
+2,000, 1,000 and 500 UMIs, the median share was 17\%, 39\%, 62\% and
+78\% (Figure 5D; Table S16).
+
+Over lines, the share of cells called Y-negative separated the 18 lines
+with AMELY in their STR profile from the 32 without it with an AUC of
+0.97 (Note S20). Agreement at the level of lines therefore does not show
+that the calls for single cells are correct.
+
+A549 had been reported apart from the reference lines before the
+analysis because of its karyotype (Note S12). We compared the share of
+cells with no Y UMI with the same share for 200 sets of 8 autosomal
+genes matched to the Y genes in expression. For NCI-H460 and LoVo, the
+Y share lay within the range of the 200 sets at every depth. For A549 it
+exceeded all 200 sets (52\% against a median of 39\%), and among cells
+with at least 8,000 UMIs it was 19\% against 0.7\% (Figure 5E; Table
+S17). Y expression therefore varied more between A549 cells than the
+expression of the control genes did. Matched mean expression does not
+guarantee matched variation between cells, so the excess does not by
+itself show loss of the Y chromosome.
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={Figure 5. Per-cell calls of Y loss in Tahoe-100M vehicle cells of known line. (A) Density of the per-cell score in 422,176 training cells from 15 Y-present lines, on a logarithmic axis; the dashed line marks the valley threshold (0.59), which separates cells with no Y UMI from all others except 205 cells with one Y UMI and more than 12,374 UMIs. (B) ROC curves of the score for cells of the 15 Y-present against the 28 Y-absent lines, by UMIs per cell; the area under the curve rises from 0.72 below 1,000 UMIs to 0.96 at 8,000 or more, and is 0.84 over all cells. (C) Share of vehicle cells called Y-negative in each of the 50 lines: dots give all cells of a line and bars the range over plates with at least 50 cells of the line. Y-present lines have a median of 0.31 (0.18 to 0.43) and Y-absent lines 0.96 (0.95 to 0.98). (D) Cells with at least 8,000 UMIs, thinned to fewer UMIs, in 9 Y-present lines; the median share called Y-negative rises from 0.02 to 0.78 at 500 UMIs. (E) Share of cells with no UMI of the 8 Y genes (blue) and of 200 expression-matched sets of 8 autosomal genes (grey: median and 5th to 95th percentile), by depth, in NCI-H460, LoVo and A549. Only in A549 does the Y share exceed the control sets.}]{figures/fig5_percell.pdf}
+\caption{\textbf{Figure 5. Per-cell calls of Y loss in Tahoe-100M
+vehicle cells of known line.} (\textbf{A}) Density of the per-cell
+score in 422,176 training cells from 15 Y-present lines, on a
+logarithmic axis. The dashed line marks the valley threshold (0.59),
+which separates cells with no Y UMI from all others except 205 cells
+with one Y UMI and more than 12,374 UMIs. (\textbf{B}) ROC
+curves of the score for cells of the 15 Y-present against the 28
+Y-absent lines, by UMIs per cell, with the area under each curve.
+(\textbf{C}) Share of vehicle cells called Y-negative in each of the 50
+lines. Dots give all cells of a line and bars the range over the plates
+with at least 50 cells of the line (14 plates for 48 lines, 6 for
+NCI-H2122, and none for NCI-H596, which has no bar). Lines are grouped
+by
+their Y status from Part A and STR typing (Methods); A549 and the 6
+lines outside both reference sets are grey. (\textbf{D}) Cells
+with at least 8,000 UMIs from 9 Y-present lines, thinned to fewer UMIs:
+share called Y-negative for each line (blue) and the median (black).
+(\textbf{E}) Share of cells with no UMI of the 8 Y genes (blue) and of
+200 sets of 8 autosomal genes of matched expression (grey: median, with
+the 5th to 95th percentile shaded), by UMIs per cell, in NCI-H460, LoVo
+and A549.}
+\end{figure}
+
+\subsubsection{Genes that differ between lines by Y or XIST
+expression}\label{genes-that-differ-between-lines-by-y-or-xist-expression}
+
+Single-cell studies of Y loss report genes that differ between cells
+with and without Y expression (Fan et al.~2026), in some studies more
+than a hundred of them autosomal (Dumanski et al.~2021; Vermeulen et
+al.~2022). Part A gives each cell line a Y call from bulk RNA-seq, which
+agreed
+with AMELY status for 714 of 734 CCLE lines (Note S14), so we asked the
+question between lines. Among male-labelled lines in CCLE, we
+compared the 169 without Y expression with the 180 with it, within
+tissue, for 14,488 autosomal and X-linked genes (Methods; Note S21). The
+Tahoe-100M lines were left out of this comparison and used as a third
+set.
+
+Twelve genes differed at q \textless{} 0.05. All 12 lie in
+pseudoautosomal region 1 (PAR1), which X and Y share, and all were lower
+in the lines without Y expression, by 0.32 to 0.92 log2 units (Figure
+6A; Table S18). Eleven of the 12 were replicated in 147 other
+male-labelled lines from Cell Model Passports (Figure 6B), where
+permuted labels gave 0.2 replicated genes on average, and all 12 had the
+same sign in the Tahoe-100M vehicle cells. No autosomal gene reached q
+\textless{} 0.05 (smallest q 0.054), and no autosomal or X-linked gene
+differed twofold, the size XYcellAtlas required of a differential gene.
+Y genes
+outside the marker set were lower as well (PRKY, TXLNGY and TMSB4Y). The
+X gametologs of the Y marker genes did not differ as a group (mean
+difference 0.04 log2 units; permutation p = 0.21), although RPS4X, ZFX
+and EIF1AX were nominally higher. With ploidy in the model, all 12 genes
+kept their sign and more than half their size. A study of cancer cell
+lines reported 132 genes whose expression
+differed with the presence of the Y chromosome, 9 of them in PAR1 and 93
+autosomal (Shohat, Vol and Shifman 2022). The PAR1 result here agrees
+with that report; no autosomal gene reached q \textless{} 0.05 here,
+where
+lines were compared within tissue.
+
+The same analysis for XIST, among female-labelled lines (83 without XIST
+expression against 101 with it), gave 26 genes at q \textless{} 0.05,
+all lower in the lines without XIST. Ten lie in PAR1 and 10 elsewhere on
+X, among them KDM5C, KDM6A, DDX3X, ZFX, EIF1AX, RPS4X and JPX; of the 6
+autosomal genes, 4 are pseudogenes of RPS4X (Figure 6C; Table S19). Ten
+of the 26 were replicated in 62 other female-labelled lines, 5 in PAR1
+and 5 elsewhere on X.
+
+These differences are those expected if the lines had lost one copy of
+these genes. PAR1 genes are expressed from both sex chromosomes
+(Tukiainen et al.~2017),
+so a line that has lost the Y loses the expression that came from it,
+and KDM5C, KDM6A and DDX3X are among the X-linked genes expressed from
+both X chromosomes in female cells (Dunford et al.~2017). The pattern is
+consistent with loss of the Y chromosome, or of the inactive X, in many
+of the lines with low Y or XIST expression, which the marker scores
+alone cannot show. The
+comparisons are associations between lines: lines without Y expression
+also had a higher ploidy (mean 2.95 against 2.68).
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={Figure 6. Genes that differ between cell lines by Y or XIST expression. (A) Male-labelled CCLE lines without Y expression (169) against lines with it (180), within tissue: difference in log2 expression and minus log10 p for 14,488 autosomal and X-linked genes. The 12 genes at q below 0.05 all lie in pseudoautosomal region 1 and are all lower without Y expression. (B) The same genes in 147 other male-labelled lines: difference in the discovery lines against difference in the other lines; 11 of 12 are replicated. (C) Female-labelled CCLE lines without XIST expression (83) against lines with it (101), for 14,521 genes. The 26 genes at q below 0.05 are all lower without XIST: 10 in pseudoautosomal region 1, 10 elsewhere on X, including KDM5C, JPX and RPS4X, which are labelled, and 6 autosomal.}]{figures/fig6_genes.pdf}
+\caption{\textbf{Figure 6. Genes that differ between cell lines by Y or
+XIST expression.} (\textbf{A}) Male-labelled CCLE lines without Y
+expression (169) against lines with it (180), within tissue: difference
+in log2 expression (negative: lower without Y expression) and −log10 p
+for 14,488 autosomal and X-linked genes. The dashed line
+marks q = 0.05. (\textbf{B}) Difference in the discovery lines against
+the difference in 147 other male-labelled lines from Cell Model
+Passports, for the genes tested in both. A gene is replicated if it has
+the same sign and p \textless{} 0.05 in the other lines; the two
+datasets use different expression units (RPKM and TPM), so the sizes
+are not comparable. (\textbf{C}) As A, for female-labelled lines without XIST
+expression (83) against lines with it (101), 14,521 genes. Colours and
+shapes mark the genes at q \textless{} 0.05 by position: pseudoautosomal
+region 1, elsewhere on X, or autosomal.}
+\end{figure}
+
+\subsubsection{Cells without a Y UMI inside one
+line}\label{cells-without-a-y-read-inside-one-line}
+
+XYcellAtlas also lists genes that differ between cells called Y-negative
+and Y-positive within a cell type (Fan et al.~2026). We ran that
+comparison inside three lines: A549, whose share of cells without a Y
+UMI exceeded that for matched autosomal genes (Figure 5E), and NCI-H460
+and LoVo, where it did not. Cells with at least 2,000 UMIs were matched
+on depth within plate,
+and plates served as replicates (Methods; Note S22).
+
+In A549, the Y genes that were not used to form the groups (4 genes at 3
+loci) had a mean log2 ratio of −2.45 in the cells without a Y UMI over
+the cells with one, about 5.5-fold lower expression (95\% interval from
+resampling plates −2.67 to −2.24). In LoVo and NCI-H460 the mean was
+−0.16 and −0.19; in LoVo it lay below the range of its 20 control
+groupings in every random draw (Figure 7A; Table S20; Note S22).
+Small differences of this size, as in LoVo and NCI-H460, are expected if
+Y expression varies between the cells of a line. When the groups were
+formed instead on 20 sets of 8
+autosomal genes of matched expression, the same Y genes differed by
+between −0.20 and 0.24 in A549. The A549 value met the three conditions
+fixed in the plan (Methods) and was more than ten times the mean in
+either control line.
+
+In a comparison added after the planned analysis, we examined PAR1
+genes, which have a copy on X and on Y, so a cell that has lost the Y
+chromosome loses the expression that came from the Y copy. All 18 PAR1
+genes tested in A549 were lower in the cells without a Y UMI (mean log2
+ratio −0.61), and 9 reached q \textless{} 0.05. In LoVo and NCI-H460 the
+means were 0.00 and −0.01 and no PAR1 gene reached q \textless{} 0.05
+(Figure 7B).
+
+In A549, 256 autosomal and X-linked genes reached q \textless{} 0.05,
+and in LoVo 98, although LoVo's share of cells without a Y UMI matched
+that for matched autosomal genes (Figure 5E). The groupings on matched
+autosomal gene sets gave 0 to 1,207 such genes (median 6) in A549, with
+about half as many cells per group as the grouping on the Y genes, and 0
+to 343 (median 71) in NCI-H460, where the grouping on the Y genes gave
+none (Figure 7C). Selecting cells on the absence of UMIs from a few
+autosomal genes can therefore give lists of this size without any loss
+of Y. Cells without a Y UMI were also slightly less often in G1 than
+cells with one, in all three lines (Note S22). In A549, 116 of the 256
+genes were called neither in a control
+grouping nor in a control line; Table S21 lists the 19 of the 256 that
+differed by more than 1 log2 unit (Note S22).
+
+Taken with the excess of cells without a Y UMI (Figure 5E) and the
+karyotype of the A549 seed stock (Note S12), these results are
+consistent with a subpopulation in the A549 culture that has lost the Y
+chromosome. Whether the other genes called different belong to that
+subpopulation is not shown: 140 of the 256 were also called in a control
+line or a control grouping. These measurements of RNA do not show which
+cells lack a Y chromosome or how many do.
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={Figure 7. Cells with and without a Y UMI inside one cell line. Vehicle cells with at least 2,000 UMIs, matched on depth within plate; the value is the log2 ratio of expression in cells without a Y UMI over cells with one, averaged over plates. (A) Y genes that were not used to form the groups. In A549 their mean is -2.45 (95 percent interval -2.67 to -2.24); in LoVo and NCI-H460 it is -0.16 and -0.19. Grey dots give the same mean when the groups are formed on 20 expression-matched sets of 8 autosomal genes. (B) Genes of pseudoautosomal region 1. All 18 tested in A549 are lower, by a mean of 0.61; in the two other lines they scatter around zero. Grey bars give the 1st to 99th percentile of the other tested autosomal and X-linked genes. (C) Number of autosomal and X-linked genes at q below 0.05 for the grouping on the Y genes (256 in A549, 98 in LoVo, 0 in NCI-H460) and for the 20 control groupings, which range from 0 to more than 1,000.}]{figures/fig7_within_line.pdf}
+\caption{\textbf{Figure 7. Cells with and without a Y UMI inside one
+cell line.} Vehicle cells with at least 2,000 UMIs, matched on depth
+within plate. Values are log2 ratios of expression in cells without a Y
+UMI over cells with one, averaged over plates. (\textbf{A}) Y genes that
+were not used to form the groups: each gene (blue), and their mean with
+a 95\% interval from resampling plates (black). Grey dots give the same
+mean when the groups are formed on 20 expression-matched sets of 8
+autosomal genes. (\textbf{B}) Genes of pseudoautosomal region 1, which
+have a copy on X and on Y: each gene (blue) and their mean (black). Grey
+bars span the 1st to 99th percentile of the other tested autosomal and
+X-linked genes. (\textbf{C}) Number of autosomal and X-linked genes at q
+\textless{}
+0.05 for the grouping on the Y genes (blue) and for the 20 control
+groupings (grey), on an axis that is linear up to 10 and logarithmic
+above.}
+\end{figure}
+
 \section{Discussion}\label{discussion}
 
 \subsection{Measured expression and donor
@@ -615,6 +881,45 @@ The Y estimate was sensitive to response scale. The XIST vehicle result
 and conflicting exploratory analyses make the isolated threshold
 crossing difficult to interpret. Together, these findings leave the
 drug-response question open.
+
+\subsection{Calls for single cells}\label{calls-for-single-cells}
+
+In LoVo and NCI-H460, two of the three Y-present lines where it could be
+tested, cells without a Y UMI, which the published rule calls
+Y-negative, were as frequent as cells without a UMI of
+expression-matched autosomal genes, as the sampling of counts predicts
+(Svensson 2020; Sarkar and Stephens 2021). In A549, the third, they were
+more frequent. Studies that call Y loss in single cells have recognized
+the
+problem.
+Some set a minimum depth (Thompson et al.~2019; Dumanski et al.~2021;
+Vermeulen et al.~2022), one trained a classifier on cells of male and
+female donors (Chen et al.~2025), and some report that the cells they
+called were not of lower depth or quality (Qi et al.~2023; Wilson et
+al.~2024; Chen et al.~2025).
+Cells of known line allow a direct test, and our results suggest three
+checks for such calls: the share of calls by depth, the same share for
+expression-matched autosomal genes, and validation on cells whose
+status is known. Agreement over lines or samples is not enough, because
+it stayed high here (AUC 0.97) while the calls for single cells followed
+depth.
+
+Between lines, the replicated differences outside the Y chromosome were
+confined to pseudoautosomal and X-linked genes, the pattern expected
+from the loss
+of one copy. In uveal melanoma, nearly all genes that differed with Y
+loss also lay on the Y chromosome or in the pseudoautosomal regions (Qi
+et al.~2023). Within a line, groupings on the absence of UMIs of matched
+autosomal genes gave from none to more than a thousand genes at q
+\textless{} 0.05, so a list of genes that differ between cells called
+Y-negative and Y-positive should be compared with such a control before
+it is interpreted. In A549, the other Y genes and the PAR1 genes were
+both lower in the cells without a Y UMI, the pattern expected of a
+subpopulation that has lost the chromosome. Both sets of genes are
+measured in single-cell data from male cells, although few Y genes
+outside the marker set pass an expression filter, and they could serve
+as an internal check that a set of called cells is enriched for loss of
+the Y chromosome.
 
 \subsection{Earlier findings by sex in cell
 lines}\label{earlier-findings-by-sex-in-cell-lines}
@@ -651,12 +956,25 @@ in the cultures assayed.
   \textbf{Cell-level measurements.} Ambient RNA was measured, but the
   pseudobulks were not corrected for it (Note S11). The
   marker-negative-cell analyses could not establish distinct
-  subpopulations.
+  subpopulations. Part C adds evidence for A549 from other genes; SW48
+  was not examined again.
 \item
   \textbf{Scope.} The analysis concerns cell lines at the doses and
   times in the panels. It cannot assess hormone-mediated effects or
   pathways that act through T cells (Abdel-Hafiz et al.~2023; Chen et
   al.~2025).
+\item
+  \textbf{Part C.} These analyses were added after Parts A and B, with
+  plans whose hashes were recorded before the first run and that were
+  not registered. The direction of the per-cell result was known from
+  Part A (Notes S11 and S12). The per-cell results come from one atlas and one
+  chemistry. They are given by depth, but the share of transcripts
+  captured as UMIs may differ on other platforms. The reference classes
+  describe lines, so the share of cells of Y-present lines called
+  Y-negative is an upper bound on the rate at which the rule calls
+  Y-expressing cells Y-negative. The comparisons between lines are
+  associations, and the result within a line rests on one line. None of
+  the three analyses measures DNA.
 \end{itemize}
 
 A follow-up could assess one contrast: lines expressing Y genes or XIST
@@ -888,6 +1206,123 @@ each hypothesis is tested at 0.05, with Holm's adjustment over the four
 (Holm 1979). Each pre-specified sensitivity analysis changes one choice
 of the primary analysis (Table S13).
 
+\subsection{Part C: calls for single cells, and expression by Y
+status}\label{part-c-methods}
+
+\subsubsection{Plans}\label{part-c-plans}
+
+The Part C analyses were added after Parts A and B, following the
+publication of a single-cell atlas of Y loss (Fan et al.~2026). Each had
+a written plan whose hash was recorded before the first run (Notes S20
+to S22). The plans were not registered. For each analysis, a second
+program written from the plan alone recomputed the primary numbers,
+except for the XIST contrast between lines; for the comparison within a
+line, which draws cells at random, its values lay within the spread of
+further draws (Notes S21 and S22).
+
+\subsubsection{Per-cell score, rules and reference
+lines}\label{per-cell-score-rules-and-reference-lines}
+
+Cells were the 2,205,786 Tahoe-100M vehicle cells of Part A. The
+marker-rich filter was not applied, because removing cells on their
+marker counts would select on the outcome. For each cell, the count of
+each of the 8 Y genes was scaled to counts per 10,000 UMIs and
+transformed as ln(1 + x); the score is the sum over genes. The published
+study processed its data with Scanpy (Wolf, Angerer and Theis 2018) and
+implemented the rule with SciPy and scikit-learn functions (Fan et
+al.~2026). It does not state how the summed expression was normalized,
+so this normalization is our choice. Following the published rule, a
+Gaussian kernel density of the score was estimated in a random 70\% of
+the cells of the 15 Y-present lines, which stand in for its male
+normal-tissue cells (422,176 cells; SciPy, Virtanen et al.~2020), and
+smoothed. As fixed in the plan, the threshold was placed at the deepest
+valley between its two tallest modes. The tallest maximum of the density
+lies at its lower
+edge, at a score of zero. Both implementations counted it as a mode,
+which the plan did not specify; without it the valley lies at 3.10 and
+the median share called Y-negative in Y-present lines is 0.71 (Note
+S20). A random forest with default settings (Pedregosa et al.~2011) was
+trained on the labels of 400,000 of the training cells and tested on the
+180,933 held-out cells. The
+ninth gene of the published rule, TMSB4Y, was not in the per-cell
+table; in the three lines where it could be measured it gave a Y UMI to
+0.02\% to 0.12\% of the cells without one (Note S20).
+
+Reference lines were fixed from Part A before the analysis. Y-present
+lines had a high Y score, both arm scores high, high confidence and
+AMELY in the STR profile (16 lines; A549 was reported separately,
+leaving 15). Y-absent lines had a low Y score, both arm scores low, high
+confidence and no AMELY (28 lines). The 6 remaining lines were reported
+descriptively.
+
+\subsubsection{Depth, thinning and the autosomal
+control}\label{depth-thinning-and-the-autosomal-control}
+
+Depth is the number of UMIs of a cell. Cells with at least 8,000 UMIs,
+from Y-present lines with at least 200 such cells, were thinned to 500,
+1,000, 2,000 and 4,000 UMIs by keeping each UMI with probability equal
+to the target divided by the cell's depth (20 replicates). AUCs compare
+the score of cells from
+Y-present and Y-absent lines, with ties counted as one half; intervals
+come from resampling lines within each group (2,000 draws). For the
+autosomal control, each Y gene was paired with the autosomal genes whose
+pseudobulk CPM in the line lay within 10\% of its own, 200 sets of 8
+such genes were drawn, and the share of cells with no UMI of a set was
+compared with the share with no Y UMI, by depth. The control used the
+three Y-present lines for which all genes of the vehicle cells had been
+kept (A549, LoVo and NCI-H460).
+
+\subsubsection{Expression differences between
+lines}\label{expression-differences-between-lines}
+
+The discovery set was the CCLE RNA-seq matrix (Ghandi et al.~2019),
+restricted to male-labelled lines outside sex-specific lineages whose
+CCLE state in Part A was XY or Y-lost, and excluding the 50 Tahoe-100M
+lines. Tissues with at least 2 lines in each group were kept: 349 lines
+(180 with and 169 without Y expression) in 13 tissues. Genes with RPKM
+of at least 1 in at least 20\% of the lines were tested. For each gene,
+log2(RPKM + 1) was regressed on an indicator for lines without Y
+expression and tissue fixed effects, with a two-sided p from the
+classical t statistic and Benjamini-Hochberg adjustment over the
+autosomal and X-linked genes tested. The 8 marker genes and XIST defined
+the groups and were not outcomes. Pseudoautosomal genes are annotated to
+the X chromosome and were therefore in the family.
+
+Replication used Cell Model Passports RNA-seq (van der Meer et al.~2019)
+for male-labelled lines that are absent from the CCLE matrix: 147 lines
+in 9 tissues, 146 of them sequenced at the Sanger Institute. A gene
+counted as replicated if it had the same sign and p \textless{} 0.05
+there. The Tahoe-100M comparison used counts summed over all vehicle
+cells of a line, in 25 of the 33 male-labelled lines. The number of
+genes at q \textless{} 0.05, and the number replicated, were also
+computed after permuting the labels within tissue (200 permutations
+each). The contrast for XIST used female-labelled lines in the same way:
+184 lines in 12 tissues for discovery and 62 lines in 6 tissues for
+replication (Note S21).
+
+\subsubsection{Comparison within a line}\label{comparison-within-a-line}
+
+The comparison used the vehicle cells of A549, LoVo and NCI-H460 with at
+least 2,000 UMIs. Cells were grouped by whether they had any UMI of the
+8 Y genes. Within each plate, cells were binned on log2
+depth in bins of width 0.25, and the larger group was sampled down to
+the size of the smaller in every bin. Plates with at least 50 matched
+cells per group were kept. Counts were summed per plate and group and
+scaled to CPM. For each gene with a CPM of at least 5, the difference is
+the mean over plates of the log2 ratio of (CPM + 1) in cells without a Y
+UMI over cells with one, with a two-sided p from a one-sample t test over
+plates and Benjamini-Hochberg adjustment within the line. The 8 Y genes
+were left out of the tests. As controls, the whole procedure was
+repeated with 20 expression-matched sets of 8 autosomal genes in place
+of the Y genes. The plan fixed the reading of the result in advance: a
+subpopulation with lower Y expression was to be reported only if the
+mean difference of the other Y genes in A549 was negative with an interval
+excluding zero, below that of both control lines, and outside the range
+of A549's 20 control groupings. Genes that were also called in a control
+line or a control grouping were to be described as effects of selecting
+cells on zero UMIs, and no statement about copy number was to be made
+from expression (Note S22).
+
 \section*{Data and code availability}\label{data-and-code-availability}
 \addcontentsline{toc}{section}{Data and code availability}
 
@@ -896,7 +1331,11 @@ the line-level records, and Note S15 identifies the data terms.
 \href{https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/tree/main/verification}{Result
 tables and validation scripts} and
 \href{https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/tree/main/analysis}{analysis
-source} are in the project repository.
+source} are in the project repository. The Part C
+\href{https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/tree/main/analysis/part_c}{plans,
+code and second implementations} and
+\href{https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/tree/main/verification/source_replay/part_c}{result
+tables} are in the same repository.
 
 \section*{Analysis plans}\label{analysis-plans}
 \addcontentsline{toc}{section}{Analysis plans}
@@ -905,7 +1344,11 @@ The Part A rules followed a pilot that included cells in the full
 dataset. An internal plan specified the Part B primary model and
 decision rules before the final analysis, after exploratory work on the
 same data. No independent registry was used. Notes S8, S16 and S19
-describe the analysis sequence and prior inspections.
+describe the analysis sequence and prior inspections. The three Part C analyses
+were added on 27 November 2026. Each has a plan whose hash was recorded
+before its first run. The plans are in the repository and were not
+registered. Notes S20 to S22 give the order of the analyses and the
+steps added after the planned runs.
 
 \section*{AI-use statement}\label{ai-use-statement}
 \addcontentsline{toc}{section}{AI-use statement}
@@ -915,7 +1358,11 @@ analysis plan, wrote and ran analysis code, and prepared figures and
 text. OpenAI Codex reran analyses and revised the manuscript. Project
 records describe coordination by a non-author and list planned manual
 checks for Parts A and B. They do not record which of those checks were
-completed.
+completed. Part C was requested by the same non-author coordinator and
+carried out with Claude Code, which wrote the plans, directed separate
+model instances that wrote and ran the analysis code and the independent
+second implementations, drew the figures and drafted the text. No check
+of Part C by an author is recorded.
 
 \section*{Author contributions}\label{author-contributions}
 \addcontentsline{toc}{section}{Author contributions}
@@ -945,17 +1392,22 @@ Not applicable. The study uses public data from established cell lines.
 \addcontentsline{toc}{section}{Keywords}
 
 Cell lines; sex-chromosome expression; donor-sex annotation; XIST;
-perturbation atlas; L1000; Tahoe-100M.
+perturbation atlas; L1000; Tahoe-100M; loss of Y; single-cell RNA-seq.
 
 \section*{Abbreviations}\label{abbreviations}
 \addcontentsline{toc}{section}{Abbreviations}
 
-CCLE, Cancer Cell Line Encyclopedia; CI, confidence interval; CMap,
+AUC, area under the curve (of the ROC curve in Part C and Note S1, of
+the dose-response curve for PRISM viability); CCLE,
+Cancer Cell Line Encyclopedia; CI, confidence interval; CMap,
 Connectivity Map; CPM, counts per million; DMSO, dimethyl sulfoxide;
 GDSC, Genomics of Drug Sensitivity in Cancer; LINCS, Library of
-Integrated Network-Based Cellular Signatures; RNA-seq, RNA sequencing;
-RPKM, reads per kilobase per million mapped reads; STR, short tandem
-repeat; UMI, unique molecular identifier.
+Integrated Network-Based Cellular Signatures; PAR1, pseudoautosomal
+region 1; RNA-seq, RNA sequencing; ROC, receiver operating
+characteristic; RPKM, reads per kilobase per million mapped reads; STR,
+short tandem
+repeat; TPM, transcripts per million; UMI, unique molecular
+identifier.
 
 \section*{References}\label{references}
 \addcontentsline{toc}{section}{References}
@@ -975,6 +1427,9 @@ repeat; UMI, unique molecular identifier.
   Adduri et al.~2026. Virtual Cell Challenge 2026: Benchmarking
   zero-shot generalization across cellular contexts. Cell.
   \url{https://doi.org/10.1016/j.cell.2026.08.004}
+\item
+  Ashburner et al.~2000. Gene Ontology: tool for the unification of
+  biology. Nature Genetics. \url{https://doi.org/10.1038/75556}
 \item
   Bairoch 2018. The Cellosaurus, a cell-line knowledge resource. Journal
   of Biomolecular Techniques.
@@ -1018,6 +1473,23 @@ repeat; UMI, unique molecular identifier.
   Risk in Men. JNCI: Journal of the National Cancer Institute.
   \url{https://doi.org/10.1093/jnci/djz232}
 \item
+  D'Esposito et al.~1996. A synaptobrevin-like gene in the Xq28
+  pseudoautosomal region undergoes X inactivation. Nature Genetics.
+  \url{https://doi.org/10.1038/ng0696-227}
+\item
+  Dumanski et al.~2021. Immune cells lacking Y chromosome show
+  dysregulation of autosomal gene expression. Cellular and Molecular
+  Life Sciences. \url{https://doi.org/10.1007/s00018-021-03822-w}
+\item
+  Dunford et al.~2017. Tumor-suppressor genes that escape from
+  X-inactivation contribute to cancer sex bias. Nature Genetics.
+  \url{https://doi.org/10.1038/ng.3726}
+\item
+  Fan et al.~2026. XYcellAtlas: a cell-type- and spatial-resolved
+  pan-cancer atlas of sex-biased and Y chromosome loss-associated
+  molecular signatures. Nucleic Acids Research.
+  \url{https://doi.org/10.1093/nar/gkag1065}
+\item
   Flynn, Chang and Altman 2021. Large-scale labeling and assessment of
   sex bias in publicly available expression data. BMC Bioinformatics.
   \url{https://doi.org/10.1186/s12859-021-04070-2}
@@ -1029,6 +1501,10 @@ repeat; UMI, unique molecular identifier.
   Gandhi et al.~2025. Tahoe-x1: Scaling perturbation-trained single-cell
   foundation models to 3 billion parameters. bioRxiv, preprint.
   \url{https://doi.org/10.1101/2025.10.23.683759}
+\item
+  Genome Reference Consortium 2022. Human Genome Overview: GRCh38.p14,
+  pseudoautosomal regions. Web page.
+  \url{https://www.ncbi.nlm.nih.gov/grc/human}
 \item
   Gertych et al.~2026. Human Y chromosome pan-organ mapping reveals
   progressive mosaic loss from normal to cancer. JCI Insight.
@@ -1058,6 +1534,14 @@ repeat; UMI, unique molecular identifier.
   Iorio et al.~2016. A landscape of pharmacogenomic interactions in
   cancer. Cell. \url{https://doi.org/10.1016/j.cell.2016.06.017}
 \item
+  Kanehisa et al.~2023. KEGG for taxonomy-based analysis of pathways
+  and genomes. Nucleic Acids Research.
+  \url{https://doi.org/10.1093/nar/gkac963}
+\item
+  Kuleshov et al.~2016. Enrichr: a comprehensive gene set enrichment
+  analysis web server 2016 update. Nucleic Acids Research.
+  \url{https://doi.org/10.1093/nar/gkw377}
+\item
   Long and Ervin 2000. Using Heteroscedasticity Consistent Standard
   Errors in the Linear Regression Model. The American Statistician.
   \url{https://doi.org/10.1080/00031305.2000.10474549}
@@ -1085,6 +1569,10 @@ repeat; UMI, unique molecular identifier.
   the Y chromosome in cancer. Communications Biology.
   \url{https://doi.org/10.1038/s42003-026-10875-9}
 \item
+  Pedregosa et al.~2011. Scikit-learn: Machine Learning in Python.
+  Journal of Machine Learning Research.
+  \url{https://jmlr.org/papers/v12/pedregosa11a.html}
+\item
   Plaisier et al.~2025. Reproducible autosomal gene expression changes
   with loss of typical X and Y complement across tumor types. bioRxiv,
   preprint. \url{https://doi.org/10.1101/2025.09.24.678401}
@@ -1109,6 +1597,10 @@ repeat; UMI, unique molecular identifier.
   San Roman et al.~2024. The human Y and inactive X chromosomes
   similarly modulate autosomal gene expression. Cell Genomics.
   \url{https://doi.org/10.1016/j.xgen.2023.100462}
+\item
+  Sarkar and Stephens 2021. Separating measurement and expression
+  models clarifies confusion in single-cell RNA sequencing analysis.
+  Nature Genetics. \url{https://doi.org/10.1038/s41588-021-00873-4}
 \item
   Shah, McCormack and Bradbury 2014. Do you know the sex of your cells?
   American Journal of Physiology-Cell Physiology.
@@ -1152,10 +1644,20 @@ repeat; UMI, unique molecular identifier.
   Bioavailable MDM2-p53 Inhibitor in Clinical Development. Journal of
   Medicinal Chemistry. \url{https://doi.org/10.1021/jm401753e}
 \item
+  Svensson 2020. Droplet scRNA-seq is not zero-inflated. Nature
+  Biotechnology. \url{https://doi.org/10.1038/s41587-019-0379-5}
+\item
   Thangaraj, Reddy and Singh 2002. Is the amelogenin gene reliable for
   gender identification in forensic casework and prenatal diagnosis?
   International Journal of Legal Medicine.
   \url{https://doi.org/10.1007/s00414-001-0262-y}
+\item
+  Thompson et al.~2019. Genetic predisposition to mosaic Y chromosome
+  loss in blood. Nature.
+  \url{https://doi.org/10.1038/s41586-019-1765-3}
+\item
+  Tukiainen et al.~2017. Landscape of X chromosome inactivation across
+  human tissues. Nature. \url{https://doi.org/10.1038/nature24265}
 \item
   van der Meer et al.~2019. Cell Model Passports: a hub for clinical,
   genetic and functional datasets of preclinical cancer models. Nucleic
@@ -1168,9 +1670,25 @@ repeat; UMI, unique molecular identifier.
   Verma et al.~2026b. PIE\_sources. Hugging Face, data set, revision
   ae4ce64. \url{https://doi.org/10.57967/hf/11208}
 \item
+  Vermeulen et al.~2022. Mosaic loss of Chromosome Y in aged human
+  microglia. Genome Research.
+  \url{https://doi.org/10.1101/gr.276409.121}
+\item
+  Virtanen et al.~2020. SciPy 1.0: fundamental algorithms for
+  scientific computing in Python. Nature Methods.
+  \url{https://doi.org/10.1038/s41592-019-0686-2}
+\item
+  Wilson et al.~2024. Mosaic loss of Y chromosome is associated with
+  aging and epithelial injury in chronic kidney disease. Genome
+  Biology. \url{https://doi.org/10.1186/s13059-024-03173-2}
+\item
   Winkler et al.~2014. Permutation inference for the general linear
   model. NeuroImage.
   \url{https://doi.org/10.1016/j.neuroimage.2014.01.060}
+\item
+  Wolf, Angerer and Theis 2018. SCANPY: large-scale single-cell gene
+  expression data analysis. Genome Biology.
+  \url{https://doi.org/10.1186/s13059-017-1382-0}
 \item
   Zeltser et al.~2025. Sex differences in cancer functional genomics:
   gene dependency and drug sensitivity. bioRxiv, preprint.

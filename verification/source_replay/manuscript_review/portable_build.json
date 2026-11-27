@@ -1,22 +1,22 @@
 [
   {
     "file": "manuscript.pdf",
-    "released_pages": 18,
-    "rebuilt_pages": 18,
-    "link_annotations": 77,
+    "released_pages": 27,
+    "rebuilt_pages": 27,
+    "link_annotations": 101,
     "dpi": 144,
     "changed_pages": {
       "text": [],
       "image": [],
       "links": []
     },
-    "identical_pdf_bytes": false,
+    "identical_pdf_bytes": true,
     "matches": true
   },
   {
     "file": "supplement.pdf",
-    "released_pages": 32,
-    "rebuilt_pages": 32,
+    "released_pages": 42,
+    "rebuilt_pages": 42,
     "link_annotations": 4,
     "dpi": 144,
     "changed_pages": {
@@ -24,7 +24,7 @@
       "image": [],
       "links": []
     },
-    "identical_pdf_bytes": false,
+    "identical_pdf_bytes": true,
     "matches": true
   },
   {
@@ -84,6 +84,48 @@
     "matches": true
   },
   {
+    "file": "figures/fig5_percell.pdf",
+    "released_pages": 1,
+    "rebuilt_pages": 1,
+    "link_annotations": 0,
+    "dpi": 144,
+    "changed_pages": {
+      "text": [],
+      "image": [],
+      "links": []
+    },
+    "identical_pdf_bytes": true,
+    "matches": true
+  },
+  {
+    "file": "figures/fig6_genes.pdf",
+    "released_pages": 1,
+    "rebuilt_pages": 1,
+    "link_annotations": 0,
+    "dpi": 144,
+    "changed_pages": {
+      "text": [],
+      "image": [],
+      "links": []
+    },
+    "identical_pdf_bytes": true,
+    "matches": true
+  },
+  {
+    "file": "figures/fig7_within_line.pdf",
+    "released_pages": 1,
+    "rebuilt_pages": 1,
+    "link_annotations": 0,
+    "dpi": 144,
+    "changed_pages": {
+      "text": [],
+      "image": [],
+      "links": []
+    },
+    "identical_pdf_bytes": true,
+    "matches": true
+  },
+  {
     "file": "figures/figS1_ambient.pdf",
     "released_pages": 1,
     "rebuilt_pages": 1,
@@ -113,6 +155,20 @@
   },
   {
     "file": "figures/figS3_power.pdf",
+    "released_pages": 1,
+    "rebuilt_pages": 1,
+    "link_annotations": 0,
+    "dpi": 144,
+    "changed_pages": {
+      "text": [],
+      "image": [],
+      "links": []
+    },
+    "identical_pdf_bytes": true,
+    "matches": true
+  },
+  {
+    "file": "figures/graphical_abstract.pdf",
     "released_pages": 1,
     "rebuilt_pages": 1,
     "link_annotations": 0,
