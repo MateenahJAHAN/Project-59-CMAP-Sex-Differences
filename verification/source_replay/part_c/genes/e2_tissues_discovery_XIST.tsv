@@ -1,0 +1,18 @@
+tissue	n_group0	n_group1	kept
+Biliary Tract	1	0	False
+Bladder	4	6	True
+Bone	4	3	True
+Central Nervous System	10	6	True
+Esophagus	0	7	False
+Haematopoietic and Lymphoid	28	16	True
+Head and Neck	3	1	False
+Kidney	1	1	False
+Large Intestine	8	5	True
+Liver	1	1	False
+Lung	18	19	True
+Pancreas	6	6	True
+Peripheral Nervous System	4	2	True
+Skin	8	6	True
+Soft Tissue	4	4	True
+Stomach	5	5	True
+Thyroid	2	5	True

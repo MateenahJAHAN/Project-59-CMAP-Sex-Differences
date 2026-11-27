@@ -1,0 +1,15 @@
+tissue	n_group0	n_group1	kept
+Adrenal Gland	1	0	False
+Biliary Tract	2	1	False
+Bone	8	3	True
+Central Nervous System	6	0	False
+Esophagus	1	0	False
+Haematopoietic and Lymphoid	21	3	True
+Head and Neck	3	2	True
+Kidney	1	1	False
+Large Intestine	2	3	True
+Lung	5	1	False
+Peripheral Nervous System	4	2	True
+Skin	5	6	True
+Soft Tissue	1	2	False
+Thyroid	3	1	False

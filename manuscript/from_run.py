@@ -58,7 +58,20 @@ def prepare(work):
         copy(base / "figure4" / file, b / file)
     copy(base / "figure4/plot_inputs/part_b/fig4_partB_plotted.tsv", b / "fig4_partB_plotted.tsv")
     copy(work / "power/results/figS3_power_values.tsv", out / "power/full_run/figS3_power_values.tsv")
+    part_c(work, out)
     print(f"Prepared figure inputs from {work}", flush=True)
+
+
+def part_c(work, out):
+    """Copy each regenerated Part C table that has a released counterpart, under the released name and folder."""
+    released = HERE.parent / "verification/source_replay/part_c"
+    for name in ("percell", "genes", "within_line"):
+        results = work / "results/part_c" / name
+        if not results.is_dir():
+            raise SystemExit(f"{results} is missing. Run the part-c stage first.")
+        for table in sorted((released / name).iterdir()):
+            if table.suffix != ".md":
+                copy(results / table.name, out / "part_c" / name / table.name)
 
 
 if __name__ == "__main__":

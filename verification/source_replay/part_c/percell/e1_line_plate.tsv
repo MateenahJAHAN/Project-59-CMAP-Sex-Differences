@@ -1,0 +1,701 @@
+cell_name	plate	loy_R2	n_cells	reference_class
+A-172	plate1	0.172803	4780	Y-present
+A-172	plate10	0.176944	3730	Y-present
+A-172	plate11	0.23093	3356	Y-present
+A-172	plate12	0.142949	3106	Y-present
+A-172	plate13	0.197429	1945	Y-present
+A-172	plate14	0.132138	3012	Y-present
+A-172	plate2	0.0978394	7359	Y-present
+A-172	plate3	0.326368	3254	Y-present
+A-172	plate4	0.199754	4876	Y-present
+A-172	plate5	0.19963	6487	Y-present
+A-172	plate6	0.139939	6853	Y-present
+A-172	plate7	0.32505	1489	Y-present
+A-172	plate8	0.178263	3938	Y-present
+A-172	plate9	0.302387	2262	Y-present
+A-427	plate1	0.290042	2641	Y-present
+A-427	plate10	0.272972	2601	Y-present
+A-427	plate11	0.328874	1794	Y-present
+A-427	plate12	0.26963	2700	Y-present
+A-427	plate13	0.287752	2033	Y-present
+A-427	plate14	0.329268	1394	Y-present
+A-427	plate2	0.233428	3530	Y-present
+A-427	plate3	0.505821	1718	Y-present
+A-427	plate4	0.337813	2679	Y-present
+A-427	plate5	0.303253	3812	Y-present
+A-427	plate6	0.262536	3809	Y-present
+A-427	plate7	0.44357	1524	Y-present
+A-427	plate8	0.315413	3218	Y-present
+A-427	plate9	0.40265	1962	Y-present
+A498	plate1	0.946557	3761	Y-absent
+A498	plate10	0.965229	6931	Y-absent
+A498	plate11	0.954686	6157	Y-absent
+A498	plate12	0.962022	4450	Y-absent
+A498	plate13	0.951334	2774	Y-absent
+A498	plate14	0.95572	2710	Y-absent
+A498	plate2	0.949948	6793	Y-absent
+A498	plate3	0.946989	2773	Y-absent
+A498	plate4	0.960121	4614	Y-absent
+A498	plate5	0.958384	5743	Y-absent
+A498	plate6	0.951677	5753	Y-absent
+A498	plate7	0.957746	2769	Y-absent
+A498	plate8	0.959695	5111	Y-absent
+A498	plate9	0.951447	4078	Y-absent
+A549	plate1	0.511929	4862	A549
+A549	plate10	0.517214	4967	A549
+A549	plate11	0.522699	4846	A549
+A549	plate12	0.50261	4023	A549
+A549	plate13	0.486106	2627	A549
+A549	plate14	0.491999	2687	A549
+A549	plate2	0.461864	7080	A549
+A549	plate3	0.606174	2138	A549
+A549	plate4	0.540036	5033	A549
+A549	plate5	0.544481	5418	A549
+A549	plate6	0.498131	6420	A549
+A549	plate7	0.56822	2360	A549
+A549	plate8	0.518993	4528	A549
+A549	plate9	0.570566	3146	A549
+AN3 CA	plate1	0.940613	1044	Y-absent
+AN3 CA	plate10	0.953326	857	Y-absent
+AN3 CA	plate11	0.933126	643	Y-absent
+AN3 CA	plate12	0.968421	1235	Y-absent
+AN3 CA	plate13	0.955556	630	Y-absent
+AN3 CA	plate14	0.947269	531	Y-absent
+AN3 CA	plate2	0.961627	1746	Y-absent
+AN3 CA	plate3	0.900585	342	Y-absent
+AN3 CA	plate4	0.960538	1115	Y-absent
+AN3 CA	plate5	0.965517	1508	Y-absent
+AN3 CA	plate6	0.973254	2019	Y-absent
+AN3 CA	plate7	0.957871	451	Y-absent
+AN3 CA	plate8	0.962233	1218	Y-absent
+AN3 CA	plate9	0.917995	439	Y-absent
+AsPC-1	plate1	0.965866	5244	Y-absent
+AsPC-1	plate10	0.974814	3494	Y-absent
+AsPC-1	plate11	0.963707	3334	Y-absent
+AsPC-1	plate12	0.967967	3590	Y-absent
+AsPC-1	plate13	0.957273	2200	Y-absent
+AsPC-1	plate14	0.962005	2474	Y-absent
+AsPC-1	plate2	0.965447	6830	Y-absent
+AsPC-1	plate3	0.945148	1422	Y-absent
+AsPC-1	plate4	0.967832	4321	Y-absent
+AsPC-1	plate5	0.968309	5175	Y-absent
+AsPC-1	plate6	0.97416	6192	Y-absent
+AsPC-1	plate7	0.959554	1434	Y-absent
+AsPC-1	plate8	0.968258	3749	Y-absent
+AsPC-1	plate9	0.960986	1948	Y-absent
+BT-474	plate1	0.946204	2937	Y-absent
+BT-474	plate10	0.970023	2135	Y-absent
+BT-474	plate11	0.95726	1591	Y-absent
+BT-474	plate12	0.968542	2257	Y-absent
+BT-474	plate13	0.961076	1413	Y-absent
+BT-474	plate14	0.955987	1545	Y-absent
+BT-474	plate2	0.961588	3905	Y-absent
+BT-474	plate3	0.951694	1387	Y-absent
+BT-474	plate4	0.954768	2454	Y-absent
+BT-474	plate5	0.954677	3111	Y-absent
+BT-474	plate6	0.961446	3735	Y-absent
+BT-474	plate7	0.959091	880	Y-absent
+BT-474	plate8	0.965475	2433	Y-absent
+BT-474	plate9	0.958401	1226	Y-absent
+C-33 A	plate1	0.952746	2476	Y-absent
+C-33 A	plate10	0.971882	2774	Y-absent
+C-33 A	plate11	0.974806	2064	Y-absent
+C-33 A	plate12	0.977317	3571	Y-absent
+C-33 A	plate13	0.967962	1904	Y-absent
+C-33 A	plate14	0.967841	1306	Y-absent
+C-33 A	plate2	0.964097	3593	Y-absent
+C-33 A	plate3	0.950304	986	Y-absent
+C-33 A	plate4	0.974964	2796	Y-absent
+C-33 A	plate5	0.972929	3066	Y-absent
+C-33 A	plate6	0.968021	3815	Y-absent
+C-33 A	plate7	0.973221	1307	Y-absent
+C-33 A	plate8	0.973046	3710	Y-absent
+C-33 A	plate9	0.968869	1317	Y-absent
+C32	plate1	0.40066	4243	Y-present
+C32	plate10	0.333333	4167	Y-present
+C32	plate11	0.357814	3513	Y-present
+C32	plate12	0.293737	3704	Y-present
+C32	plate13	0.283186	1808	Y-present
+C32	plate14	0.315263	2601	Y-present
+C32	plate2	0.284794	6833	Y-present
+C32	plate3	0.497512	1407	Y-present
+C32	plate4	0.4	3885	Y-present
+C32	plate5	0.429474	4750	Y-present
+C32	plate6	0.342549	5462	Y-present
+C32	plate7	0.405926	1350	Y-present
+C32	plate8	0.332494	3576	Y-present
+C32	plate9	0.396154	1820	Y-present
+CFPAC-1	plate1	0.582009	3713	outside
+CFPAC-1	plate10	0.587775	4090	outside
+CFPAC-1	plate11	0.606935	4124	outside
+CFPAC-1	plate12	0.541601	4459	outside
+CFPAC-1	plate13	0.569152	3514	outside
+CFPAC-1	plate14	0.578421	1900	outside
+CFPAC-1	plate2	0.531126	4803	outside
+CFPAC-1	plate3	0.710251	2195	outside
+CFPAC-1	plate4	0.658154	3250	outside
+CFPAC-1	plate5	0.606232	3723	outside
+CFPAC-1	plate6	0.568436	4201	outside
+CFPAC-1	plate7	0.658623	2818	outside
+CFPAC-1	plate8	0.598553	5114	outside
+CFPAC-1	plate9	0.651497	3274	outside
+CHP-212	plate1	0.335714	560	Y-present
+CHP-212	plate10	0.250252	991	Y-present
+CHP-212	plate11	0.275137	1094	Y-present
+CHP-212	plate12	0.182377	1464	Y-present
+CHP-212	plate13	0.221675	812	Y-present
+CHP-212	plate14	0.274359	390	Y-present
+CHP-212	plate2	0.225736	917	Y-present
+CHP-212	plate3	0.5	150	Y-present
+CHP-212	plate4	0.352505	539	Y-present
+CHP-212	plate5	0.327074	639	Y-present
+CHP-212	plate6	0.199519	832	Y-present
+CHP-212	plate7	0.346021	578	Y-present
+CHP-212	plate8	0.216912	1632	Y-present
+CHP-212	plate9	0.347826	621	Y-present
+COLO 205	plate1	0.49063	3255	outside
+COLO 205	plate10	0.421518	2714	outside
+COLO 205	plate11	0.46288	2694	outside
+COLO 205	plate12	0.346548	2926	outside
+COLO 205	plate13	0.358104	1857	outside
+COLO 205	plate14	0.396441	1405	outside
+COLO 205	plate2	0.362623	3767	outside
+COLO 205	plate3	0.642857	644	outside
+COLO 205	plate4	0.502208	2264	outside
+COLO 205	plate5	0.497014	2344	outside
+COLO 205	plate6	0.410562	2689	outside
+COLO 205	plate7	0.530769	1170	outside
+COLO 205	plate8	0.386216	3076	outside
+COLO 205	plate9	0.49354	1548	outside
+H4	plate1	0.224741	1544	Y-present
+H4	plate10	0.178204	2817	Y-present
+H4	plate11	0.202235	2774	Y-present
+H4	plate12	0.14574	2230	Y-present
+H4	plate13	0.165895	1296	Y-present
+H4	plate14	0.168844	995	Y-present
+H4	plate2	0.155172	2262	Y-present
+H4	plate3	0.40305	459	Y-present
+H4	plate4	0.265116	1290	Y-present
+H4	plate5	0.264589	1508	Y-present
+H4	plate6	0.19831	1775	Y-present
+H4	plate7	0.293631	1209	Y-present
+H4	plate8	0.19819	2321	Y-present
+H4	plate9	0.287514	1826	Y-present
+HCT15	plate1	0.480339	2594	outside
+HCT15	plate10	0.391262	3113	outside
+HCT15	plate11	0.43348	2736	outside
+HCT15	plate12	0.363231	3367	outside
+HCT15	plate13	0.384767	2035	outside
+HCT15	plate14	0.424046	1389	outside
+HCT15	plate2	0.401718	3958	outside
+HCT15	plate3	0.575085	586	outside
+HCT15	plate4	0.484277	2226	outside
+HCT15	plate5	0.485043	2340	outside
+HCT15	plate6	0.427566	3410	outside
+HCT15	plate7	0.530919	1132	outside
+HCT15	plate8	0.389732	3623	outside
+HCT15	plate9	0.457254	1544	outside
+HEC-1-A	plate1	0.943223	5865	Y-absent
+HEC-1-A	plate10	0.961228	3843	Y-absent
+HEC-1-A	plate11	0.957769	3836	Y-absent
+HEC-1-A	plate12	0.956493	2988	Y-absent
+HEC-1-A	plate13	0.940702	2108	Y-absent
+HEC-1-A	plate14	0.96598	3351	Y-absent
+HEC-1-A	plate2	0.95779	8055	Y-absent
+HEC-1-A	plate3	0.933824	2448	Y-absent
+HEC-1-A	plate4	0.955909	4468	Y-absent
+HEC-1-A	plate5	0.942504	4609	Y-absent
+HEC-1-A	plate6	0.95564	5275	Y-absent
+HEC-1-A	plate7	0.945501	1578	Y-absent
+HEC-1-A	plate8	0.953193	3696	Y-absent
+HEC-1-A	plate9	0.945323	2213	Y-absent
+HOP62	plate1	0.948375	4707	Y-absent
+HOP62	plate10	0.968456	7323	Y-absent
+HOP62	plate11	0.967597	6882	Y-absent
+HOP62	plate12	0.974536	5498	Y-absent
+HOP62	plate13	0.960359	3784	Y-absent
+HOP62	plate14	0.960466	3263	Y-absent
+HOP62	plate2	0.961815	8616	Y-absent
+HOP62	plate3	0.948975	2489	Y-absent
+HOP62	plate4	0.969091	4950	Y-absent
+HOP62	plate5	0.966525	6811	Y-absent
+HOP62	plate6	0.967552	7119	Y-absent
+HOP62	plate7	0.961655	3312	Y-absent
+HOP62	plate8	0.971622	6202	Y-absent
+HOP62	plate9	0.952626	4475	Y-absent
+HS-578T	plate1	0.943558	2569	Y-absent
+HS-578T	plate10	0.964318	4484	Y-absent
+HS-578T	plate11	0.959573	4032	Y-absent
+HS-578T	plate12	0.967627	2811	Y-absent
+HS-578T	plate13	0.948703	1735	Y-absent
+HS-578T	plate14	0.960291	1511	Y-absent
+HS-578T	plate2	0.95171	3831	Y-absent
+HS-578T	plate3	0.955726	1694	Y-absent
+HS-578T	plate4	0.961944	2654	Y-absent
+HS-578T	plate5	0.963572	3404	Y-absent
+HS-578T	plate6	0.960922	3429	Y-absent
+HS-578T	plate7	0.952191	1757	Y-absent
+HS-578T	plate8	0.964353	3198	Y-absent
+HS-578T	plate9	0.954463	2745	Y-absent
+HT-29	plate1	0.946908	5142	Y-absent
+HT-29	plate10	0.96044	4272	Y-absent
+HT-29	plate11	0.955791	3868	Y-absent
+HT-29	plate12	0.964083	3703	Y-absent
+HT-29	plate13	0.957331	2578	Y-absent
+HT-29	plate14	0.955174	2387	Y-absent
+HT-29	plate2	0.953237	5453	Y-absent
+HT-29	plate3	0.925234	1926	Y-absent
+HT-29	plate4	0.957379	3754	Y-absent
+HT-29	plate5	0.949898	4411	Y-absent
+HT-29	plate6	0.955885	4715	Y-absent
+HT-29	plate7	0.94111	1766	Y-absent
+HT-29	plate8	0.966148	4047	Y-absent
+HT-29	plate9	0.946245	2530	Y-absent
+HepG2/C3A	plate1	0.471686	3161	Y-present
+HepG2/C3A	plate10	0.374344	1715	Y-present
+HepG2/C3A	plate11	0.394315	1372	Y-present
+HepG2/C3A	plate12	0.366967	1665	Y-present
+HepG2/C3A	plate13	0.337222	943	Y-present
+HepG2/C3A	plate14	0.467726	2014	Y-present
+HepG2/C3A	plate2	0.417186	4655	Y-present
+HepG2/C3A	plate3	0.527778	648	Y-present
+HepG2/C3A	plate4	0.483648	2599	Y-present
+HepG2/C3A	plate5	0.44374	2995	Y-present
+HepG2/C3A	plate6	0.430126	4043	Y-present
+HepG2/C3A	plate7	0.475983	687	Y-present
+HepG2/C3A	plate8	0.402129	1691	Y-present
+HepG2/C3A	plate9	0.420746	858	Y-present
+Hs 766T	plate1	0.962096	2137	Y-absent
+Hs 766T	plate10	0.979232	8234	Y-absent
+Hs 766T	plate11	0.970105	7493	Y-absent
+Hs 766T	plate12	0.975766	6850	Y-absent
+Hs 766T	plate13	0.972377	4308	Y-absent
+Hs 766T	plate14	0.967391	1104	Y-absent
+Hs 766T	plate2	0.971115	2735	Y-absent
+Hs 766T	plate3	0.944681	705	Y-absent
+Hs 766T	plate4	0.965061	1889	Y-absent
+Hs 766T	plate5	0.973048	2152	Y-absent
+Hs 766T	plate6	0.974679	2725	Y-absent
+Hs 766T	plate7	0.974438	2934	Y-absent
+Hs 766T	plate8	0.976826	7681	Y-absent
+Hs 766T	plate9	0.967803	4255	Y-absent
+J82	plate1	0.358859	3787	Y-present
+J82	plate10	0.330589	4858	Y-present
+J82	plate11	0.356873	3710	Y-present
+J82	plate12	0.28614	4026	Y-present
+J82	plate13	0.289321	2416	Y-present
+J82	plate14	0.324783	2417	Y-present
+J82	plate2	0.284014	6387	Y-present
+J82	plate3	0.534031	2674	Y-present
+J82	plate4	0.399054	4230	Y-present
+J82	plate5	0.38418	6005	Y-present
+J82	plate6	0.322559	6002	Y-present
+J82	plate7	0.420607	2601	Y-present
+J82	plate8	0.324634	4445	Y-present
+J82	plate9	0.421034	2881	Y-present
+KATO III	plate1	0.953742	4864	Y-absent
+KATO III	plate10	0.97245	4392	Y-absent
+KATO III	plate11	0.968862	3918	Y-absent
+KATO III	plate12	0.965943	3729	Y-absent
+KATO III	plate13	0.964797	2585	Y-absent
+KATO III	plate14	0.964598	2514	Y-absent
+KATO III	plate2	0.966531	5886	Y-absent
+KATO III	plate3	0.952358	2057	Y-absent
+KATO III	plate4	0.971377	3878	Y-absent
+KATO III	plate5	0.960673	4399	Y-absent
+KATO III	plate6	0.969488	5080	Y-absent
+KATO III	plate7	0.964286	1764	Y-absent
+KATO III	plate8	0.968009	4345	Y-absent
+KATO III	plate9	0.961387	2538	Y-absent
+LOX-IMVI	plate1	0.945357	3715	Y-absent
+LOX-IMVI	plate10	0.959609	4704	Y-absent
+LOX-IMVI	plate11	0.945529	3892	Y-absent
+LOX-IMVI	plate12	0.966149	4313	Y-absent
+LOX-IMVI	plate13	0.954098	2745	Y-absent
+LOX-IMVI	plate14	0.95175	1886	Y-absent
+LOX-IMVI	plate2	0.955654	4961	Y-absent
+LOX-IMVI	plate3	0.932212	2021	Y-absent
+LOX-IMVI	plate4	0.952575	3690	Y-absent
+LOX-IMVI	plate5	0.952371	4724	Y-absent
+LOX-IMVI	plate6	0.961908	5198	Y-absent
+LOX-IMVI	plate7	0.950178	2529	Y-absent
+LOX-IMVI	plate8	0.958039	4814	Y-absent
+LOX-IMVI	plate9	0.94374	3235	Y-absent
+LS 180	plate1	0.946798	4248	Y-absent
+LS 180	plate10	0.961422	3629	Y-absent
+LS 180	plate11	0.957944	3638	Y-absent
+LS 180	plate12	0.958759	3031	Y-absent
+LS 180	plate13	0.947901	1977	Y-absent
+LS 180	plate14	0.96443	2221	Y-absent
+LS 180	plate2	0.962529	5204	Y-absent
+LS 180	plate3	0.947712	1530	Y-absent
+LS 180	plate4	0.959279	2775	Y-absent
+LS 180	plate5	0.951181	3175	Y-absent
+LS 180	plate6	0.959903	3292	Y-absent
+LS 180	plate7	0.956456	1332	Y-absent
+LS 180	plate8	0.959306	3342	Y-absent
+LS 180	plate9	0.94955	2220	Y-absent
+LoVo	plate1	0.453445	7271	Y-present
+LoVo	plate10	0.405881	4829	Y-present
+LoVo	plate11	0.443925	4280	Y-present
+LoVo	plate12	0.375665	4512	Y-present
+LoVo	plate13	0.360569	3231	Y-present
+LoVo	plate14	0.417949	3510	Y-present
+LoVo	plate2	0.394427	9330	Y-present
+LoVo	plate3	0.474923	2592	Y-present
+LoVo	plate4	0.462517	5109	Y-present
+LoVo	plate5	0.415728	5951	Y-present
+LoVo	plate6	0.399971	6923	Y-present
+LoVo	plate7	0.462971	2201	Y-present
+LoVo	plate8	0.404556	5092	Y-present
+LoVo	plate9	0.454697	3002	Y-present
+MIA PaCa-2	plate1	0.960151	1857	Y-absent
+MIA PaCa-2	plate10	0.97594	6941	Y-absent
+MIA PaCa-2	plate11	0.969236	5721	Y-absent
+MIA PaCa-2	plate12	0.969671	6924	Y-absent
+MIA PaCa-2	plate13	0.956996	4488	Y-absent
+MIA PaCa-2	plate14	0.960766	1096	Y-absent
+MIA PaCa-2	plate2	0.967026	2972	Y-absent
+MIA PaCa-2	plate3	0.964549	1354	Y-absent
+MIA PaCa-2	plate4	0.9643	2437	Y-absent
+MIA PaCa-2	plate5	0.965887	3078	Y-absent
+MIA PaCa-2	plate6	0.974751	3208	Y-absent
+MIA PaCa-2	plate7	0.966439	3665	Y-absent
+MIA PaCa-2	plate8	0.973574	7909	Y-absent
+MIA PaCa-2	plate9	0.972322	4733	Y-absent
+NCI-H1573	plate1	0.948718	4446	Y-absent
+NCI-H1573	plate10	0.964477	3547	Y-absent
+NCI-H1573	plate11	0.943886	2887	Y-absent
+NCI-H1573	plate12	0.964031	3781	Y-absent
+NCI-H1573	plate13	0.954585	2312	Y-absent
+NCI-H1573	plate14	0.957863	2302	Y-absent
+NCI-H1573	plate2	0.961049	6367	Y-absent
+NCI-H1573	plate3	0.933212	1647	Y-absent
+NCI-H1573	plate4	0.960553	3397	Y-absent
+NCI-H1573	plate5	0.954133	4186	Y-absent
+NCI-H1573	plate6	0.959132	4747	Y-absent
+NCI-H1573	plate7	0.947887	1420	Y-absent
+NCI-H1573	plate8	0.955955	3837	Y-absent
+NCI-H1573	plate9	0.942742	1991	Y-absent
+NCI-H1792	plate1	0.96167	2922	Y-absent
+NCI-H1792	plate10	0.969338	3881	Y-absent
+NCI-H1792	plate11	0.968885	3921	Y-absent
+NCI-H1792	plate12	0.971851	3446	Y-absent
+NCI-H1792	plate13	0.963322	2372	Y-absent
+NCI-H1792	plate14	0.972187	1582	Y-absent
+NCI-H1792	plate2	0.962114	4144	Y-absent
+NCI-H1792	plate3	0.968916	1319	Y-absent
+NCI-H1792	plate4	0.972512	2874	Y-absent
+NCI-H1792	plate5	0.968723	3517	Y-absent
+NCI-H1792	plate6	0.973858	3787	Y-absent
+NCI-H1792	plate7	0.963844	2102	Y-absent
+NCI-H1792	plate8	0.968654	4211	Y-absent
+NCI-H1792	plate9	0.96626	2786	Y-absent
+NCI-H2030	plate1	0.123298	5288	outside
+NCI-H2030	plate10	0.0882629	3195	outside
+NCI-H2030	plate11	0.089913	3103	outside
+NCI-H2030	plate12	0.104931	1744	outside
+NCI-H2030	plate13	0.0956007	1182	outside
+NCI-H2030	plate14	0.141532	2911	outside
+NCI-H2030	plate2	0.08646	6743	outside
+NCI-H2030	plate3	0.276414	2934	outside
+NCI-H2030	plate4	0.173913	4186	outside
+NCI-H2030	plate5	0.15066	4925	outside
+NCI-H2030	plate6	0.115899	5082	outside
+NCI-H2030	plate7	0.199083	1090	outside
+NCI-H2030	plate8	0.145057	2013	outside
+NCI-H2030	plate9	0.179191	2076	outside
+NCI-H2122	plate1	0.836066	61	outside
+NCI-H2122	plate10	0.84375	32	outside
+NCI-H2122	plate11	0.882353	51	outside
+NCI-H2122	plate12	0.769231	26	outside
+NCI-H2122	plate13	0.933333	15	outside
+NCI-H2122	plate14	0.757576	33	outside
+NCI-H2122	plate2	0.868852	61	outside
+NCI-H2122	plate3	0.702703	37	outside
+NCI-H2122	plate4	0.884615	52	outside
+NCI-H2122	plate5	0.809524	63	outside
+NCI-H2122	plate6	0.87037	54	outside
+NCI-H2122	plate7	0.903226	31	outside
+NCI-H2122	plate8	0.795918	49	outside
+NCI-H2122	plate9	0.8	45	outside
+NCI-H23	plate1	0.959552	3486	Y-absent
+NCI-H23	plate10	0.964561	3499	Y-absent
+NCI-H23	plate11	0.968952	3092	Y-absent
+NCI-H23	plate12	0.965162	2813	Y-absent
+NCI-H23	plate13	0.96243	1597	Y-absent
+NCI-H23	plate14	0.964156	2204	Y-absent
+NCI-H23	plate2	0.963245	5251	Y-absent
+NCI-H23	plate3	0.952994	1787	Y-absent
+NCI-H23	plate4	0.97078	3833	Y-absent
+NCI-H23	plate5	0.95956	4179	Y-absent
+NCI-H23	plate6	0.966171	4641	Y-absent
+NCI-H23	plate7	0.962287	1644	Y-absent
+NCI-H23	plate8	0.967153	3288	Y-absent
+NCI-H23	plate9	0.965225	2243	Y-absent
+NCI-H2347	plate1	0.937715	4078	Y-absent
+NCI-H2347	plate10	0.962147	3540	Y-absent
+NCI-H2347	plate11	0.956954	3624	Y-absent
+NCI-H2347	plate12	0.961863	3435	Y-absent
+NCI-H2347	plate13	0.950129	2707	Y-absent
+NCI-H2347	plate14	0.945161	1860	Y-absent
+NCI-H2347	plate2	0.954137	5342	Y-absent
+NCI-H2347	plate3	0.952028	3106	Y-absent
+NCI-H2347	plate4	0.955537	3621	Y-absent
+NCI-H2347	plate5	0.946536	3984	Y-absent
+NCI-H2347	plate6	0.952715	4272	Y-absent
+NCI-H2347	plate7	0.965281	2333	Y-absent
+NCI-H2347	plate8	0.954545	4158	Y-absent
+NCI-H2347	plate9	0.947576	2785	Y-absent
+NCI-H460	plate1	0.241314	9469	Y-present
+NCI-H460	plate10	0.187719	14575	Y-present
+NCI-H460	plate11	0.201927	15253	Y-present
+NCI-H460	plate12	0.154759	8930	Y-present
+NCI-H460	plate13	0.158495	6139	Y-present
+NCI-H460	plate14	0.197025	5715	Y-present
+NCI-H460	plate2	0.164232	14583	Y-present
+NCI-H460	plate3	0.388389	2222	Y-present
+NCI-H460	plate4	0.269719	8342	Y-present
+NCI-H460	plate5	0.261249	7556	Y-present
+NCI-H460	plate6	0.201198	9518	Y-present
+NCI-H460	plate7	0.28481	5214	Y-present
+NCI-H460	plate8	0.192517	10638	Y-present
+NCI-H460	plate9	0.263582	8191	Y-present
+NCI-H596	plate1	0.944444	18	outside
+NCI-H596	plate10	0.888889	27	outside
+NCI-H596	plate11	0.733333	30	outside
+NCI-H596	plate12	0.857143	21	outside
+NCI-H596	plate13	0.888889	18	outside
+NCI-H596	plate14	0.692308	13	outside
+NCI-H596	plate2	0.7	20	outside
+NCI-H596	plate3	0.851852	27	outside
+NCI-H596	plate4	0.821429	28	outside
+NCI-H596	plate5	0.909091	22	outside
+NCI-H596	plate6	0.807692	26	outside
+NCI-H596	plate7	0.818182	22	outside
+NCI-H596	plate8	0.837209	43	outside
+NCI-H596	plate9	0.833333	30	outside
+NCI-H661	plate1	0.190476	231	Y-present
+NCI-H661	plate10	0.170635	252	Y-present
+NCI-H661	plate11	0.25	172	Y-present
+NCI-H661	plate12	0.129771	262	Y-present
+NCI-H661	plate13	0.133641	217	Y-present
+NCI-H661	plate14	0.157895	114	Y-present
+NCI-H661	plate2	0.113846	325	Y-present
+NCI-H661	plate3	0.360248	161	Y-present
+NCI-H661	plate4	0.209302	215	Y-present
+NCI-H661	plate5	0.156352	307	Y-present
+NCI-H661	plate6	0.145833	288	Y-present
+NCI-H661	plate7	0.314465	159	Y-present
+NCI-H661	plate8	0.186047	301	Y-present
+NCI-H661	plate9	0.326733	202	Y-present
+PANC-1	plate1	0.946078	5341	Y-absent
+PANC-1	plate10	0.966039	10306	Y-absent
+PANC-1	plate11	0.96067	9077	Y-absent
+PANC-1	plate12	0.966903	8188	Y-absent
+PANC-1	plate13	0.956587	5367	Y-absent
+PANC-1	plate14	0.954667	3353	Y-absent
+PANC-1	plate2	0.956453	8795	Y-absent
+PANC-1	plate3	0.954223	3386	Y-absent
+PANC-1	plate4	0.960551	5881	Y-absent
+PANC-1	plate5	0.962189	7511	Y-absent
+PANC-1	plate6	0.963941	7460	Y-absent
+PANC-1	plate7	0.962963	4482	Y-absent
+PANC-1	plate8	0.96731	9789	Y-absent
+PANC-1	plate9	0.960146	6323	Y-absent
+Panc 03.27	plate1	0.957868	3133	Y-absent
+Panc 03.27	plate10	0.969454	3372	Y-absent
+Panc 03.27	plate11	0.965905	3109	Y-absent
+Panc 03.27	plate12	0.977589	2945	Y-absent
+Panc 03.27	plate13	0.967801	2174	Y-absent
+Panc 03.27	plate14	0.957248	1497	Y-absent
+Panc 03.27	plate2	0.967816	3915	Y-absent
+Panc 03.27	plate3	0.953016	1575	Y-absent
+Panc 03.27	plate4	0.968702	2588	Y-absent
+Panc 03.27	plate5	0.960332	2773	Y-absent
+Panc 03.27	plate6	0.970784	3012	Y-absent
+Panc 03.27	plate7	0.969084	1682	Y-absent
+Panc 03.27	plate8	0.970072	3475	Y-absent
+Panc 03.27	plate9	0.967814	2237	Y-absent
+RKO	plate1	0.962403	4362	Y-absent
+RKO	plate10	0.981423	4468	Y-absent
+RKO	plate11	0.971912	3845	Y-absent
+RKO	plate12	0.978124	4434	Y-absent
+RKO	plate13	0.969291	2312	Y-absent
+RKO	plate14	0.961627	2163	Y-absent
+RKO	plate2	0.96875	5984	Y-absent
+RKO	plate3	0.955944	1430	Y-absent
+RKO	plate4	0.974034	4583	Y-absent
+RKO	plate5	0.972424	5222	Y-absent
+RKO	plate6	0.97525	6303	Y-absent
+RKO	plate7	0.976792	1939	Y-absent
+RKO	plate8	0.976389	4913	Y-absent
+RKO	plate9	0.971993	2428	Y-absent
+RPMI-7951	plate1	0.965529	2901	Y-absent
+RPMI-7951	plate10	0.982529	3377	Y-absent
+RPMI-7951	plate11	0.970076	3275	Y-absent
+RPMI-7951	plate12	0.979517	3271	Y-absent
+RPMI-7951	plate13	0.969349	1827	Y-absent
+RPMI-7951	plate14	0.978339	1385	Y-absent
+RPMI-7951	plate2	0.971063	4216	Y-absent
+RPMI-7951	plate3	0.952736	804	Y-absent
+RPMI-7951	plate4	0.980218	2477	Y-absent
+RPMI-7951	plate5	0.977232	2811	Y-absent
+RPMI-7951	plate6	0.976606	3377	Y-absent
+RPMI-7951	plate7	0.973298	1498	Y-absent
+RPMI-7951	plate8	0.979167	3456	Y-absent
+RPMI-7951	plate9	0.974703	1937	Y-absent
+SHP-77	plate1	0.967867	1805	Y-absent
+SHP-77	plate10	0.976718	6228	Y-absent
+SHP-77	plate11	0.975514	4084	Y-absent
+SHP-77	plate12	0.97661	7610	Y-absent
+SHP-77	plate13	0.976419	4071	Y-absent
+SHP-77	plate14	0.967245	1038	Y-absent
+SHP-77	plate2	0.968673	3256	Y-absent
+SHP-77	plate3	0.951613	558	Y-absent
+SHP-77	plate4	0.982546	1948	Y-absent
+SHP-77	plate5	0.976466	2422	Y-absent
+SHP-77	plate6	0.97892	3463	Y-absent
+SHP-77	plate7	0.977294	3259	Y-absent
+SHP-77	plate8	0.98	7750	Y-absent
+SHP-77	plate9	0.97791	2852	Y-absent
+SK-MEL-2	plate1	0.410222	2211	Y-present
+SK-MEL-2	plate10	0.37809	3277	Y-present
+SK-MEL-2	plate11	0.415854	2359	Y-present
+SK-MEL-2	plate12	0.347143	3500	Y-present
+SK-MEL-2	plate13	0.338412	2166	Y-present
+SK-MEL-2	plate14	0.373802	1252	Y-present
+SK-MEL-2	plate2	0.319898	3523	Y-present
+SK-MEL-2	plate3	0.552769	957	Y-present
+SK-MEL-2	plate4	0.447972	2268	Y-present
+SK-MEL-2	plate5	0.434059	3124	Y-present
+SK-MEL-2	plate6	0.377452	3619	Y-present
+SK-MEL-2	plate7	0.494537	1739	Y-present
+SK-MEL-2	plate8	0.39586	3913	Y-present
+SK-MEL-2	plate9	0.454264	1935	Y-present
+SNU-1	plate1	0.240475	1601	Y-present
+SNU-1	plate10	0.244485	3264	Y-present
+SNU-1	plate11	0.270326	2423	Y-present
+SNU-1	plate12	0.200199	4016	Y-present
+SNU-1	plate13	0.19538	2078	Y-present
+SNU-1	plate14	0.202989	803	Y-present
+SNU-1	plate2	0.182381	2100	Y-present
+SNU-1	plate3	0.441758	455	Y-present
+SNU-1	plate4	0.30351	1453	Y-present
+SNU-1	plate5	0.264547	1856	Y-present
+SNU-1	plate6	0.228681	2357	Y-present
+SNU-1	plate7	0.336655	1405	Y-present
+SNU-1	plate8	0.262124	4021	Y-present
+SNU-1	plate9	0.319216	1582	Y-present
+SNU-423	plate1	0.321355	2922	Y-present
+SNU-423	plate10	0.274016	3175	Y-present
+SNU-423	plate11	0.306511	2734	Y-present
+SNU-423	plate12	0.277806	1987	Y-present
+SNU-423	plate13	0.296007	1152	Y-present
+SNU-423	plate14	0.3	2080	Y-present
+SNU-423	plate2	0.223684	5016	Y-present
+SNU-423	plate3	0.487432	2029	Y-present
+SNU-423	plate4	0.339044	2802	Y-present
+SNU-423	plate5	0.338462	3900	Y-present
+SNU-423	plate6	0.286424	3823	Y-present
+SNU-423	plate7	0.405797	1173	Y-present
+SNU-423	plate8	0.308187	2333	Y-present
+SNU-423	plate9	0.387597	1677	Y-present
+SW 1088	plate1	0.339332	389	Y-present
+SW 1088	plate10	0.318182	220	Y-present
+SW 1088	plate11	0.361702	188	Y-present
+SW 1088	plate12	0.303922	102	Y-present
+SW 1088	plate13	0.373333	75	Y-present
+SW 1088	plate14	0.311024	254	Y-present
+SW 1088	plate2	0.261981	626	Y-present
+SW 1088	plate3	0.512821	156	Y-present
+SW 1088	plate4	0.403333	300	Y-present
+SW 1088	plate5	0.345794	321	Y-present
+SW 1088	plate6	0.326984	315	Y-present
+SW 1088	plate7	0.432432	74	Y-present
+SW 1088	plate8	0.418033	122	Y-present
+SW 1088	plate9	0.464286	112	Y-present
+SW 1271	plate1	0.964103	390	Y-absent
+SW 1271	plate10	0.979592	392	Y-absent
+SW 1271	plate11	0.958065	310	Y-absent
+SW 1271	plate12	0.95942	345	Y-absent
+SW 1271	plate13	0.980769	208	Y-absent
+SW 1271	plate14	0.980843	261	Y-absent
+SW 1271	plate2	0.969456	753	Y-absent
+SW 1271	plate3	0.960784	102	Y-absent
+SW 1271	plate4	0.961905	420	Y-absent
+SW 1271	plate5	0.965066	458	Y-absent
+SW 1271	plate6	0.95572	542	Y-absent
+SW 1271	plate7	0.920732	164	Y-absent
+SW 1271	plate8	0.964646	396	Y-absent
+SW 1271	plate9	0.964824	199	Y-absent
+SW 900	plate1	0.944464	2863	Y-absent
+SW 900	plate10	0.965247	4086	Y-absent
+SW 900	plate11	0.955301	3669	Y-absent
+SW 900	plate12	0.966883	2929	Y-absent
+SW 900	plate13	0.950766	1828	Y-absent
+SW 900	plate14	0.960597	1675	Y-absent
+SW 900	plate2	0.95772	4210	Y-absent
+SW 900	plate3	0.938202	1068	Y-absent
+SW 900	plate4	0.960232	2590	Y-absent
+SW 900	plate5	0.958062	2766	Y-absent
+SW 900	plate6	0.955698	3431	Y-absent
+SW 900	plate7	0.949132	1612	Y-absent
+SW 900	plate8	0.960991	3230	Y-absent
+SW 900	plate9	0.942377	2204	Y-absent
+SW1417	plate1	0.953317	4070	Y-absent
+SW1417	plate10	0.973986	3575	Y-absent
+SW1417	plate11	0.963009	3190	Y-absent
+SW1417	plate12	0.969994	3366	Y-absent
+SW1417	plate13	0.963081	2194	Y-absent
+SW1417	plate14	0.961557	2055	Y-absent
+SW1417	plate2	0.959295	5110	Y-absent
+SW1417	plate3	0.955968	1885	Y-absent
+SW1417	plate4	0.964485	3407	Y-absent
+SW1417	plate5	0.961369	3624	Y-absent
+SW1417	plate6	0.964504	4085	Y-absent
+SW1417	plate7	0.952216	1444	Y-absent
+SW1417	plate8	0.969352	3687	Y-absent
+SW1417	plate9	0.960177	1808	Y-absent
+SW48	plate1	0.944878	2050	Y-absent
+SW48	plate10	0.964267	1875	Y-absent
+SW48	plate11	0.963907	1413	Y-absent
+SW48	plate12	0.970711	1673	Y-absent
+SW48	plate13	0.963415	984	Y-absent
+SW48	plate14	0.95231	1342	Y-absent
+SW48	plate2	0.963931	3022	Y-absent
+SW48	plate3	0.94373	622	Y-absent
+SW48	plate4	0.957951	1855	Y-absent
+SW48	plate5	0.955298	1812	Y-absent
+SW48	plate6	0.96174	2483	Y-absent
+SW48	plate7	0.964539	564	Y-absent
+SW48	plate8	0.963453	1888	Y-absent
+SW48	plate9	0.947735	861	Y-absent
+SW480	plate1	0.965124	10609	Y-absent
+SW480	plate10	0.97704	13066	Y-absent
+SW480	plate11	0.974157	11802	Y-absent
+SW480	plate12	0.976451	12994	Y-absent
+SW480	plate13	0.970779	7700	Y-absent
+SW480	plate14	0.970066	5913	Y-absent
+SW480	plate2	0.970274	14701	Y-absent
+SW480	plate3	0.95881	3059	Y-absent
+SW480	plate4	0.974079	9876	Y-absent
+SW480	plate5	0.971675	9956	Y-absent
+SW480	plate6	0.973326	13159	Y-absent
+SW480	plate7	0.973595	5302	Y-absent
+SW480	plate8	0.975979	13988	Y-absent
+SW480	plate9	0.968305	7099	Y-absent
+hTERT-HPNE	plate1	0.407458	3674	Y-present
+hTERT-HPNE	plate10	0.323034	3204	Y-present
+hTERT-HPNE	plate11	0.334947	3099	Y-present
+hTERT-HPNE	plate12	0.30825	2206	Y-present
+hTERT-HPNE	plate13	0.272727	1199	Y-present
+hTERT-HPNE	plate14	0.325441	2154	Y-present
+hTERT-HPNE	plate2	0.306503	6013	Y-present
+hTERT-HPNE	plate3	0.54703	808	Y-present
+hTERT-HPNE	plate4	0.418581	2917	Y-present
+hTERT-HPNE	plate5	0.442488	3634	Y-present
+hTERT-HPNE	plate6	0.367396	4619	Y-present
+hTERT-HPNE	plate7	0.415129	1084	Y-present
+hTERT-HPNE	plate8	0.326413	2264	Y-present
+hTERT-HPNE	plate9	0.407767	1545	Y-present

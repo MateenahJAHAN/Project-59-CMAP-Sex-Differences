@@ -1,0 +1,4 @@
+line	plates	matched_per_group	n_genes	mean	ci_lo	ci_hi	control_min	control_median	control_max	n_controls_finite	n_controls_below_Y	n_controls_above_Y
+A549	14	8539	4	-2.44649	-2.66915	-2.23644	-0.201806	-0.0191029	0.238553	20	0	20
+LoVo	14	7094	7	-0.157446	-0.218932	-0.0926248	-0.126711	-0.0176876	0.107965	20	0	20
+NCI-H460	12	3139	8	-0.192339	-0.295194	-0.0946118	-0.163311	0.0598666	0.180707	20	0	20

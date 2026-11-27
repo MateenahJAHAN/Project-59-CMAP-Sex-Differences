@@ -1,0 +1,17 @@
+tissue	n_group0	n_group1	kept
+Bladder	1	1	False
+Bone	13	4	True
+Central Nervous System	9	2	True
+Esophagus	2	7	True
+Haematopoietic and Lymphoid	26	10	True
+Head and Neck	9	8	True
+Kidney	9	5	True
+Large Intestine	0	1	False
+Liver	0	1	False
+Lung	10	12	True
+Pancreas	0	2	False
+Peripheral Nervous System	9	4	True
+Skin	4	4	True
+Soft Tissue	1	3	False
+Stomach	1	2	False
+Thyroid	2	0	False

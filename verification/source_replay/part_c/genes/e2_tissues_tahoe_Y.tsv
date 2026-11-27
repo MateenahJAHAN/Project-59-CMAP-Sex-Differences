@@ -1,0 +1,11 @@
+tissue	n_group0	n_group1	kept
+Bladder/Urinary Tract	1	0	False
+Bowel	2	2	True
+CNS/Brain	3	0	False
+Esophagus/Stomach	1	1	True
+Kidney	0	1	False
+Liver	2	0	False
+Lung	5	6	True
+Pancreas	1	4	True
+Peripheral Nervous System	1	0	False
+Skin	2	1	True

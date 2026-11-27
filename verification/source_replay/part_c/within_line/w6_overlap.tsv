@@ -1,0 +1,5 @@
+pair	added_beyond_plan	n_W2_first	n_W2_second	n_overlap	n_overlap_same_sign	n_tested_both	spearman_rho	spearman_p
+A549 vs LoVo	False	256	98	6	3	10736	0.00956513	0.321688
+A549 vs NCI-H460	False	256	0	0	0	10908	0.00222942	0.815903
+LoVo vs NCI-H460	True	98	0	0	0	10679	0.0630677	6.88667e-11
+all three lines	True			0	0			

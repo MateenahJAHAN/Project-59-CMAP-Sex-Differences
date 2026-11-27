@@ -1,0 +1,34 @@
+line_col	model_name	RRID	tissue	state	y_low	label_table_annotated_sex	part_a_state	organ	included	exclusion_reason
+CVCL_0131	A-172	CVCL_0131	CNS/Brain	y_score_at_or_above_cutoff	0	Male	XY	CNS/Brain	False	tissue has < 1 line(s) in a group
+CVCL_1055	A-427	CVCL_1055	Lung	y_score_at_or_above_cutoff	0	Male	XY	Lung	True	
+CVCL_1056	A498	CVCL_1056	Kidney	y_score_below_cutoff	1	conflict	discordant	Kidney	False	tissue has < 1 line(s) in a group
+CVCL_0023	A549	CVCL_0023	Lung	y_score_at_or_above_cutoff	0	Male	XY	Lung	True	
+CVCL_1097	C32	CVCL_1097	Skin	y_score_at_or_above_cutoff	0	Male	XY	Skin	True	
+CVCL_1119	CFPAC-1	CVCL_1119	Pancreas	y_score_below_cutoff	1	Male	Y-lost	Pancreas	True	
+CVCL_1125	CHP-212	CVCL_1125	Peripheral Nervous System	y_score_at_or_above_cutoff	0	Male	XY	Peripheral Nervous System	False	tissue has < 1 line(s) in a group
+CVCL_0218	COLO 205	CVCL_0218	Bowel	y_score_below_cutoff	1	Male	Y-lost	Bowel	True	
+CVCL_1239	H4	CVCL_1239	CNS/Brain	y_score_at_or_above_cutoff	0	Male	XY	CNS/Brain	False	tissue has < 1 line(s) in a group
+CVCL_0292	HCT15	CVCL_0292	Bowel	y_score_at_or_above_cutoff	0	Male	XY	Bowel	True	
+CVCL_1098	HepG2/C3A	CVCL_1098	Liver	y_score_at_or_above_cutoff	0	Male	XY	Liver	False	tissue has < 1 line(s) in a group
+CVCL_0334	Hs 766T	CVCL_0334	Pancreas	y_score_below_cutoff	1	Male	Y-lost	Pancreas	True	
+CVCL_C466	hTERT-HPNE	CVCL_C466	Pancreas	y_score_at_or_above_cutoff	0		XY	Pancreas	True	
+CVCL_0359	J82	CVCL_0359	Bladder/Urinary Tract	y_score_at_or_above_cutoff	0	Male	XY	Bladder/Urinary Tract	False	tissue has < 1 line(s) in a group
+CVCL_0371	KATO III	CVCL_0371	Esophagus/Stomach	y_score_below_cutoff	1	Male	Y-lost	Esophagus/Stomach	True	
+CVCL_0399	LoVo	CVCL_0399	Bowel	y_score_at_or_above_cutoff	0	Male	XY	Bowel	True	
+CVCL_1381	LOX-IMVI	CVCL_1381	Skin	y_score_below_cutoff	1	Male	Y-lost	Skin	True	
+CVCL_0428	MIA PaCa-2	CVCL_0428	Pancreas	y_score_below_cutoff	1	Male	Y-lost	Pancreas	True	
+CVCL_1495	NCI-H1792	CVCL_1495	Lung	y_score_below_cutoff	1	Male	Y-lost	Lung	True	
+CVCL_1517	NCI-H2030	CVCL_1517	Lung	y_score_below_cutoff	1	Male	Y-lost	Lung	True	
+CVCL_1547	NCI-H23	CVCL_1547	Lung	y_score_below_cutoff	1	Male	Y-lost	Lung	True	
+CVCL_0459	NCI-H460	CVCL_0459	Lung	y_score_at_or_above_cutoff	0	Male	XY	Lung	True	
+CVCL_1571	NCI-H596	CVCL_1571	Lung	y_score_at_or_above_cutoff	0	Male	XY	Lung	True	
+CVCL_1577	NCI-H661	CVCL_1577	Lung	y_score_at_or_above_cutoff	0	Male	XY	Lung	True	
+CVCL_0480	PANC-1	CVCL_0480	Pancreas	y_score_below_cutoff	1	Male	Y-lost	Pancreas	True	
+CVCL_1693	SHP-77	CVCL_1693	Lung	y_score_below_cutoff	1	Male	Y-lost	Lung	True	
+CVCL_0069	SK-MEL-2	CVCL_0069	Skin	y_score_at_or_above_cutoff	0	Male	XY	Skin	True	
+CVCL_0099	SNU-1	CVCL_0099	Esophagus/Stomach	y_score_at_or_above_cutoff	0	Male	XY	Esophagus/Stomach	True	
+CVCL_0366	SNU-423	CVCL_0366	Liver	y_score_at_or_above_cutoff	0	Male	XY	Liver	False	tissue has < 1 line(s) in a group
+CVCL_1715	SW 1088	CVCL_1715	CNS/Brain	y_score_at_or_above_cutoff	0	Male	XY	CNS/Brain	False	tissue has < 1 line(s) in a group
+CVCL_1716	SW 1271	CVCL_1716	Lung	y_score_below_cutoff	1	Male	Y-lost	Lung	True	
+CVCL_1731	SW 900	CVCL_1731	Lung	y_score_below_cutoff	1	Male	Y-lost	Lung	True	
+CVCL_0546	SW480	CVCL_0546	Bowel	y_score_below_cutoff	1	Male	Y-lost	Bowel	True	
