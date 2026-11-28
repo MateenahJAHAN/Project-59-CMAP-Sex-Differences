@@ -143,8 +143,8 @@ drug-perturbation cell lines}
 \section*{Abstract}\label{abstract}
 \addcontentsline{toc}{section}{Abstract}
 
-Recorded donor sex may differ from sex-chromosome expression in cultured
-cells. We scored 8 Y-chromosome genes and XIST in vehicle-treated
+Cultured cell lines can lack expression of the sex-chromosome genes
+that their recorded donor sex implies. We scored 8 Y-chromosome genes and XIST in vehicle-treated
 Tahoe-100M cells and classified each line as Y only, XIST only, both or
 neither. Of 49 lines with a donor-sex label, 27 lacked the expression
 pattern usually associated with it. Both scores were low in 14 of 33
@@ -153,13 +153,14 @@ Label-independent patterns agreed with bulk RNA-seq of other cultures
 for 47 of 49 lines. We assembled expression-state records for 1,123
 lines across three perturbation atlases and public bulk RNA-seq.
 
-We also applied an internally specified analysis plan to LINCS2020 L1000
-responses from 41 lines in 11 lineages and 114 compounds. The
-panel-level tests detected no association with Y expression or XIST. The
-pooled Y estimate remained compatible with a difference whose magnitude
-exceeded the 20\% margin, the XIST vehicle control raised a calibration
-concern, and post hoc simulations showed low sensitivity. The
-drug-response analysis is inconclusive. Measured expression and recorded
+Under an internally specified analysis plan, we then tested whether Y or
+XIST expression is associated with LINCS2020 L1000 responses to 114
+compounds in 41 lines from 11 lineages. The panel-level tests detected
+no association with either marker. The drug-response analysis is
+nonetheless inconclusive, because the pooled Y estimate could not exclude
+a difference larger than the 20\% margin, the XIST vehicle control
+raised a calibration concern, and post hoc simulations showed low
+sensitivity. Measured expression and recorded
 donor sex describe different properties of a cell line and should be
 reported separately.
 
@@ -224,7 +225,7 @@ lines}\label{part-a-measured-states-in-drug-atlas-cell-lines}
 \subsubsection{The label audit}\label{the-label-audit}
 
 In the 2,205,786 vehicle (DMSO) cells of the 50 Tahoe-100M lines, grown
-in the same pooled culture as the treated cells, we scored XIST and a Y
+in the same pooled culture as the treated cells, we measured XIST and a Y
 score (the mean of 8 Y-chromosome genes) and set each cut-off at the
 density minimum between the score's two modes (Methods).
 
@@ -289,8 +290,9 @@ The label-independent expression patterns agreed with external bulk
 RNA-seq of other cultures for 47 of 49 lines (Figure 3A; Table 2). The
 two different patterns were COLO 205, near the Y cut-off, and the
 low-confidence NCI-H596, called from 345 cells (Note S9). State names agreed for 46 of 49 lines. Both cultures of A498
-expressed XIST alone. Tahoe calls this pattern discordant in a male-labelled
-line. The bulk RNA-seq rule calls the same pattern XX-like regardless of donor label.
+expressed XIST alone; the Tahoe rule calls this pattern discordant in a
+male-labelled line, and the bulk RNA-seq rule calls it XX-like whatever
+the donor label.
 
 For EmeraldBay, which cultured 47 shared lines separately, 40 of the 41
 patterns called with high or medium confidence in both sources agreed
@@ -307,8 +309,8 @@ male-labelled lines with neither marker, 13 lacked AMELY in their STR
 profile, consistent with loss of the measured locus in those stocks.
 AMELY can be deleted independently of other Y loci (Steinlechner et
 al.~2002; Thangaraj, Reddy and Singh 2002), and the STR profiles came
-from other stocks. They cannot establish the structure of the Y
-chromosome in the assayed cultures or resolve XIST status. Cancer cells
+from other stocks. STR profiles cannot show the structure of the Y
+chromosome in the assayed cultures, or XIST status. Cancer cells
 can express XIST from an active X chromosome (Sirchia et al.~2009).
 
 \begin{longtable}[]{@{}
@@ -390,8 +392,8 @@ with external RNA-seq contribute 139 rows after two names for NCI-H1975
 are merged. Of 128 donor-labelled LINCS2020 lines with a resolved RNA-seq
 state, 61 were classified as Y-lost, XIST-lost or discordant (Note S10). Across the broader annotation comparison, the CMap and
 Cellosaurus labels agreed for all 141 named lines checked. The
-correlation between inferred L1000 and CCLE Y scores used the 124 lines
-with both scores (Spearman 0.21; Note S1). Among GDSC2 and PRISM lines with RNA measurements,
+Y scores inferred from L1000 correlated only weakly with CCLE Y scores
+(Spearman 0.21 over the 124 lines with both; Note S1). Among GDSC2 and PRISM lines with RNA measurements,
 Y expression was low in 272 of 579 male-labelled lines and XIST was low
 in 125 of 300 female-labelled lines (Note S10).
 
@@ -452,8 +454,8 @@ hoc)}\label{sensitivity-of-the-test-post-hoc}
 The pre-specified positive control, AMG-232 by TP53 status, ranked 1 of
 114 (p = 0.0008; Methods). After inspecting the main results, we
 assessed panel-level calibration and sensitivity. In simulations with
-random labels within lineage, rejection was less frequent than the
-nominal threshold for both marker terms. The same panel-level test did
+random labels within lineage, the panel test rejected less often than
+its nominal rate for both marker terms. The same panel-level test did
 not detect TP53 status across the panel (p = 0.1424; Figure 4C),
 although 6 compounds reached q \textless{} 0.1 when analysed separately.
 
@@ -462,9 +464,9 @@ power at 30.9\% for Y and 30.2\% for XIST. Increasing every drug-response
 vector in the labelled group by 20\% led the panel test to reject in
 59 of 1,000 assignments for Y and 28 for XIST. The 95\% interval for the
 vehicle-referenced pooled difference excluded zero in 301 and 396
-assignments, respectively (Figure S3, Note S17). Only
-344 of the 4,519 line-by-compound responses used a signature built from
-more than one well.
+assignments, respectively (Figure S3, Note S17). Most
+line-by-compound responses rested on a single well; only 344 of the
+4,519 used a signature built from more than one well.
 
 \subsubsection{Pooled response size}\label{pooled-response-size}
 
@@ -582,9 +584,9 @@ the rule applies & p = 0.2543 (T\textsubscript{c} rank 25) \\
 \subsubsection{Exploratory follow-ups}\label{exploratory-follow-ups}
 
 Two exploratory vehicle-referenced analyses gave conflicting results for
-XIST (Note S18; Table S14). Subtracting a line's level-5 vehicle
-response can add a shared component to every compound, which complicates
-the interpretation.
+XIST (Note S18; Table S14). One of them subtracts a line's level-5 vehicle
+response, which can add a shared component to every compound, so its
+result is hard to interpret.
 
 \section{Discussion}\label{discussion}
 
@@ -594,27 +596,26 @@ labels}\label{measured-expression-and-donor-labels}
 The Tahoe-100M vehicle cells show that a donor-sex label can be a poor
 proxy for the sex-chromosome genes expressed in culture. The same
 distinction matters when RNA-seq comes from a different culture of the
-same line. For questions about expression, Table S1 provides the
-pattern, culture and call confidence. Calls supported by few cells,
-patterns that change across data sources and partial Y expression
-warrant additional measurements (Note S9). Donor sex remains relevant to
-questions about the donor.
+same line. For questions about expression, Table S1 gives each line's
+pattern, culture and call confidence; calls from few cells, patterns
+that change between data sources and partial Y expression need further
+measurement (Note S9). For questions about the donor, recorded donor sex
+is still the relevant variable.
 
 \subsection{Interpretation of the drug-response
 test}\label{interpretation-of-the-drug-response-test}
 
-The internally specified LINCS2020 analysis detected no
-compound-specific association under its decision rules. The post hoc
-calibration checks and broad effect intervals show that the study could
-miss differences of biological interest. Performance on the AMG-232
-positive control established that the pipeline could detect one large
-effect. The panel-level test was insensitive to TP53 status across the
-full set of compounds.
+Under its decision rules, the internally specified LINCS2020 analysis
+detected no compound-specific association, but the post hoc calibration
+checks and the broad effect intervals show that it could miss
+differences of biological interest. The pipeline did detect one large
+effect, the AMG-232 positive control, yet the panel-level test was
+insensitive to TP53 status across the full set of compounds.
 
-The Y estimate was sensitive to response scale. The XIST vehicle result
-and conflicting exploratory analyses make the isolated threshold
-crossing difficult to interpret. Together, these findings leave the
-drug-response question open.
+The Y estimate changed with the response scale, and the isolated
+threshold crossing is hard to interpret given the XIST vehicle result
+and the conflicting exploratory analyses. The drug-response question
+remains open.
 
 \subsection{Earlier findings by sex in cell
 lines}\label{earlier-findings-by-sex-in-cell-lines}
@@ -625,8 +626,8 @@ between expressed patterns and donor labels (Shohat, Vol and Shifman
 (Zeltser et al.~2025, preprint) mix different expression patterns and
 can pick up lineage differences or traits associated with marker loss.
 Adding Y-gene expression to the label can reduce this risk (Saha et
-al.~2024). A Y-gene axis of drug response reflects measured expression
-in the cultures assayed.
+al.~2024). Drug response analysed against Y-gene expression describes the
+cultures assayed.
 
 \subsection{Limitations}\label{limitations}
 
@@ -645,8 +646,8 @@ in the cultures assayed.
   \textbf{Prior data inspection.} The internal Part B plan followed
   exploratory work with the same data and was held in the analysis
   repository without independent registration. The full Tahoe-100M
-  analysis includes the pilot cells. These features limit the evidential
-  independence of both analyses.
+  analysis includes the pilot cells. So neither analysis is fully
+  independent of data that had already been seen.
 \item
   \textbf{Cell-level measurements.} Ambient RNA was measured, but the
   pseudobulks were not corrected for it (Note S11). The
@@ -664,8 +665,8 @@ versus lines expressing neither, motivated by their shared effects on
 autosomal expression (San Roman et al.~2024). It would use expression
 measurements from the same cultures as drug exposures, wells as the
 experimental units (Huang 2026, preprint), and responses referenced to
-same-plate vehicle wells. Demonstrating sensitivity before analysis
-would help interpret the result.
+same-plate vehicle wells. Its sensitivity should be shown before the
+analysis is run.
 
 \section{Methods}\label{methods}
 
@@ -703,8 +704,8 @@ or above its cut-off is high.
 
 The two calls give each line a label-independent pattern: Y only, XIST
 only, both or neither. The label-dependent comparison combines the
-pattern with the Cellosaurus label using Table S3. The release table
-retains the original category codes. In the text, low Y and low XIST
+pattern with the Cellosaurus label using Table S3. The released state table
+keeps the original category codes. In the text, low Y and low XIST
 refer to expression below the stated cut-off; chromosome structure
 requires a separate assay. The Yp and Yq calls give the Y-arm pattern,
 read only for male-labelled lines.
@@ -723,10 +724,10 @@ lines with both arm scores low (Note S11).
 \subsubsection{Implementation and cross-source
 agreement}\label{implementation-and-cross-source-agreement}
 
-Two implementations of the same written specification produced the same
+Two programs written from the same specification produced the same
 expression and confidence calls for all 50 Tahoe-100M lines (Note S4).
-This checks how the specification was applied. The cross-source
-comparisons in Table 2 assess agreement with other cultures and assays.
+That agreement checks the code; the cross-source comparisons in Table 2
+check the calls against other cultures and assays.
 
 A pilot of 26,979 Tahoe-100M cells informed the expression rules and had
 already revealed label mismatches. Those cells remain in the full
@@ -801,8 +802,8 @@ Y-only with XIST-only lines, closest to the original question, could not
 be tested: with 9 lines (4 vs 5) in 3 lineages, the planned analysis
 could not calibrate its null (Note S16).
 
-\subsubsection{Model and what each coefficient
-compares}\label{model-and-what-each-coefficient-compares}
+\subsubsection{Model and
+coefficients}\label{model-and-what-each-coefficient-compares}
 
 For each compound and landmark gene, ordinary least squares regresses
 the line response on lineage fixed effects, a TP53 covariate (the Cell

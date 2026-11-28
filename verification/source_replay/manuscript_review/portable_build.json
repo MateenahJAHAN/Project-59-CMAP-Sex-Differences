@@ -10,13 +10,13 @@
       "image": [],
       "links": []
     },
-    "identical_pdf_bytes": false,
+    "identical_pdf_bytes": true,
     "matches": true
   },
   {
     "file": "supplement.pdf",
-    "released_pages": 32,
-    "rebuilt_pages": 32,
+    "released_pages": 33,
+    "rebuilt_pages": 33,
     "link_annotations": 4,
     "dpi": 144,
     "changed_pages": {
@@ -24,7 +24,7 @@
       "image": [],
       "links": []
     },
-    "identical_pdf_bytes": false,
+    "identical_pdf_bytes": true,
     "matches": true
   },
   {
