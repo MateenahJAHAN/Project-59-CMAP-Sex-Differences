@@ -1,6 +1,6 @@
 # Reproducing Project 59
 
-The paper has three analyses. Part A measures sex-chromosome expression and checks those measurements against independent assays. Part B tests the measured markers against drug response in LINCS2020. Part C, added afterwards, checks per-cell calls of Y loss and compares expression by Y or XIST status. The numbered fellowship phases precede the paper. Their original notebooks, results and replay differences are preserved in the [phase guide](fellowship/README.md).
+The paper has two analyses. Part A measures sex-chromosome expression and checks those measurements against independent assays. Part B tests the measured markers against drug response in LINCS2020. Two later follow-ups are reported separately from the paper: marker persistence in treated cultures, and per-cell calls of Y loss, which the repository files as Part C. The numbered fellowship phases precede the paper. Their original notebooks, results and replay differences are preserved in the [phase guide](fellowship/README.md).
 
 ## Start from GitHub
 
@@ -13,7 +13,7 @@ python3 reproduce.py verify
 python3 reproduce.py all --work ../p59-run --workers 4
 ```
 
-`verify` runs offline. It rechecks the phase summaries, the Part A, B and C evidence, and the seven released figures of Parts A and B. It recalculates the 66 points in Figure S3 from the archived assignment records. The `all` command starts the numbered fellowship analyses, runs the three manuscript parts, repeats the planted-effect experiment, draws the figures from those outputs and compiles the two PDFs. The resulting paper and supplement are in `../p59-run/paper-from-run/`. Keep the work directory between stages.
+`verify` runs offline. It rechecks the phase summaries, the Part A and B evidence, the Part C tables and all seven released figures. It recalculates the 66 points in Figure S3 from the archived assignment records. The `all` command starts the numbered fellowship analyses, runs both manuscript parts and Part C, repeats the planted-effect experiment, draws the figures from those outputs and compiles the two PDFs and the Part C note. The resulting paper and supplement are in `../p59-run/paper-from-run/`, and the note in `../p59-run/part-c-note/`. Keep the work directory between stages.
 
 ## Run just the analysis you need
 
@@ -21,7 +21,7 @@ Run each command from the repository root. The same `--work` path lets one stage
 
 | Command after `python3 reproduce.py` | Starting material | Results under the work directory |
 |---|---|---|
-| `paper --work ../p59-run` | Released numerical tables and TeX sources | `paper/manuscript.pdf`, `paper/supplement.pdf` and the newly drawn figure PDFs |
+| `paper --work ../p59-run` | Released numerical tables and TeX sources | `paper/manuscript.pdf`, `paper/supplement.pdf` and seven newly drawn figure PDFs |
 | `fellowship --work ../p59-run` | Broad L1000, GTEx and the archived Phase 8 drug counts | `fellowship-results/`, including the eight phase outputs and comparisons with the archived results |
 | `part-b --work ../p59-run` | Broad signature and well matrices, bulk RNA and covariate sources | `results/G/` for the registered panel tests, controls and calibration, `capture/` for the permutation arrays, and `results/figure4/` for its draws and effect intervals |
 | `part-a --work ../p59-run` | Tahoe-100M, EmeraldBay, sci-Plex, independent bulk RNA and cell-line annotations | `results/tahoe/latest/`, `results/F1/`, `results/F2/`, `results/str/`, `results/depth_matching/` and the complete `results/supplement/supplementary_table_S1.tsv` |
@@ -30,10 +30,11 @@ Run each command from the repository root. The same `--work` path lets one stage
 | `claims --work ../p59-run` | Completed Parts A and B, including the locally reconstructed Table S1 | `results/claims/` for the 96 claim comparisons, the line roster and coverage |
 | `l1000 --work ../p59-run` | Part B bulk RNA states and 2,800 control wells from the provider matrix | `results/l1000/` for the independent L1000 marker-score diagnostic |
 | `power --work ../p59-run --workers 4` | The completed Part B tensors, model design, calibration and permutation captures | `power/raw/` for 1,000 assignment checkpoints and `power/results/` for detection rates, coverage and diagnostics |
-| `paper-from-run --work ../p59-run` | Completed Parts A, B and C and planted-effect simulation | `plot-inputs/`, the redrawn figures and both PDFs in `paper-from-run/` |
+| `paper-from-run --work ../p59-run` | Completed Parts A, B and planted-effect simulation | `plot-inputs/`, seven redrawn figures and both PDFs in `paper-from-run/` |
+| `part-c-note --work ../p59-run` | The Part C tables of the run, or the released tables if `part-c` has not been run | `part-c-note/y_loss_note.pdf` and its three figures |
 | `follow-up --work ../p59-run` | Tahoe's 2.29 GB cell-annotation file and the released treated-well and repeat-plate tables | `marker_stability/`, including a cell-by-cell recovery recount and regenerated marker, landmark-expression and donor-label analyses |
 
-The follow-up is a separate study. Its [source guide](analysis/marker_stability/README.md) describes the full cell recount and gives the commands for the independent COLO 205 RNA and DNA assays.
+The follow-up is a separate study. Its [source guide](analysis/marker_stability/README.md) describes the full cell recount and gives the commands for the independent COLO 205 RNA and DNA assays. Part C is the second follow-up, with its own [guide](analysis/part_c/README.md) and [note](manuscript/followups/part_c/y_loss_calls.pdf).
 
 ## Downloads and runtime
 

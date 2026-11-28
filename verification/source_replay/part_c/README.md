@@ -1,6 +1,6 @@
 # Part C tables
 
-These are the results of the three Part C analyses and the inputs of the figure scripts `fig5_percell.py`, `fig6_genes.py` and `fig7_within_line.py`. [The analysis guide](../../../analysis/part_c/) gives the plans, the code and the findings.
+These are the results of the three Part C analyses and the inputs of the [figure scripts](../../../analysis/part_c/note/plotting/) of the follow-up note. [The analysis guide](../../../analysis/part_c/) gives the plans, the code and the findings.
 
 | Folder | Analysis |
 |---|---|

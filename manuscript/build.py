@@ -7,9 +7,8 @@ import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
-FIGURES = ("fig1_design", "fig2_label_vs_pattern", "fig3_agreement", "fig4_partB", "fig5_percell", "fig6_genes", "fig7_within_line",
+FIGURES = ("fig1_design", "fig2_label_vs_pattern", "fig3_agreement", "fig4_partB",
            "figS1_ambient", "figS2_a549", "figS3_power")
-ABSTRACT = "graphical_abstract"       # drawn by its own script from a content file and the Part A state table
 
 
 def draw(destination, inputs):
@@ -25,11 +24,6 @@ def draw(destination, inputs):
             figure, _ = module.build(inputs)
             p59style.save(figure, str(destination / name))
         print(f"Rendered {name}", flush=True)
-    plotting = HERE / "plotting"
-    subprocess.run([sys.executable, "-B", plotting / f"{ABSTRACT}.py", "--content", plotting / f"{ABSTRACT}.json",
-                    "--states", inputs / "part_a/tables/partA_local_states.tsv", "--style", plotting,
-                    "--out", destination / ABSTRACT], check=True)
-    print(f"Rendered {ABSTRACT}", flush=True)
 
 
 def main():
@@ -38,7 +32,7 @@ def main():
     parser.add_argument("--inputs", type=Path, default=HERE.parent / "verification/source_replay",
                         help="Root of the published numerical tables, or an equivalent reconstructed directory")
     choice = parser.add_mutually_exclusive_group()
-    choice.add_argument("--figures-only", action="store_true", help="Render the figures and skip typesetting")
+    choice.add_argument("--figures-only", action="store_true", help="Render seven figures and skip typesetting")
     choice.add_argument("--use-released-figures", action="store_true", help="Typeset the papers with the supplied figure PDFs")
     args = parser.parse_args()
     target = args.out.resolve()
@@ -50,7 +44,7 @@ def main():
     figures = target / "figures"
     figures.mkdir(parents=True, exist_ok=True)
     if args.use_released_figures:
-        for name in FIGURES + (ABSTRACT,):
+        for name in FIGURES:
             shutil.copy2(HERE / "figures" / f"{name}.pdf", figures)
     else:
         draw(figures, args.inputs.resolve())
