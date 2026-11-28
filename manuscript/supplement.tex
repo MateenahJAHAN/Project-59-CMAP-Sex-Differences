@@ -201,7 +201,7 @@ drug-perturbation cell lines}
   Note S21. Genes that differ between lines by Y or XIST expression
   (Tables S18 and S19)
 \item
-  Note S22. Cells without a Y UMI inside one line (Tables S20 and S21)
+  Note S22. Cells with and without a Y UMI within one line (Tables S20 and S21)
 \end{itemize}
 
 References are listed in the manuscript.
@@ -2325,20 +2325,21 @@ marker-negative cells in A549 and SW48. Those cells appear in the full
 dataset. An earlier analysis classified 61 of 128 donor-labelled LINCS2020 lines with
 resolved RNA-seq states as Y-lost, XIST-lost or discordant (Note S10).
 
-\section{Part C: calls for single cells, and expression by Y
+\section{Part C: per-cell calls of Y loss, and expression by Y
 status}\label{part-c-calls-for-single-cells-and-expression-by-y-status}
 
-Part C was added after Parts A and B. Figures 5 to 7 are in the
-manuscript.
+Part C was added on 27 November 2026, after Parts A and B, in response
+to a single-cell atlas of Y loss (Fan et al.~2026). Its three analyses
+are exploratory and post hoc. Each had a written plan, hashed before its
+first run and kept with the code; none of the plans was registered. Each
+note below says what was known when its plan was fixed and which steps
+were added after the planned run. Figures 5 to 7 are in the manuscript.
 
 \subsection{Note S20. Per-cell calls of Y loss}\label{note-s20.-per-cell-calls-of-y-loss}
 
-\textbf{Plan and order.} This analysis was added on 27 November 2026,
-after Parts A and B, in response to a single-cell atlas of Y loss (Fan
-et al.~2026). A written plan was hashed before the first run and is kept
-with the code. It was not registered. The direction of the main result
-was known from Notes S11 and S12: many cells of lines that express Y
-genes have no Y UMI.
+\textbf{Plan and order.} The direction of the main result was known in
+advance from Notes S11 and S12: many cells of lines that express Y genes
+have no Y UMI.
 
 \textbf{Published rule.} The published rule (Fan et al.~2026) sums the
 expression of nine Y genes in each cell, estimates a kernel density of
@@ -2556,10 +2557,10 @@ above. The thinning seeds were 20261127 plus the replicate number plus
 replicate number, so that the depths do not share draws.
 
 \textbf{Second implementation.} A second program, written from the plan
-without access to the first, gave the same threshold, the same counts of
-cells called differently by the three rules, the same AUC overall and in
-each depth bin, and shares for all 50 lines that agreed to within $5
-\times 10^{-7}$.
+without access to the first, reproduced the threshold, the counts of
+cells called differently by the three rules and the AUC overall and in
+each depth bin, and its shares for all 50 lines were within $5
+\times 10^{-7}$ of the first.
 
 \textbf{Limits.} The reference classes describe lines. A real Y-negative
 population inside a Y-present line would count here as an error of the
@@ -2574,13 +2575,12 @@ that a cell has or lacks a Y chromosome.
 \subsection{Note S21. Genes that differ between lines by Y or XIST
 expression}\label{note-s21.-genes-that-differ-between-lines}
 
-\textbf{Plan and order.} This analysis is exploratory and post hoc. The
-plan was hashed on 27 November 2026 before any genome-wide comparison of
-expression by Y state had been computed. An addendum on which rows of
-the Cell Model Passports file to use was recorded after that file had
-been inspected for its columns, sources and missing values, and before
-either implementation had computed a comparison from it. The plan was
-not registered.
+\textbf{Plan and order.} The plan was hashed before any genome-wide
+comparison of expression by Y state had been computed. An addendum on
+which rows of the Cell Model Passports file to use was recorded after
+that file had been inspected for its columns, sources and missing
+values, and before either implementation had computed a comparison from
+it.
 
 \textbf{Lines.} The label table of Part A gave 368 male-labelled lines
 outside sex-specific lineages with a CCLE state of XY or Y-lost that are
@@ -2780,11 +2780,11 @@ autosomal q was 0.054). The expression values of the three datasets are
 on different scales (RPKM, TPM and CPM), so differences are compared in
 sign and significance, not in size.
 
-\subsection{Note S22. Cells without a Y UMI inside one
+\subsection{Note S22. Cells with and without a Y UMI within one
 line}\label{note-s22.-cells-without-a-y-umi-inside-one-line}
 
-\textbf{Plan and order.} The plan was hashed on 27 November 2026 after
-the per-cell analysis (Note S20) and before any gene other than the
+\textbf{Plan and order.} The plan was hashed after the per-cell
+analysis (Note S20) and before any gene other than the
 markers had been compared between cells with and without a Y UMI. It
 fixed the reading of the result (Methods). The comparison of
 pseudoautosomal genes was added after the planned run and is

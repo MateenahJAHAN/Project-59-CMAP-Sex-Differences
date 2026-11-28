@@ -61,7 +61,7 @@ def build(inputs):
     ax.annotate(V.fmt_minus(f"{a549['mean']:.2f}"), xy=(2.34, a549["mean"]), xytext=(-9, 0), textcoords="offset points",
                 ha="right", va="center", fontsize=7, color=S.TEXT)
     ax.set_ylim(-3.1, 0.75)
-    ax.set_ylabel("log2 ratio, cells without over with a Y UMI")
+    ax.set_ylabel("log2 ratio: cells without a Y UMI / cells with one")
     S.panel(ax, "A", "Other Y genes", "not used to form the groups")
 
     # B: pseudoautosomal genes, with the spread of all other tested genes
@@ -77,8 +77,8 @@ def build(inputs):
                    zorder=5)
         info["rows"].append(dict(panel="B", line=name, par1_genes=int(len(g)), mean=float(s["par1_mean_effect"])))
     ax.annotate(V.fmt_minus(f"{src['par_summary']['A549']['par1_mean_effect']:.2f}"),
-                xy=(2.36, src["par_summary"]["A549"]["par1_mean_effect"]), xytext=(7, 0), textcoords="offset points",
-                ha="left", va="center", fontsize=7, color=S.TEXT)
+                xy=(2.36, src["par_summary"]["A549"]["par1_mean_effect"]), xytext=(-3, 7), textcoords="offset points",
+                ha="left", va="bottom", fontsize=7, color=S.TEXT)
     ax.set_ylim(-1.25, 0.75)
     S.panel(ax, "B", "Pseudoautosomal genes", "PAR1: a copy on X and on Y")
 

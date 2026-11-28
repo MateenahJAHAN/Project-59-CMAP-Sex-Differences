@@ -64,8 +64,10 @@ def build(inputs):
     ax.set_ylim(0, 26)
     ax.set_ylabel("−log10 p")
     pick = par.sort_values("nlp", ascending=False).head(4)
-    S.place_labels(ax, pick.discovery_effect.to_numpy(), pick.nlp.to_numpy(), pick.symbol.tolist(), fontsize=6.5,
-                   avoid_xy=np.c_[y[y.hit].discovery_effect, y[y.hit].nlp])
+    for row in pick.itertuples():
+        ax.annotate(row.symbol, xy=(row.discovery_effect, row.nlp), xytext=(0.09, row.nlp), ha="left", va="center",
+                    fontsize=6.5, color=S.TEXT,
+                    arrowprops=dict(arrowstyle="-", color=S.TEXT2, linewidth=0.5, shrinkA=1, shrinkB=3))
     S.panel(ax, "A", "Without Y expression",
             f"{summary['Y']['genes_tested']:,} genes; male-labelled lines")
 
@@ -93,7 +95,7 @@ def build(inputs):
     par, xo, au = volcano(ax, x, info, "C")
     ax.set_xlim(-1.25, 1.25)
     ax.set_ylim(0, 15)
-    for symbol, offset, ha in (("KDM5C", (26, 0), "left"), ("JPX", (26, 0), "left"), ("RPS4X", (-9, -16), "right")):
+    for symbol, offset, ha in (("KDM5C", (34, 0), "left"), ("JPX", (29, 0), "left"), ("RPS4X", (-9, -16), "right")):
         row = xo[xo.symbol == symbol].iloc[0]
         ax.annotate(symbol, xy=(row.discovery_effect, row.nlp), xytext=offset, textcoords="offset points", ha=ha,
                     va="center", fontsize=6.5, color=S.TEXT,

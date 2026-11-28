@@ -54,8 +54,10 @@ def build(inputs):
     ax.set_yscale("log")
     ax.set_xlim(-0.15, 8)
     ax.set_ylim(2e-3, 5)
-    S.cutoff(ax, thr, "x", f"valley, {thr:.2f}", where=0.30)
-    ax.set_xlabel("Per-cell score (sum of ln(1 + counts per 10,000) over 8 Y genes)")
+    S.cutoff(ax, thr, "x")
+    ax.annotate(f"valley, {thr:.2f}", xy=(thr, 3.4e-3), xytext=(1.75, 9e-3), fontsize=7, color=S.TEXT2, ha="left",
+                va="center", arrowprops=dict(arrowstyle="-", color=S.TEXT2, linewidth=0.5, shrinkA=1, shrinkB=2))
+    ax.set_xlabel("Per-cell Y score (summed over 8 Y genes)")
     ax.set_ylabel("Density (log scale)")
     share0 = summary["M6_random_forest"]["share_LOY_label_in_fit"]
     ax.annotate(f"no Y UMI ({share0:.0%} of cells)", xy=(0.02, float(kde.smoothed.iloc[0])), xytext=(0.95, 2.6),
@@ -120,7 +122,7 @@ def build(inputs):
             "A549": "A549", "outside": "outside both sets (6)",
             "Y-absent": (f"Y-absent lines (28)\nmedian {1 - m2['median']:.2f}, "
                          f"range {1 - m2['max']:.2f} to {1 - m2['min']:.2f}")}
-    y_text = {"Y-present": 0.62, "A549": 0.64, "outside": 0.915, "Y-absent": 0.80}
+    y_text = {"Y-present": 0.62, "A549": 0.64, "outside": 0.915, "Y-absent": 0.665}
     for c in CLASSES:
         lo, hi = bounds[c]
         if c == "outside":
