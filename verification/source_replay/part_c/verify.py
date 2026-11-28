@@ -288,6 +288,7 @@ def e3(g):
     means = {r["line"]: r for r in table("within_line/w1_means.tsv")}
     counts = {r["line"]: r for r in table("within_line/w2_counts.tsv")}
     w1_genes, par = table("within_line/w1_y_genes.tsv"), table("within_line/added_par_genes.tsv")
+    specific, specific_summary = table("within_line/added_line_specific_genes.tsv"), load("within_line/added_line_specific_summary.json")
     text = []
     for line in LINES3:
         genes = [r for r in w1_genes if r["line"] == line]
@@ -325,6 +326,16 @@ def e3(g):
         g.equal(f"PAR2 {line} genes", sum(r["region"] == "PAR2" for r in rows), rec["par2_genes_tested"])
         g.equal(f"PAR {line} genes", len(rows), rec["par_genes_tested"])
         g.equal(f"PAR {line} q < 0.05", sum(float(r["q"]) < 0.05 for r in rows), rec["par_q05"])
+        own = [r for r in specific if r["line"] == line]
+        for r in own:
+            g.close(f"line-specific {line} {r['gene_symbol']} effect", float(r["effect"]), float(by_id[r["ensembl_id"]]["effect"]))
+            g.equal(f"line-specific {line} {r['gene_symbol']} criteria", float(r["line_cpm_all_cells"]) >= specific_summary["min_cpm"]
+                    and float(r["line_cpm_all_cells"]) >= specific_summary["min_ratio_to_other_lines"] * float(r["other_lines_mean_cpm"]), True)
+        effects, rec = [float(r["effect"]) for r in own], specific_summary[line]
+        g.equal(f"line-specific {line} genes", len(own), rec["line_specific_genes_tested"])
+        g.equal(f"line-specific {line} negative", sum(e < 0 for e in effects), rec["negative"])
+        g.close(f"line-specific {line} mean", statistics.fmean(effects), rec["mean_effect"])
+        g.close(f"line-specific {line} median", statistics.median(effects), rec["median_effect"])
         text.append(f"{line} {mean:.2f}")
     a, rule = means["A549"], s["reading_rule"]
     mean = float(a["mean"])
@@ -335,7 +346,7 @@ def e3(g):
     g.equal("reading rule met", rule["cond1_negative_and_interval_excludes_zero"] and rule["cond2_below_both_control_lines"]
             and rule["cond3_outside_range_of_20_control_groupings"], rule["met"])
     return (f"Part C E3 within line: mean effect of the other Y genes {', '.join(text)}; W2 counts, Benjamini-Hochberg q, "
-            f"the PAR1 summaries and the A549 reading rule recomputed.")
+            f"the PAR1 and line-specific gene summaries and the A549 reading rule recomputed.")
 
 
 def main():

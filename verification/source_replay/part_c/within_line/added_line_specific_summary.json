@@ -1,0 +1,38 @@
+{
+ "min_cpm": 20,
+ "min_ratio_to_other_lines": 10,
+ "lines_in_pseudobulk": 50,
+ "A549": {
+  "line_specific_genes_tested": 31,
+  "mean_effect": 0.05512700645161291,
+  "median_effect": 0.0935038,
+  "effect_p10": -0.275681,
+  "negative": 11,
+  "q05_lower": 3,
+  "q05_higher": 5
+ },
+ "LoVo": {
+  "line_specific_genes_tested": 75,
+  "mean_effect": 0.03593300706666667,
+  "median_effect": 0.0464554,
+  "effect_p10": -0.1407862,
+  "negative": 24,
+  "q05_lower": 2,
+  "q05_higher": 5
+ },
+ "NCI-H460": {
+  "line_specific_genes_tested": 132,
+  "mean_effect": -0.024294181893939403,
+  "median_effect": -0.01590585,
+  "effect_p10": -0.2281489,
+  "negative": 72,
+  "q05_lower": 0,
+  "q05_higher": 0
+ },
+ "expected_effect_if_share_foreign": {
+  "0.1": -0.15200309344504995,
+  "0.25": -0.4150374992788438,
+  "0.5": -1.0,
+  "0.8": -2.3219280948873626
+ }
+}

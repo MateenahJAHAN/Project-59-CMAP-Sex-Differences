@@ -31,8 +31,8 @@ ANALYSES = ("percell", "genes", "within_line")
 # Files the stages part-a and part-b leave in the work directory, and the analyses that read them.
 INPUTS = {
     "cells": ("tahoe/dmso/cells_markers.parquet", "part-a", ("percell", "within_line")),
-    "pseudobulk": ("tahoe/dmso/pseudobulk_counts.parquet", "part-a", ("percell", "genes")),
-    "groups": ("tahoe/dmso/pseudobulk_groups.tsv", "part-a", ("genes",)),
+    "pseudobulk": ("tahoe/dmso/pseudobulk_counts.parquet", "part-a", ANALYSES),
+    "groups": ("tahoe/dmso/pseudobulk_groups.tsv", "part-a", ("genes", "within_line")),
     "genes": ("tahoe/dmso/genes.tsv", "part-a", ("percell", "genes", "within_line")),
     "six_lines": ("tahoe/dmso/six_lines", "part-a", ("percell", "within_line")),
     "states": ("results/tahoe/latest/partA_local_states.tsv", "part-a", ANALYSES),
@@ -172,6 +172,8 @@ def within_line(p, refs, calls, out):
             "--plan", PLANS / "PLAN_E3_within_line_A549.md", "--plan-sha", PLANS / "PLAN_E3.sha256",
             "--manifest", manifest, "--out", out)
     execute(HERE / "within_line/e3_par_genes.py", "--results", out, "--gtf", p["gtf"], log=out / "e3_par_genes.log")
+    execute(HERE / "within_line/e3_line_specific_genes.py", "--results", out, "--pseudobulk", p["pseudobulk"],
+            "--groups", p["groups"], log=out / "e3_line_specific_genes.log")
     execute(HERE / "within_line/e3_recheck_from_roster.py", "--six-lines", p["six_lines"], "--results", out,
             log=out / "run_log_recheck.txt")
 

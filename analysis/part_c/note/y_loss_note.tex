@@ -148,8 +148,8 @@ expression and annotated donor sex in drug-perturbation cell lines}\\[3pt]
 Single-cell RNA-seq studies call loss of the Y chromosome cell by cell,
 from the Y transcripts detected in each cell. One published rule sums
 the expression of Y genes in a cell and places a threshold at a valley
-in the density of that sum (Fan et al.~2026). The rule was applied here
-to 2,205,786 vehicle-treated cells of 50 cell lines in Tahoe-100M. The
+in the density of that sum (Fan et al.~2026). The rule was reconstructed from its description and applied to
+2,205,786 vehicle-treated cells of 50 cell lines in Tahoe-100M. The
 line of every cell is known, and 43 lines could be classed in advance:
 15 express Y genes and carry the Y-linked amelogenin gene in STR typing,
 and 28 do neither. The threshold fell between cells with no Y transcript
@@ -220,9 +220,8 @@ labels (Fan et al.~2026). Here the score was the sum over the 8 Y genes
 of the fellowship manuscript, and the training set was a random 70\% of
 the cells of 15 Y-present lines: lines with a high Y score, both Y-arm
 scores high and AMELY in their STR profile. The 28 Y-absent lines had a
-low Y score and no AMELY. A549 meets the criteria of a Y-present line
-but was analysed apart, for the reason given below, and 6 lines fit
-neither class (Methods).
+low Y score and no AMELY. A549 meets the same criteria but was analysed apart, for the reasons
+given below, and 6 lines fit neither class (Methods).
 
 The density had its tallest mode at zero, the score of a cell with no Y
 UMI, and the next at 2.08. The valley between them lay at 0.59 (Figure
@@ -254,7 +253,9 @@ In the 15 Y-present lines, a median of 31\% of cells were called
 Y-negative (range 18\% to 43\%), and the share differed between the 14
 plates (Figure 1C). The direction of this result was known: the
 fellowship manuscript had found a Y UMI in 57\% to 82\% of the cells of
-the lines it called XY, and in 48\% of A549 cells (its Note S11). In the
+the lines it called XY, and in 48\% of A549 cells (its Note S11). What is added here is the
+reduction of the rule to the absence of Y UMIs, the thinning of the same
+cells, the discrimination by depth and the matched autosomal control. In the
 28 Y-absent lines, a median of 3.6\% of cells were called Y-positive
 (range 2.4\% to 4.8\%). Over all cells, the score separated the cells of
 Y-present lines from those of Y-absent lines with an area under the
@@ -281,8 +282,8 @@ Y-negative. After the UMIs of those same cells were thinned at random to
 cells}\label{lines-as-units}
 
 Taken line by line, the share of cells called Y-negative separated the
-18 lines with AMELY in their STR profile from the 32 without it (AUC
-0.97; Note S1). A check of per-cell calls against the Y status of whole
+18 lines with AMELY in their STR profile (the 15 Y-present lines, A549,
+CFPAC-1 and HCT15) from the 32 without it (AUC 0.97; Note S1). A check of per-cell calls against the Y status of whole
 samples would therefore pass here, although about a third of the cells
 of the Y-present lines were called Y-negative and the calls followed
 depth.
@@ -327,9 +328,11 @@ For NCI-H460 and LoVo, the share of cells with no Y UMI lay within the
 range of the 200 sets at every depth (Figure 1E; Table S3). For A549 it
 exceeded all 200 sets: 52\% of cells against a median of 39\%, and 19\%
 against 0.7\% among cells with at least 8,000 UMIs. A549 had been set
-apart before the analysis, because in ATCC's karyotype of its seed stock
-20 of 50 cells had lost one or both Y chromosomes (ATCC, product page
-for CCL-185). The excess
+apart before the analysis for two reasons. In ATCC's karyotype of its
+seed stock, 20 of 50 cells had lost one or both Y chromosomes (ATCC,
+product page for CCL-185), and the fellowship manuscript had left open
+whether its cells without marker UMIs form a distinct subpopulation (its
+Note S12). The excess
 shows that Y expression varies more between A549 cells than the
 expression of the matched genes does. Alone it does not show a distinct
 population of cells, because matching on mean expression does not match
@@ -350,9 +353,9 @@ and two annotated genes at the TXLNGY locus. Their mean log2 ratio in
 cells without a Y UMI over cells with one was −2.45, about 5.5-fold
 lower expression (95\% interval from resampling plates, −2.67 to −2.24;
 Figure 2A; Table S4). In LoVo and NCI-H460 the means were −0.16 and
-−0.19. Small negative values are expected in any line in which Y
-expression varies between cells, and LoVo's lay just below the range of
-its control groupings. The A549 value was more than ten times larger.
+−0.19. Small negative values could arise in any line in which Y
+expression varies between cells; LoVo's lay just below the range of its
+control groupings. The A549 value was roughly ten times larger or more.
 When A549 cells were grouped instead on 20 sets of 8 expression-matched
 autosomal genes, the same Y genes differed by between −0.20 and 0.24.
 
@@ -366,14 +369,23 @@ third less expression), and 9 reached q \textless{} 0.05. In LoVo and
 NCI-H460 the means were 0.00 and −0.01, and no PAR1 gene reached q
 \textless{} 0.05 (Figure 2B).
 
+A further comparison, also added after the planned analysis, asked
+whether these could be cells of another line assigned to A549 in error;
+28 of the 50 pooled lines are Y-absent. Cells of another line would also
+lack the genes that mark A549. The 31 tested genes expressed at least
+ten times more in A549 than in the other 49 lines were not lower in the
+cells without a Y UMI (mean log2 ratio 0.06). Enough foreign cells to
+explain the difference in the Y genes would have lowered them by about 2
+log2 units (Note S2).
+
 The plan fixed three conditions under which a subpopulation with lower Y
 expression would be reported, and the A549 result met them (Methods).
 Together with the excess of cells without a Y UMI, these results support
 a subpopulation of A549 cells with lower Y expression across the
-chromosome. Loss of the chromosome in some cells would give this
-pattern, and the karyotype of the seed stock reports such cells. But
-expression does not establish copy number: these data do not show which
-cells lack a Y chromosome or how many do.
+chromosome. Expression does not establish copy number, and these data do
+not show which cells lack a Y chromosome or how many do. The karyotype
+of the seed stock, which records cells without one or both Y
+chromosomes, is a reason to test this with a DNA assay.
 
 \begin{figure}
 \centering
@@ -403,15 +415,20 @@ within a cell line gave 256 autosomal and X-linked genes at q
 \textless{} 0.05 in A549, 98 in LoVo and none in NCI-H460 (Figure 2C).
 LoVo's 98 came without any excess of cells without a Y UMI. The control
 groupings, formed on matched autosomal genes, gave 0 to 1,207 genes at q
-\textless{} 0.05 in A549 (median 6, with about half as many cells per
-group as the grouping on the Y genes), 0 to 1,081 in LoVo (median 15)
+\textless{} 0.05 in A549 (median 6; these groups had about half as many cells as
+the groups formed on the Y genes, which lowers their power, so the
+counts are not directly comparable), 0 to 1,081 in LoVo (median 15)
 and 0 to 343 in NCI-H460 (median 71). Selecting cells on the absence of
 UMIs from a few genes can therefore give gene lists of this size with no
 difference in Y.
 
 Of the 256 A549 genes, 140 were also called in a control grouping or in
-LoVo, and 116 were not. Table S5 lists the 19 of the 256 that differed
-by more than 1 log2 unit; 13 of them were called in no control grouping.
+LoVo; the plan describes these as effects of selecting cells on zero
+UMIs. The other 116 were not. This split is a coarse filter: in LoVo, 42
+of the 98 genes were likewise called nowhere else, and the 140 include 4
+of the 9 PAR1 genes above. Table S5 lists the 19 of the 256 that
+differed by more than 1 log2 unit; 13 of them were called in no control
+grouping.
 Whether any of these genes belong to the cells with lower Y expression
 is not shown.
 
@@ -448,18 +465,20 @@ line allow a direct test, and its results suggest four checks. First,
 report the share of cells called by depth. Second, compare it with the
 same share for expression-matched autosomal genes. Third, check a set of
 called cells on Y-linked and pseudoautosomal genes that were not used to
-call them: in A549 both were lower, and in the two other lines neither
-was. Fourth, compare any list of genes that differ between called and
+call them: in A549 both were lower; in the two other lines the Y-linked
+genes differed by less than a tenth as much, and the pseudoautosomal
+genes not at all. Fourth, compare any list of genes that differ between called and
 uncalled cells with lists from control groupings, which here ran from
 none to more than a thousand genes. Agreement over samples or lines does
 not replace these checks; here it stayed high (AUC 0.97) while the calls
 for single cells followed depth.
 
 A549 is the one line in which the cells without a Y UMI were more than
-sampling explains. They were too frequent, and they expressed other Y
-genes and PAR1 genes less. A subpopulation with lower Y expression
-across the chromosome fits these results, and loss of the Y chromosome
-in part of the culture would produce one. The fellowship manuscript
+sampling explains. They were too frequent, they expressed other Y
+genes and PAR1 genes less, and they expressed the genes that mark A549
+as much as the other cells did, so they are not cells of other lines. A subpopulation with lower Y expression
+across the chromosome fits these results. Expression cannot show whether
+these cells have lost the chromosome. The fellowship manuscript
 could not establish distinct subpopulations in A549 from the marker
 genes (its Note S12); the genes outside the marker set add that
 evidence. A DNA assay with single-cell resolution on the same culture
@@ -474,7 +493,14 @@ reconstructed, with the choices listed above. The reference classes
 describe lines and not cells. The result within a line rests on one
 line, chosen because of its karyotype and its excess of cells without a
 Y UMI, and on 4 Y genes at 3 loci, because few Y genes outside the
-marker set pass an expression filter. All measurements are of RNA.
+marker set pass an expression filter. The difference in those genes is
+also larger than a simple mixture of two kinds of cells predicts from
+the excess (Note S2). Only three lines could be compared with matched
+autosomal genes, and the two control lines were chosen because all their
+genes had been kept, not for their share of cells without a Y UMI. Among
+their deepest cells, J82 and SK-MEL-2 had more cells called Y-negative
+(11.6\%) than LoVo (2.4\%) or NCI-H460 (0.0\%), so A549 may not be the
+only line with such cells (Table S2). All measurements are of RNA.
 
 \section{Methods}\label{methods}
 
@@ -487,9 +513,10 @@ The marker-rich filter of that manuscript was not applied, because
 removing cells on their marker counts would select on the outcome.
 
 Reference lines were fixed from the line calls of the fellowship
-manuscript before the analysis. Y-present lines had a high Y score, both
-Y-arm scores high, a high-confidence call and AMELY in the STR profile:
-16 lines, of which A549 was analysed apart, leaving 15 (603,109 cells).
+manuscript before the analysis. Sixteen lines had a high Y score, both
+Y-arm scores high, a high-confidence call and AMELY in the STR profile.
+A549 was analysed apart, and the other 15 are the Y-present lines
+(603,109 cells).
 Y-absent lines had a low Y score, both arm scores low, a high-confidence
 call and no AMELY: 28 lines (1,377,531 cells), of which 12 carry a male
 donor label, 15 a female label and one no label. The 6 remaining lines
@@ -529,7 +556,8 @@ One gene was drawn from each of the 8 pools, 200 times, and the share of
 cells with no UMI of a set was compared with the share with no Y UMI,
 over all cells and by depth. The control used the three Y-expressing
 lines for which all genes of the vehicle cells had been kept (A549, LoVo
-and NCI-H460).
+and NCI-H460), so the two control lines were chosen by the data
+available and not by their share of cells without a Y UMI.
 
 \subsection{Comparison within a line}\label{comparison-within-a-line}
 
@@ -545,7 +573,10 @@ cells with one, with a two-sided p from a one-sample t test over plates
 and Benjamini-Hochberg adjustment within the line. The 8 Y genes were
 left out of the tests. As controls, the whole procedure was repeated
 with 20 expression-matched sets of 8 autosomal genes in place of the Y
-genes.
+genes. Two comparisons were added after the planned run. One used the
+PAR1 genes. The other used the genes specific to each line: tested
+autosomal and X-linked genes with at least 20 CPM in the line's pooled
+vehicle cells and at least ten times the mean CPM of the other 49 lines.
 
 The plan fixed in advance how the result would be read. A subpopulation
 with lower Y expression would be reported only if the mean difference of
@@ -565,11 +596,12 @@ registered. The plan for the comparison within a line was fixed after
 the per-cell results were known and before any gene other than the
 markers had been compared between cells with and without a Y UMI. Steps
 added after a planned run are named as such in the text and in Notes S1
-and S2. Each analysis was coded a second time from its plan. The second
-program gave the same threshold and AUCs and per-line shares within $5
-\times 10^{-7}$ of the first; for the comparison within a line, which
-draws cells at random, its values lay within the spread of repeated
-draws (Note S2).
+and S2. Each analysis was coded a second time from its plan. For the per-cell analysis, the second program
+reproduced the threshold, the counts of cells called differently by the
+rules and the AUC overall and in each depth bin, and its shares for all
+50 lines were within $5 \times 10^{-7}$ of the first. For the comparison
+within a line, which draws cells at random, its values lay within the
+spread of repeated draws (Note S2).
 
 \section*{Data and code availability}\label{data-and-code-availability}
 
@@ -890,12 +922,6 @@ replicate number plus 1,000 times the target depth, where the plan gave
 20261127 plus the replicate number, so that the depths do not share
 draws.
 
-\textbf{Second program.} A second program, written from the plan without
-access to the first, reproduced the threshold, the counts of cells
-called differently by the three rules and the AUC overall and in each
-depth bin, and its shares for all 50 lines were within $5 \times
-10^{-7}$ of the first.
-
 \subsection*{Note S2. Cells with and without a Y UMI within one
 line}\label{note-s2}
 
@@ -907,7 +933,8 @@ depend on the random draw, because each depth bin keeps the size of its
 smaller group; which cells of the larger group are kept does. Six draws
 of the first program gave a mean difference for the other Y genes
 between −2.49 and −2.33 in A549, −0.21 and −0.15 in LoVo, and −0.19 and
-−0.13 in NCI-H460.
+−0.13 in NCI-H460. The intervals reported for these means reflect the
+resampling of plates and not the draw of cells.
 
 \textbf{Other Y genes.} Table S4 gives each Y gene outside the marker
 set that passed the expression filter. In A549 these are PRKY, LINC00278
@@ -918,10 +945,17 @@ NCI-H460's was below its range (−0.16 to 0.18) in 2 of 6 draws and
 inside it in the others. Cells in which no UMI of 8 Y genes was sampled
 have, on average, slightly fewer UMIs of other Y genes, as expected if Y
 expression varies between the cells of a line; the difference in A549 is
-more than ten times larger and lay below the range of its control
+roughly ten times larger or more and lay below the range of its control
 groupings in every draw. With a minimum of 4,000 UMIs, the A549 mean was
 −3.33 (95\% interval −3.86 to −2.78; 10 plates, 694 cells per group) and
 the LoVo mean −0.18 (−0.32 to −0.04); NCI-H460 had too few such cells.
+The A549 difference is larger than a mixture of two kinds of cells
+predicts from Table S3. Among cells with at least 2,000 UMIs, 41\% of
+A549 cells had no Y UMI, against about 22\% for the matched autosomal
+sets. If the excess were cells without any Y expression, they would make
+up about 59\% of the cells without a Y UMI, and the other Y genes would
+be lower by about 1.3 log2 units. The reason for the larger observed
+difference was not examined.
 
 \begin{longtable}[]{@{}lllrrr@{}}
 \caption{\textbf{Table S4. Y genes outside the marker set in cells
@@ -943,7 +977,7 @@ Line & Gene & Arm & CPM & Difference & p \\
 A549 & LINC00278 & Yp & 8.4 & −2.70 & $5.1 \times 10^{-9}$ \\
 A549 & TXLNGY & Yq & 16.4 & −2.64 & $3.1 \times 10^{-9}$ \\
 A549 & PRKY & Yp & 58.6 & −2.58 & $1.4 \times 10^{-11}$ \\
-A549 & TXLNGY-1 & Yq & 7.9 & −1.87 & 0.0008 \\
+A549 & TXLNGY-1 & Yq & 7.9 & −1.87 & $8.5 \times 10^{-4}$ \\
 LoVo & ANOS2P & Yq & 20.9 & −0.46 & 0.0049 \\
 LoVo & TTTY14 & Yq & 14.9 & −0.34 & 0.014 \\
 LoVo & TXLNGY & Yq & 46.5 & −0.12 & 0.061 \\
@@ -980,6 +1014,21 @@ from the Y copy and on the share of the cells without a Y UMI that lack
 Y expression altogether. Neither is known here, and no copy number is
 inferred.
 
+\textbf{Genes specific to each line.} This comparison was also added
+after the planned run and is descriptive. A cell of another line
+assigned to A549 in error would lack a Y UMI if its own line is
+Y-absent, as 28 of the 50 pooled lines are. If a share m of the cells
+without a Y UMI were such cells, genes that A549 expresses far more than
+the other lines would be lower in them by about log2(1 − m).
+Line-specific genes were taken from the pooled vehicle cells of all 50
+lines: at least 20 CPM in the line and at least ten times the mean CPM
+of the other 49 lines. Among the tested autosomal and X-linked genes
+there were 31 in A549, 75 in LoVo and 132 in NCI-H460, with mean
+differences of 0.06, 0.04 and −0.02 (medians 0.09, 0.05 and −0.02). In
+A549, 11 of the 31 were lower. A share of foreign cells of 10\% would
+give about −0.15, and the 80\% needed to explain the difference in the
+other Y genes about −2.3.
+
 \textbf{Genes called different.} Among autosomal and X-linked genes, 256
 of 11,902 in A549, 98 of 12,215 in LoVo and 0 of 11,988 in NCI-H460
 reached q \textless{} 0.05. The 20 control groupings of each line gave 0
@@ -1015,7 +1064,7 @@ Gene & Arm & Difference & q & Control groupings \\
 \endlastfoot
 CDH19 & 18q & −2.48 & $7.0 \times 10^{-6}$ & 1 \\
 GABRA3 & Xq & −1.90 & 0.0037 & 0 \\
-LINC01194 & 5p & −1.88 & 0.0003 & 0 \\
+LINC01194 & 5p & −1.88 & $3.4 \times 10^{-4}$ & 0 \\
 MAGEA3-DT & Xq & −1.79 & 0.034 & 0 \\
 LINC02582 & 18q & −1.79 & $9.3 \times 10^{-7}$ & 1 \\
 SLFN11 & 17q & −1.72 & $5.1 \times 10^{-6}$ & 0 \\
@@ -1026,7 +1075,7 @@ FHL1 & Xq & −1.36 & 0.042 & 0 \\
 RBMS3 & 3p & −1.26 & $5.1 \times 10^{-6}$ & 0 \\
 ENSG00000286625 & 5p & −1.24 & 0.0029 & 0 \\
 STK26 & Xq & −1.16 & 0.0019 & 0 \\
-ENSG00000256615 & 12p & −1.04 & 0.0003 & 0 \\
+ENSG00000256615 & 12p & −1.04 & $2.9 \times 10^{-4}$ & 0 \\
 LINC00540 & 13q & 1.02 & $6.0 \times 10^{-6}$ & 1 \\
 DLC1 & 8p & 1.13 & $8.7 \times 10^{-6}$ & 0 \\
 TM4SF4 & 3q & 1.19 & 0.0077 & 0 \\
