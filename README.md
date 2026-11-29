@@ -109,35 +109,35 @@ The marker-persistence follow-up is the exception. Its stage starts from the wel
 
 ```mermaid
 flowchart LR
-    subgraph S["Public data, downloaded by the run"]
+    subgraph S["Public data"]
         s1["Tahoe-100M<br/>single-cell RNA"]
-        s6["EmeraldBay and sci-Plex<br/>single-cell RNA"]
-        s3["Cellosaurus<br/>donor sex and STR profiles"]
-        s2["CCLE and Cell Model Passports<br/>bulk RNA-seq"]
-        s4["LINCS2020 L1000<br/>drug-response profiles"]
-        s5["GTEx v8<br/>sex-biased gene sets"]
+        s6["EmeraldBay, sci-Plex<br/>single-cell RNA"]
+        s3["Cellosaurus<br/>donor sex,<br/>STR profiles"]
+        s2["CCLE,<br/>Cell Model Passports<br/>bulk RNA-seq"]
+        s4["LINCS2020 L1000<br/>drug responses"]
+        s5["GTEx v8<br/>sex-biased genes"]
     end
-    subgraph K["Code, run as stages of reproduce.py"]
-        k4["follow-up<br/>analysis/marker_stability"]
-        k1["part-a<br/>analysis/part_a, analysis/tahoe"]
+    subgraph K["Stage of reproduce.py"]
+        k4["follow-up<br/>analysis/<br/>marker_stability"]
+        k1["part-a<br/>analysis/part_a<br/>analysis/tahoe"]
         k3["part-c<br/>analysis/part_c"]
         k2["part-b<br/>analysis/lincs"]
-        k5["fellowship<br/>fellowship/, Phase1 to Phase8"]
+        k5["fellowship<br/>fellowship/<br/>Phase1 to Phase8"]
     end
-    subgraph T["Released result tables"]
-        t4["analysis/marker_stability<br/>released counts and results"]
-        t1["verification/source_replay/part_a"]
-        t3["verification/source_replay/part_c"]
-        t2["verification/source_replay/part_b"]
-        t5["Phase folders and<br/>verification/source_replay/phases2_5"]
+    subgraph T["Released tables"]
+        t4["analysis/<br/>marker_stability<br/>counts and results"]
+        t1["verification/<br/>source_replay/part_a"]
+        t3["verification/<br/>source_replay/part_c"]
+        t2["verification/<br/>source_replay/part_b"]
+        t5["Phase folders,<br/>source_replay/phases2_5"]
     end
-    subgraph D["Documents"]
-        d2["Marker-persistence paper<br/>manuscript/followups/marker_stability"]
-        d1["Paper and supplement<br/>manuscript/"]
-        d3["Y-loss note<br/>manuscript/followups/part_c"]
-        d4["Phase guide<br/>fellowship/README.md"]
+    subgraph D["Document"]
+        d2["Marker-persistence<br/>paper"]
+        d1["Paper and<br/>supplement"]
+        d3["Note on per-cell<br/>calls of Y loss"]
+        d4["Phase guide"]
     end
-    s1 -. "cell annotations only" .-> k4
+    s1 -. "cell annotations" .-> k4
     s1 --> k1
     s6 --> k1
     s3 --> k1
@@ -156,7 +156,7 @@ flowchart LR
     k5 --> t5 --> d4
 ```
 
-The diagram shows the main inputs of each stage, and an arrow into a document means that the document reports those tables. Part C starts from the cells that Part A leaves in the work directory. It reads the line calls from the released Part A table, after checking that the run reproduced that table. The [reproduction guide](REPRODUCING.md) describes the downloads, and the [source replay record](verification/source_replay/) holds the manifests and receipts of the downloaded files.
+The diagram shows the main inputs of each stage. The public data are downloaded by the run, the dashed arrow marks the one file that the follow-up downloads, and an arrow into a document means that the document reports those tables. Part C starts from the cells that Part A leaves in the work directory. It reads the line calls from the released Part A table, after checking that the run reproduced that table. The [reproduction guide](REPRODUCING.md) describes the downloads, and the [source replay record](verification/source_replay/) holds the manifests and receipts of the downloaded files.
 
 | Folder | What it holds |
 |---|---|
@@ -215,14 +215,8 @@ flowchart LR
     ab --> cl["claims<br/>96 reported values rechecked"]
     ab --> pf["paper-from-run<br/>seven figures, both PDFs"]
     pw --> pf
-    subgraph alone["Download their own data"]
-        fe["fellowship<br/>phases 1 to 8"]
-        fu["follow-up<br/>marker persistence"]
-    end
-    subgraph local["Use the released tables"]
-        ve["verify<br/>offline, Python only"]
-        pp["paper<br/>needs uv and Tectonic"]
-    end
 ```
+
+Four stages need no other stage. `verify` and `paper` use the released tables; `verify` needs only Python, and `paper` needs uv and Tectonic. `fellowship` and `follow-up` download their own data.
 
 The [reproduction guide](REPRODUCING.md) lists installations, data sources, storage, individual stages and the limits of the historical reconstruction. [Code licence](LICENSE) · [Data licences and attribution](analysis/data/README.md)
