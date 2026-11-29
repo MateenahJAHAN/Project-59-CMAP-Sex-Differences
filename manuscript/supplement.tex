@@ -256,11 +256,11 @@ CMap's label when available. Some rows therefore have a state in Table
 S1 that was ambiguous in the original analysis because the CMap label
 was missing. The table contains derived expression states from CCLE and
 Cell Model Passports RNA-seq and excludes the original input
-measurements and CMap's annotation file. Treat sci-Plex calls as
-qualitative (Note S3). Interpret the four Tahoe-100M single-arm
-expression patterns with the filter caveat in Note S9. NCI-H596's
-Tahoe-100M call is low confidence and should be treated as uncertain.
-The existing file uses the state codes defined in Table S3. An empty
+measurements and CMap's annotation file. The sci-Plex calls are
+qualitative (Note S3), the four Tahoe-100M single-arm expression
+patterns carry the filter caveat in Note S9, and NCI-H596's Tahoe-100M
+call has low confidence and is uncertain. The file uses the state codes
+defined in Table S3. An empty
 cell indicates an unavailable or inapplicable field.
 
 {\def\LTcaptype{none} % do not increment counter
@@ -449,14 +449,14 @@ treated and vehicle conditions without using their condition labels.
 
 \subsection{Note S3. State calling}\label{note-s3.-state-calling}
 
-Scores. For a set of cells, the CPM of a gene is its summed UMIs per
+\textbf{Scores.} For a set of cells, the CPM of a gene is its summed UMIs per
 million summed UMIs. XIST is log2(CPM+1). The Y score is the mean
 log2(CPM+1) of the 8 Y genes. The Yp score uses RPS4Y1 and ZFY, and the
 Yq score uses DDX3Y, USP9Y, UTY, NLGN4Y, KDM5D and EIF1AY. Small
 pseudobulks can yield lower average log expression because more genes
 have zero observed UMIs.
 
-Units. In Tahoe-100M the primary unit is one line on one plate, the sum
+\textbf{Units.} In Tahoe-100M the primary unit is one line on one plate, the sum
 of the plate's vehicle wells (700 units). The line state comes from the
 line's pseudobulk over all plates, so cut-offs fitted on plate units are
 applied to line pseudobulks. EmeraldBay uses one line in one vehicle
@@ -479,10 +479,10 @@ cut-offs. The units and the cell compartment differ (whole-cell bulk
 RPKM against nuclear CPM), so the sci-Plex calls are qualitative;
 EmeraldBay's cut-offs gave the same calls.
 
-Patterns and states. A score at or above its cut-off is high. The two
+\textbf{Patterns and states.} A score at or above its cut-off is high. The two
 scores give each line a label-independent pattern: Y only (Y high, XIST
 low), XIST only (XIST high, Y low), both, or neither. Table S3 gives the
-donor-label-relative codes used in the existing data file. A missing
+donor-label-relative codes used in Table S1. A missing
 value gives ``ambiguous''.
 
 \begin{longtable}[]{@{}lllll@{}}
@@ -518,7 +518,7 @@ sample-level pseudobulks for estimation of the cut-offs. Pooled lines
 could still receive a low-confidence call when all their samples fell
 below that threshold (Note S10).
 
-Confidence. Each plate's pseudobulk is called with the same cut-offs as
+\textbf{Confidence.} Each plate's pseudobulk is called with the same cut-offs as
 the line. A call has high confidence if every plate gives the line's
 call and the line's call is unchanged when each cut-off is kept or moved
 by 1 log2 unit up or down (9 combinations). It has medium confidence if
@@ -533,7 +533,7 @@ and Yq in Tahoe-100M (line-by-plate values) and EmeraldBay
 scores. For male-labelled lines, we report whether both, neither, or
 just one of the two marker sets exceeds its cut-off.
 
-Marker-rich filter. Pooled wells carry ambient RNA, and some cells are
+\textbf{Marker-rich filter.} Pooled wells carry ambient RNA, and some cells are
 doublets or are assigned to the wrong line. Before calling, each
 pipeline removed marker-rich cells. In a line whose Y score was below
 the cut-off, it removed cells with 3 or more UMIs summed over the 8 Y
@@ -602,11 +602,11 @@ log2 units, the rounding of the local table.
 
 Under line-level cut-offs, a sensitivity analysis, the pipelines gave
 the same state for 48 of 50 lines. Their line-level cut-offs differed
-(local: XIST 5.527 and Y 3.742; the cloud implementation: 5.534 and
+(local: XIST 5.527 and Y 3.742; cloud: 5.534 and
 3.789) because the local implementation redid the filter under these
 cut-offs and the cloud implementation did not. In the local
 implementation, COLO 205 became XY: it counted as Y-positive and kept
-its 3,052 cells with 3 or more Y UMIs. NCI-H2122 became discordant. the
+its 3,052 cells with 3 or more Y UMIs. NCI-H2122 became discordant. The
 cloud implementation's line-level calls changed no line. The label-audit
 count was the same under line-level cut-offs in both pipelines, although
 in the local implementation COLO 205 left the list and NCI-H2122 joined
@@ -755,13 +755,13 @@ EmeraldBay and sci-Plex. Because thinning only reduces UMI counts, we
 thinned the deeper dataset in each pair. This meant thinning Tahoe-100M
 for sciPlex3 and sciPlex4, which were shallower.
 
-Pairs. The tests are A549 (Y) against EmeraldBay, sciPlex2, sciPlex3 and
+\textbf{Pairs.} The tests are A549 (Y) against EmeraldBay, sciPlex2, sciPlex3 and
 sciPlex4, and SW48 (XIST) against EmeraldBay. NCI-H460 (Y) and LoVo (Y)
 against EmeraldBay are context only, with no decision. They have no
 known Y-negative subpopulation, so they show how far thinning and
 culture alone move each estimator.
 
-Thinning. The cells of the deeper dataset are ranked by depth, and each
+\textbf{Thinning.} The cells of the deeper dataset are ranked by depth, and each
 cell's target depth is the shallower dataset's depth quantile at the
 cell's mid-rank. If the target is below the cell's depth, each UMI is
 kept independently with probability target over depth, for marker and
@@ -770,7 +770,7 @@ not changed. There are 10 thinning replicates with fixed seeds. The
 range over replicates reflects thinning only; it is not a confidence
 interval and leaves out the sampling error of the cells.
 
-Cells and backgrounds. Tahoe cells are the local implementation's
+\textbf{Cells and backgrounds.} Tahoe cells are the local implementation's
 vehicle cells after its filter, with its per-plate background (Y: lines
 with both arm scores low; XIST: lines with XIST low). Only the local
 Tahoe-100M implementation was used for these comparisons. sci-Plex cells
@@ -783,13 +783,13 @@ sciPlex2, which has no Y-low line, uses the pooled sciPlex3 rate. The
 marker-rich filter is applied before thinning and never to the tested
 marker.
 
-Estimators. These are the local implementation's functions, unchanged:
+\textbf{Estimators.} These are the local implementation's functions, unchanged:
 (a) at 3,000 and at 8,000 UMIs, (b) at 2,000 UMIs, and (c). Estimator
 (a) is used at a threshold only if both sides keep at least 100 cells
 above it after matching; (b) is used only if its fit converged and is
 not at a bound on both sides, in every replicate.
 
-Decision. For each estimator used, the absolute difference between the
+\textbf{Decision.} For each estimator used, the absolute difference between the
 two shares must be at most 0.15; on the thinned side, the share is the
 median over replicates. A pair agrees if every estimator used agrees.
 The sci-Plex experiments come from one study and may share a stock, so
@@ -855,39 +855,48 @@ Amelogenin comparison and the comparison of expression calls for Part B
 lines followed the main analysis. \\
 \end{longtable}
 
-The chronology is based on the project's internal records. The run logs
-retain the detailed sequence. The analysis was not registered
+This sequence comes from the project's internal records, and the run
+logs keep the detailed order. The analysis was not registered
 independently.
 
 \subsection{Note S9. Per-line notes}\label{note-s9.-per-line-notes}
 
-Confidence. Confidence was high for 47 lines, medium for 2 and low for
-1. - COLO 205 (Y-low, medium confidence) gave the same call on every
-plate, but its Y score, 3.67, lies within 1 log2 unit of the cut-off. -
-NCI-H2122 (XIST-high and Y-low, medium confidence; 601 cells) gave the
-line's call on 13 of 14 plates. Its Y score, 3.74, is below the cut-off,
-and its Yq score, 3.79, is above the Yq cut-off. It is labelled female,
-its STR profile has no Y allele, and it is XX-like in EmeraldBay, with
-high confidence from 1,692 cells, and in the GDSC2/PRISM external
-RNA-seq analysis. Its Yq signal most likely comes from other lines'
-cells or RNA in this small line, not from a Y of its own. - NCI-H596
-(Y-high, low confidence; 345 cells over 14 plates) had a line-level Y
-score of 4.49 and XIST of 4.01, both near their cut-offs, and none of
-its plate pseudobulks was called XY. It has a Y score below the cut-off
-in EmeraldBay, in the LINCS2020 external RNA-seq analysis and in the
-GDSC2/PRISM external RNA-seq analysis, and its STR profile has no Y
-allele. The intermediate values fit a small line whose pseudobulk is
-lifted by other lines' cells, which the filter does not remove, because
-the line was not Y-low before filtering; we did not test this. We regard
-NCI-H596 as not reliably callable in Tahoe-100M and probably Y-low.
+\textbf{Confidence.} Confidence was high for 47 lines, medium for 2 and
+low for 1.
 
-Plate consistency (post hoc). The markers separated states on every
+\begin{itemize}
+\item
+  COLO 205 (Y-low, medium confidence) gave the same call on every
+  plate, but its Y score, 3.67, lies within 1 log2 unit of the cut-off.
+\item
+  NCI-H2122 (XIST-high and Y-low, medium confidence; 601 cells) gave the
+  line's call on 13 of 14 plates. Its Y score, 3.74, is below the
+  cut-off, and its Yq score, 3.79, is above the Yq cut-off. It is
+  labelled female, its STR profile has no Y allele, and it is XX-like in
+  EmeraldBay, with high confidence from 1,692 cells, and in the
+  GDSC2/PRISM external RNA-seq analysis. Its Yq signal most likely comes
+  from other lines' cells or RNA in this small line, not from a Y of its
+  own.
+\item
+  NCI-H596 (Y-high, low confidence; 345 cells over 14 plates) had a
+  line-level Y score of 4.49 and XIST of 4.01, both near their cut-offs,
+  and none of its plate pseudobulks was called XY. It has a Y score
+  below the cut-off in EmeraldBay, in the LINCS2020 external RNA-seq
+  analysis and in the GDSC2/PRISM external RNA-seq analysis, and its STR
+  profile has no Y allele. The intermediate values fit a small line
+  whose pseudobulk is lifted by other lines' cells, which the filter does
+  not remove, because the line was not Y-low before filtering; we did
+  not test this. We regard NCI-H596 as not reliably callable in
+  Tahoe-100M and probably Y-low.
+\end{itemize}
+
+\textbf{Plate consistency (post hoc).} The markers separated states on every
 plate: each plate's pseudobulks gave the line's call for 48 or 49 of 50
 lines, and 685 of 700 line-by-plate calls equalled the line call. The
 call was the same on every plate for 48 of 50 lines; the exceptions were
 NCI-H596 and NCI-H2122.
 
-Agreement with external RNA-seq (A1). Label-dependent classifications
+\textbf{Agreement with external RNA-seq (A1).} Label-dependent classifications
 agreed for 46 of 49 lines (94\%; 95\% Clopper-Pearson interval 83\% to
 99\%; Cohen's kappa 0.92). The comparison exceeded the planned 90\%
 threshold. The count was the same under line-level cut-offs in both
@@ -909,12 +918,12 @@ RNA-seq analysis, which covers fewer of these lines, was 11 of 12;
 NCI-H596 differs. Agreement with the pilot table, built from 26,979
 cells, was 46 of 50 lines.
 
-XIST below the cut-off. Of the 12 female-labelled lines with XIST below
+\textbf{XIST below the cut-off.} Of the 12 female-labelled lines with XIST below
 its cut-off, \path{RPMI-7951} (2.69) and \texttt{AN3\ CA} (2.02) sit
 above the other 10 (1.37 to 1.69), so ``below the cut-off'' does not
 mean that no XIST is expressed.
 
-Y-arm scores (A5). Among the 33 Male-labelled lines, 17 had both arm
+\textbf{Y-arm scores (A5).} Among the 33 male-labelled lines, 17 had both arm
 scores high, 12 both low, 2 the Yp score high and the Yq score low
 (CFPAC-1 and NCI-H2030) and 2 the Yq score high and the Yp score low
 (COLO 205 and HCT15) (Table S6). The pipelines agreed on the arm pattern
@@ -997,16 +1006,16 @@ calls had high confidence. The external RNA-seq call and Cellosaurus STR
 profile support the Y-high assignment in other stocks. Within
 EmeraldBay, A-427 and HCT15 were each other's closest lines in a
 descriptive expression comparison (r = 0.95, the highest of 1,326
-pairs). This observation warrants a sample-identity check if genotype
+pairs). A sample-identity check would be worthwhile if genotype
 data become available.
 
-MCF7. MCF7 shows how a call can depend on the stock or the RNA-seq
+\textbf{MCF7.} MCF7 shows how a call can depend on the stock or the RNA-seq
 source: it is XIST-lost in the LINCS2020 external RNA-seq analysis (CCLE
 XIST 0.97 against a cut-off of 1.98) but XX-like in the GDSC2/PRISM
 external RNA-seq analysis, which uses Cell Model Passports first, and in
 sci-Plex.
 
-A549 across sci-Plex experiments. A549's XIST differed between
+\textbf{A549 across sci-Plex experiments.} A549's XIST differed between
 experiments: 5.73 in sciPlex3, which also holds MCF7 and K562, 1.78 in
 sciPlex4, which also holds MCF7, and 0.39 in sciPlex2, which holds A549
 alone. The values rise with the number of co-processed lines that
@@ -1014,7 +1023,7 @@ express XIST, which fits contamination from their nuclei; we did not
 test it. The sciPlex3 value is above Tahoe's XIST cut-off, so in pooled
 designs such contamination can lift a line into an XIST-high call.
 
-HCT15 and J82 in the mosaic tests. In the cloud implementation, (b)
+\textbf{HCT15 and J82 in the mosaic tests.} In the cloud implementation, (b)
 passed HCT15 (0.157; local 0.142), which failed (e) in both pipelines.
 The EmeraldBay analysis flagged J82 for Y (share 0.20); in Tahoe, J82
 failed (b) (0.05 local, 0.06 cloud) and (e) in both pipelines.
@@ -1022,10 +1031,10 @@ failed (b) (0.05 local, 0.06 cloud) and (e) in both pipelines.
 \subsection{Note S10. Donor labels and agreement across
 cultures}\label{note-s10.-donor-labels-and-agreement-across-cultures}
 
-Label audit (A4). Of the 49 lines with a Male or Female label, 27 did
-not show the label's usual pattern, Y only for Male and XIST only for
-Female (main text, Table 1). These are 14 of 33 Male-labelled lines with
-scores below both cut-offs (``Y-lost''), 12 of 16 Female-labelled lines
+\textbf{Label audit (A4).} Of the 49 lines with a male or female label,
+27 did not show the label's usual pattern, Y only for male and XIST only
+for female (main text, Table 1). These are 14 of 33 male-labelled lines
+with scores below both cut-offs (``Y-lost''), 12 of 16 female-labelled lines
 with XIST below its cut-off (``XIST-lost''), and A498, the only line
 with the other label's usual pattern, whose label differs between
 databases (Note S9). No line had both markers high. The count was the
@@ -1057,7 +1066,7 @@ female-labelled lines expressed Y markers alone. This gives 272 of 579
 measured male-labelled lines with low Y and 125 of 300 measured
 female-labelled lines with low XIST.
 
-EmeraldBay (A2). EmeraldBay (52 lines, 100,253 vehicle cells) gave 17
+\textbf{EmeraldBay (A2).} EmeraldBay (52 lines, 100,253 vehicle cells) gave 17
 XY, 16 Y-lost, 12 XIST-lost, 6 XX-like and 1 ambiguous call (LS 174T,
 which has no label), with 42 high, 4 medium and 6 low confidence. A498,
 CFPAC-1, NCI-H661 and NCI-N87 had fewer than 10 vehicle cells in every
@@ -1156,7 +1165,7 @@ both implementations. Neither met all criteria in both implementations.
   >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1724}}@{}}
 \caption{\textbf{Table S7. Marker-negative shares and mosaic criteria in
 Tahoe-100M vehicle cells. Where the pipelines differ, values are local /
-the cloud implementation; a single value means they agree at the
+cloud; a single value means they agree at the
 precision shown.}}\tabularnewline
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
@@ -1213,7 +1222,7 @@ applicable & 0.92 / 0.90 & 1.02 / 0.98 \\
 0.0766 & 0.20 / 0.1019 & 0.13 / 0.0798 \\
 Span of all estimator outputs, both pipelines & 0.19 to 0.43 & 0.26 to
 0.57 & 0.00 to 0.04 & 0.01 to 0.15 \\
-Verdict, local / the cloud implementation & mosaic / not mosaic & mosaic
+Verdict, local / cloud & mosaic / not mosaic & mosaic
 / not mosaic & not mosaic / not mosaic & not mosaic / not mosaic \\
 Final verdict & not established & not established & not mosaic & not
 mosaic \\
@@ -1295,9 +1304,9 @@ EmeraldBay estimators were within the tolerance. The corresponding
 intervals for estimator (a) are −0.10 to 0.06 for A549 and −0.07 to 0.09
 for SW48. These post hoc intervals omit variability from thinning. The
 LoVo control also crossed the tolerance on estimator (c), with a
-difference of 0.154. Sample sizes, estimator availability and the use of
-nuclear RNA in sci-Plex limit the comparison. These results give limited
-evidence for a stable share across cultures.
+difference of 0.154. Small samples, unusable estimators and the nuclear RNA of sci-Plex
+limit the comparison, so the evidence that the share is stable across
+cultures is weak.
 
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.2500}}
@@ -1393,7 +1402,7 @@ This descriptive comparison followed the Part B analysis. Note S16
 reports the separate cross-stock assessment for lines used in the
 response test.
 
-Records. The checked lines are the 50 Tahoe-100M lines and every line of
+\textbf{Records.} The checked lines are the 50 Tahoe-100M lines and every line of
 Table S1 with a Y call from at least one source, 1,102 lines in all; 21
 lines of Table S1 have no Y call and were left out. Each record was
 fetched by accession from the Cellosaurus API (D11) on 16 November 2026;
@@ -1403,7 +1412,7 @@ used here for 1 line, LS 174T, which has no label in Part A and is
 Female in the record; its EmeraldBay call, ambiguous, would read
 XIST-lost under that label.
 
-Amelogenin classes. STR profiles are the reference standard for the
+\textbf{Amelogenin classes.} STR profiles are the reference standard for the
 identity of human cell lines (Masters et al.~2001), and Cellosaurus
 compiles the published ones (Robin, Capes-Davis and Bairoch 2020).
 Amelogenin is the sex marker of STR profiling: it amplifies AMELX on the
@@ -1416,7 +1425,7 @@ were X only, 310 X,Y and 36 mixed; 14 had no Amelogenin result and 3 a
 result that could not be classed, and these were not compared. All 50
 Tahoe-100M lines were X only (32) or X,Y (18).
 
-Agreement with the Y calls. A Y call agrees with the STR result if X,Y
+\textbf{Agreement with the Y calls.} A Y call agrees with the STR result if X,Y
 goes with a Y score above the cut-off, or X only with a score below it.
 X,Y with a low Y score (AMELY present, Y not expressed) is called type
 A, and X only with a high Y score (AMELY absent, Y expressed) type B.
@@ -1425,10 +1434,10 @@ Agreement was 48 of 50 lines in Tahoe-100M (1 type A, 1 type B), 47 of
 714 of 734 for CCLE (11 and 9) and 1,007 of 1,031 for Cell Model
 Passports (17 and 7). The CCLE and Cell Model Passports calls come from
 the GDSC2/PRISM external RNA-seq analysis where it has the data and from
-the LINCS2020 external RNA-seq analysis otherwise; where both tasks call
+the LINCS2020 external RNA-seq analysis otherwise; where both analyses call
 the same lines from CCLE, they give the same Y call for 120 of 120.
 
-Tahoe-100M in detail. By state, 13 of the 14 Y-lost lines, all 12
+\textbf{Tahoe-100M in detail.} By state, 13 of the 14 Y-lost lines, all 12
 XIST-lost lines, all 5 XX-like lines and A498 were X only, and 17 of the
 18 XY lines were X,Y. The type A line is CFPAC-1 (Y-lost; Yp high, Yq
 low), which keeps AMELY and expresses its Yp genes. The type B line is
@@ -1440,7 +1449,7 @@ CFPAC-1 and HCT15 X,Y. NCI-H2030 lacks AMELY although it expresses both
 Yp genes strongly, so the Yp score marks which genes are expressed, not
 whether the arm is present.
 
-Labels. Over all lines checked, 256 of the 604 male-labelled lines were
+\textbf{Labels.} Over all lines checked, 256 of the 604 male-labelled lines were
 X only and 308 X,Y, and 450 of the 458 female-labelled lines were X
 only. Of the female-labelled lines, 4 had a Y allele in at least one
 source, which conflicts with their label. The comparison flagged 21
@@ -1475,9 +1484,9 @@ analysis}\label{part-b-drug-response-analysis}
 \subsection{Note S16. Part B design}\label{note-s16.-part-b-design}
 
 An AI coding agent helped draft the analysis plan on 15 November 2026.
-The plan and code were recorded in private version control before
-measured states were joined to drug responses later that day. This
-chronology comes from the project's records. The plan was not deposited
+According to the project's records, the plan and code were recorded in
+private version control before measured states were joined to drug
+responses later that day. The plan was not deposited
 in an independent registry. Earlier analyses covered some of the same
 data and compounds (Note S19).
 
@@ -1582,7 +1591,7 @@ from the same project and time. Level-3 responses subtract the mean of
 vehicle wells on each treated plate, with at least two vehicle wells
 required.
 
-Permutations. The model without the tested term is fitted, its residuals
+\textbf{Permutations.} The model without the tested term is fitted, its residuals
 are permuted within lineage, and the model is refitted (Freedman-Lane).
 Each of the 10,000 permutations gives every line of the panel a random
 key, and a compound's available lines are reordered within each lineage
@@ -1911,7 +1920,7 @@ compounds complete over the line set, p is 0.9015 (Y) and 0.1841 (X);
 over the 56 compounds above the median activity, 0.5205 (Y) and 0.1286
 (X).
 
-H2. The compounds at p \textless{} 0.05, with p in brackets and none at
+\textbf{H2.} The compounds at p \textless{} 0.05, with p in brackets and none at
 q \textless{} 0.1, are, for Y, cabozantinib (0.016), epirubicin (0.025),
 YM-155 (0.025), camptothecin (0.028), lomerizine (0.030), idarubicin
 (0.045); for X, axitinib (0.006), idarubicin (0.007), marbofloxacin
@@ -1929,7 +1938,7 @@ lines, 4 of which express Y genes, with 11 residual df); a rank by p, or
 by T\textsubscript{c} standardised to its own null, would avoid this in
 a future design.
 
-H3. Table S12 gives E3 for every panel, term and scale. The estimates
+\textbf{H3.} Table S12 gives E3 for every panel, term and scale. The estimates
 depend on the scale: for Y, they are negative on level 3 in all three
 panels but positive on level 5 in P1 and P1b, and for X the sign differs
 between scales in P2. Response size S correlates at r 0.231 between the
@@ -1958,7 +1967,7 @@ percent of the mean S of the lines in the model, with its 90\% CI and
 then its 95\% CI (model-based: HC3, t on the residual df, mean S treated
 as fixed). Level 3 is each treated well minus the mean of its plate's
 DMSO wells; level 5 is CMap's consensus z-scores. Only P1 on level 3
-carries decision rules (H3); level 5 is S12; annotated sex (H4), P1b and
+carries decision rules (H3); level 5 is sensitivity analysis S12; annotated sex (H4), P1b and
 P2 make no claims, and P1b and P2 have no positive control that passed
 before the freeze. One interval excludes zero at 90\% but not at 95\%:
 annotated sex on level 5 in P1.}\tabularnewline
@@ -2022,60 +2031,76 @@ P1, PRISM AUC as a covariate & annotated & 23 (14) & & −4.8 (−30.4 to
 20.8; −35.9 to 26.3) & \\
 \end{longtable}
 
-H4. In the annotated set, 24 of 25 lines have a state call. Among lines
+\textbf{H4.} In the annotated set, 24 of 25 lines have a state call. Among lines
 annotated male, the share that expresses Y genes is 0.545 and the share
 that expresses XIST is 0.091; among lines annotated female, the shares
 are 0.077 and 0.538. Of the lines annotated male, 5 of 11 have a Y score
 below the cut-off, so the annotated contrast is a diluted version of the
 state contrast, over fewer lines.
 
-Secondary family. No secondary readout in P1 has p below 0.05. - The
-CollecTRI TF layer uses the 194 single TFs with at least 10 landmark
-targets (Müller-Dott et al.~2023); it runs the per-compound test on TF
-activities and applies Benjamini-Hochberg across compounds. For Y it
-gives p = 0.7046, with 0 compounds at q \textless{} 0.1; for X, p =
-0.2419, with 0 compounds at q \textless{} 0.1. The 25 CollecTRI
-complexes are reported descriptively, with panel statistics of 0.546 (Y)
-and 0.653 (X) and no p value. - The focused one-sided test of TFs with
-sex-biased targeting (Lopes-Ramos et al.~2020) uses the 42 of the 43
-Lopes-Ramos TFs that have a PANDA-LCL regulon (Glass et al.~2013;
-Sonawane et al.~2017; data set: Sonawane 2017). MYBL1 is not testable.
-For Y the test gives p = 0.3079 (competitive p = 0.3234); for X, p =
-0.3269 (competitive p = 0.7091). These regulons come from lymphoblastoid
-cells, and the sex-biased targeting from tissues in vivo, so the test's
-rationale for carcinoma lines in culture is weak. Earlier tests on the
-old panel are listed in Note S19. - For the X term, the centred X-linked
-landmark score over 30 X-linked landmark genes is −0.018 in P1
-(two-sided p = 0.3603). In P2 it is 0.084 (two-sided p = 0.0072;
-competitive p = 0.0071), one of the 26 secondary tests (Table S10). P2
-makes no claims of its own, and this readout is secondary.
+\textbf{Secondary family.} No secondary readout in P1 has p below 0.05.
 
-Leads. The leads use E2 on level 5, with the Freedman-Lane p, one-sided
-where the plan gives a direction. Saha et al.~2024 derived L1 to L3 from
-lung adenocarcinoma networks checked against drug sensitivity, so these
-tests, of L1000 response size across lineages by measured state, are not
-repeats of that work. - L4, idarubicin, Y term, two-sided: p = 0.0040
-over 33 lines (8 that express Y genes, 11 that express XIST and 14 that
-express neither, in 10 lineages, with 20 residual df), and Holm-adjusted
-p = 0.0160. E2 is 34.9\% (90\% CI 14.9 to 55.0) of the mean S. The
-X-term E2 for idarubicin is 28.1\% (90\% CI 10.4 to 45.8), with shape p
-= 0.0066, the second-smallest X p.~Epirubicin has E2 37.5\% (Y; 90\% CI
-−3.9 to 78.8) and 50.8\% (X; 3.3 to 98.2), and daunorubicin 86.1\% (Y;
-−2.2 to 174.5) and 96.1\% (X; 28.4 to 163.7). The same sign under both
-terms points to the shared reference group as much as to either marker;
-correlates of marker loss that are not in the model, such as aneuploidy
-or proliferation, could produce it. Earlier analyses of idarubicin are
-listed in Note S19. In H2, its Y-term shape test has p = 0.0446, q =
-0.847 and rank 3, so it is not a finding. - L3, vorinostat, X term,
-one-sided (larger in lines that express XIST): p = 0.0465 in P1, with E2
-17.7\% (90\% CI −3.8 to 39.2), and p = 0.0404 in P2, with E2 19.4\%
-(90\% CI −1.1 to 39.8). Its Holm-adjusted p in P1 is 0.1395, so it is
-below 0.05 without Holm and not with it. The P2 test is outside the Holm
-family of four. - L1, trametinib, X term, one-sided (larger in lines
-that express XIST): p = 0.1503. L2, panobinostat, Y term, one-sided
-(larger in lines that express Y genes): p = 0.0883.
+\begin{itemize}
+\item
+  The CollecTRI TF layer uses the 194 single TFs with at least 10
+  landmark targets (Müller-Dott et al.~2023); it runs the per-compound
+  test on TF activities and applies Benjamini-Hochberg across compounds.
+  For Y it gives p = 0.7046, with 0 compounds at q \textless{} 0.1; for
+  X, p = 0.2419, with 0 compounds at q \textless{} 0.1. The 25 CollecTRI
+  complexes are reported descriptively, with panel statistics of 0.546
+  (Y) and 0.653 (X) and no p value.
+\item
+  The focused one-sided test of TFs with sex-biased targeting
+  (Lopes-Ramos et al.~2020) uses the 42 of the 43 Lopes-Ramos TFs that
+  have a PANDA-LCL regulon (Glass et al.~2013; Sonawane et al.~2017;
+  data set: Sonawane 2017). MYBL1 is not testable. For Y the test gives
+  p = 0.3079 (competitive p = 0.3234); for X, p = 0.3269 (competitive p
+  = 0.7091). These regulons come from lymphoblastoid cells, and the
+  sex-biased targeting from tissues in vivo, so the test's rationale for
+  carcinoma lines in culture is weak. Earlier tests on the old panel are
+  listed in Note S19.
+\item
+  For the X term, the centred X-linked landmark score over 30 X-linked
+  landmark genes is −0.018 in P1 (two-sided p = 0.3603). In P2 it is
+  0.084 (two-sided p = 0.0072; competitive p = 0.0071), one of the 26
+  secondary tests (Table S10). P2 makes no claims of its own, and this
+  readout is secondary.
+\end{itemize}
 
-P1b and P2. These panels make no claims of their own, and neither has a
+\textbf{Leads.} The leads use E2 on level 5, with the Freedman-Lane p,
+one-sided where the plan gives a direction. Saha et al.~2024 derived L1
+to L3 from lung adenocarcinoma networks checked against drug
+sensitivity, so these tests, of L1000 response size across lineages by
+measured state, are not repeats of that work.
+
+\begin{itemize}
+\item
+  L4, idarubicin, Y term, two-sided: p = 0.0040 over 33 lines (8 that
+  express Y genes, 11 that express XIST and 14 that express neither, in
+  10 lineages, with 20 residual df), and Holm-adjusted p = 0.0160. E2 is
+  34.9\% (90\% CI 14.9 to 55.0) of the mean S. The X-term E2 for
+  idarubicin is 28.1\% (90\% CI 10.4 to 45.8), with shape p = 0.0066,
+  the second-smallest X p.~Epirubicin has E2 37.5\% (Y; 90\% CI −3.9 to
+  78.8) and 50.8\% (X; 3.3 to 98.2), and daunorubicin 86.1\% (Y; −2.2 to
+  174.5) and 96.1\% (X; 28.4 to 163.7). The same sign under both terms
+  points to the shared reference group as much as to either marker;
+  correlates of marker loss that are not in the model, such as
+  aneuploidy or proliferation, could produce it. Earlier analyses of
+  idarubicin are listed in Note S19. In H2, its Y-term shape test has p
+  = 0.0446, q = 0.847 and rank 3, so it is not a finding.
+\item
+  L3, vorinostat, X term, one-sided (larger in lines that express XIST):
+  p = 0.0465 in P1, with E2 17.7\% (90\% CI −3.8 to 39.2), and p =
+  0.0404 in P2, with E2 19.4\% (90\% CI −1.1 to 39.8). Its Holm-adjusted
+  p in P1 is 0.1395, so it is below 0.05 without Holm and not with it.
+  The P2 test is outside the Holm family of four.
+\item
+  L1, trametinib, X term, one-sided (larger in lines that express XIST):
+  p = 0.1503. L2, panobinostat, Y term, one-sided (larger in lines that
+  express Y genes): p = 0.0883.
+\end{itemize}
+
+\textbf{P1b and P2.} These panels make no claims of their own, and neither has a
 positive control that passed before the freeze: PC1 fails at 0.1 µM, and
 no P2 control passed. No panel p is below 0.025: in P1b, p is 0.7659
 (Y), 0.1311 (X) and 0.7251 (annotated sex); in P2, it is 0.4266, 0.3290
@@ -2091,12 +2116,12 @@ AZD-8055 had 31 P1 lines at the \texttt{1.11\ uM} label. Of these, 2
 were in the primary line set and 0 remained after the lineage
 restriction.
 
-Sensitivity analyses. No sensitivity analysis that could be run rejects
+\textbf{Sensitivity analyses.} No sensitivity analysis that could be run rejects
 either term at p \textless{} 0.025 (Table S13). The smallest panel p is
 0.0929, for the X term under S10. S4 is P1b, which lacks a passing
 positive control, so its null adds little. S2 dropped no P1 line, so in
 P1 it equals the primary analysis; in P2 it gives p = 0.4324 (Y) and
-0.4046 (X). S12 is in Table S12.
+0.4046 (X). Sensitivity analysis S12 (level 5) is in Table S12.
 
 S11 could not be analysed. No compound had enough lines for the model
 when each signature was required to have two or more replicates. A
@@ -2123,7 +2148,7 @@ in P1 under each change.} Each cell gives the lines (group 1 vs the rest
 of the model) and the panel p; group 1 is the lines that express Y
 genes, or XIST, and the rest include the other term's group, as in the
 main model. 114 compounds were tested unless the cell says otherwise.
-S12 is in Table S12.}\tabularnewline
+Sensitivity analysis S12 is in Table S12.}\tabularnewline
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Analysis
@@ -2198,69 +2223,89 @@ treated well minus the mean of its own plate's DMSO wells. X1b is level
 5 minus each line's level-5 DMSO response. Each test is read against its
 own tensor's pseudo-label null (Table S14). On the new tensors, the null
 share at p \textless{} 0.05 ran from 0.0385 to 0.0461, inside 0.03 to
-0.07. - X1a, P1, X term: 6 compounds at p \textless{} 0.05, against a
-null 95th percentile of 9, none at q \textless{} 0.1, and a panel p of
-0.3762. The excess did not persist when we referenced responses to
-vehicle wells on the same plate. Of the 11 confirmatory X compounds, 5
-stay below 0.05 on X1a: axitinib (p = 0.0035), barasertib-HQPA (p =
-0.0245), idarubicin (p = 0.0285), AZ-628 (p = 0.0374), daunorubicin (p =
-0.0440). Level-3 and level-5 responses come from the same wells, so this
-persistence is not independent evidence. X1a shows no X-term excess in
-P1b or P2 either; those panels were added post hoc. - X1b, P1, X term:
-20 compounds, against a null 95th percentile of 11, none at q
-\textless{} 0.1, and a panel p of 0.0090. The result persisted after
-subtracting the shared line-level vehicle profile. All 11 confirmatory X
-compounds stay below 0.05 on X1b. The p values of these compounds on X1a
-and X1b, in the order of their confirmatory p, are: axitinib, 0.0035 and
-0.0033; idarubicin, 0.0285 and 0.0058; marbofloxacin, 0.0903 and 0.0059;
-lapatinib, 0.0936 and 0.0071; CV-1808, 0.2603 and 0.0073; CGS-15943,
-0.1775 and 0.0118; AZ-628, 0.0374 and 0.0199; barasertib-HQPA, 0.0245
-and 0.0042; raloxifene, 0.2145 and 0.0073; daunorubicin, 0.0440 and
-0.0368; epirubicin, 0.0657 and 0.0476. In P1b, added post hoc, X1b also
-gives 16 compounds against 12.3, with p = 0.0173; that tensor subtracts
-the same P1 DMSO response, from the same lines, project and time. In P2,
-X1b shows no excess. - X1b subtracts one vector per line from every
-compound of that line, so it adds the DMSO X-term contrast to every
-compound. A post hoc diagnostic in P1, computed after seeing X1b,
-correlates each compound's X-term coefficient vector with minus the DMSO
-pseudo-compound's X-term vector. The median correlation is −0.006 on
-level 5 as tested and −0.015 on X1a, but 0.308 on X1b, where the mean
-T\textsubscript{c} is 0.820 against 0.747 on level 5. The X1b excess is
-therefore consistent with shared structure that the subtraction induces.
-The diagnostic does not show whether the DMSO contrast itself is
-technical or biological: the same correlation is expected if the level-5
-vehicle signatures carry an artefact and if lines that express XIST
-share a shift common to all compounds. X1a, where each well is
-referenced to its own plate's vehicle wells, shows no excess, which
-argues against such a shift unless level 3 is too noisy to show it. In
-P2, where the DMSO pseudo-compound has p = 0.6081 for the X term, X1b
-shows no excess. - Two compounds reach q \textless{} 0.1 in the
-exploratory runs, both in P1b for the X term on X1a, a panel added post
-hoc and without a passing positive control: ponatinib (p = 0.0014, q =
-0.075, rank 3, E2 152.5\% with 90\% CI 26.9 to 278.1) and trametinib (p
-= 0.0014, q = 0.075, rank 1, E2 63.3\% with 90\% CI 15.4 to 111.1). Both
-meet rule 1 and rule 2, but the count at p \textless{} 0.05 in that test
-is 8, not above 10, so rule 3 fails and neither would be a finding; rule
-4 was not evaluated. Trametinib is lead L1, whose confirmatory P1 test
-had p = 0.1503.
+0.07.
+
+\begin{itemize}
+\item
+  X1a, P1, X term: 6 compounds at p \textless{} 0.05, against a null
+  95th percentile of 9, none at q \textless{} 0.1, and a panel p of
+  0.3762. The excess did not persist when we referenced responses to
+  vehicle wells on the same plate. Of the 11 confirmatory X compounds, 5
+  stay below 0.05 on X1a: axitinib (p = 0.0035), barasertib-HQPA (p =
+  0.0245), idarubicin (p = 0.0285), AZ-628 (p = 0.0374), daunorubicin (p
+  = 0.0440). Level-3 and level-5 responses come from the same wells, so
+  this persistence is not independent evidence. X1a shows no X-term
+  excess in P1b or P2 either; those panels were added post hoc.
+\item
+  X1b, P1, X term: 20 compounds, against a null 95th percentile of 11,
+  none at q \textless{} 0.1, and a panel p of 0.0090. The result
+  persisted after subtracting the shared line-level vehicle profile. All
+  11 confirmatory X compounds stay below 0.05 on X1b. The p values of
+  these compounds on X1a and X1b, in the order of their confirmatory p,
+  are: axitinib, 0.0035 and 0.0033; idarubicin, 0.0285 and 0.0058;
+  marbofloxacin, 0.0903 and 0.0059; lapatinib, 0.0936 and 0.0071;
+  CV-1808, 0.2603 and 0.0073; CGS-15943, 0.1775 and 0.0118; AZ-628,
+  0.0374 and 0.0199; barasertib-HQPA, 0.0245 and 0.0042; raloxifene,
+  0.2145 and 0.0073; daunorubicin, 0.0440 and 0.0368; epirubicin, 0.0657
+  and 0.0476. In P1b, added post hoc, X1b also gives 16 compounds
+  against 12.3, with p = 0.0173; that tensor subtracts the same P1 DMSO
+  response, from the same lines, project and time. In P2, X1b shows no
+  excess.
+\item
+  X1b subtracts one vector per line from every compound of that line, so
+  it adds the DMSO X-term contrast to every compound. A post hoc
+  diagnostic in P1, computed after seeing X1b, correlates each
+  compound's X-term coefficient vector with minus the DMSO
+  pseudo-compound's X-term vector. The median correlation is −0.006 on
+  level 5 as tested and −0.015 on X1a, but 0.308 on X1b, where the mean
+  T\textsubscript{c} is 0.820 against 0.747 on level 5. The X1b excess
+  is therefore consistent with shared structure that the subtraction
+  induces. The diagnostic does not show whether the DMSO contrast itself
+  is technical or biological: the same correlation is expected if the
+  level-5 vehicle signatures carry an artefact and if lines that express
+  XIST share a shift common to all compounds. X1a, where each well is
+  referenced to its own plate's vehicle wells, shows no excess, which
+  argues against such a shift unless level 3 is too noisy to show it. In
+  P2, where the DMSO pseudo-compound has p = 0.6081 for the X term, X1b
+  shows no excess.
+\item
+  Two compounds reach q \textless{} 0.1 in the exploratory runs, both in
+  P1b for the X term on X1a, a panel added post hoc and without a
+  passing positive control: ponatinib (p = 0.0014, q = 0.075, rank 3, E2
+  152.5\% with 90\% CI 26.9 to 278.1) and trametinib (p = 0.0014, q =
+  0.075, rank 1, E2 63.3\% with 90\% CI 15.4 to 111.1). Both meet rule 1
+  and rule 2, but the count at p \textless{} 0.05 in that test is 8, not
+  above 10, so rule 3 fails and neither would be a finding; rule 4 was
+  not evaluated. Trametinib is lead L1, whose confirmatory P1 test had p
+  = 0.1503.
+\end{itemize}
 
 X2 asks whether the idarubicin lead holds in other conditions. It uses
 the L4 statistic, E2 for the Y term, two-sided, with 10,000
-permutations, and reports the shape test beside it. - At the planned
-condition, the \texttt{12\ uM} label at 24 h, the Y contrast is not
-testable. Only 2 lines that express Y genes have data, in the 41-line
-set and in a set rebuilt for the lines with data, and the model requires
-at least 3. - At the \texttt{0.08\ uM} label at 6 h in the CPC project,
-with the P2 lines, a condition not used before and added post hoc, E2 is
-38.2\% of the mean S (90\% CI −7.7 to 84.1) over 39 lines (11 vs 28),
-with p = 0.1077 (shape p = 0.0602). E2 has the same sign as in P1, but p
-is not below 0.05 and the 90\% CI includes zero. This condition did not
-confirm the lead. - At the P1b condition, 0.1 µM and 24 h, which an
-earlier look used, E2 is 49.7\% (90\% CI 17.2 to 82.1) over 41 lines (10
-vs 31), with p = 0.0081 (shape p = 0.0420). This condition is not
-independent of earlier looks. - Every testable idarubicin condition
-gives a positive E2 for the Y term. Dose and exposure time differ across
-these comparisons.
+permutations, and reports the shape test beside it.
+
+\begin{itemize}
+\item
+  At the planned condition, the \texttt{12\ uM} label at 24 h, the Y
+  contrast is not testable. Only 2 lines that express Y genes have data,
+  in the 41-line set and in a set rebuilt for the lines with data, and
+  the model requires at least 3.
+\item
+  At the \texttt{0.08\ uM} label at 6 h in the CPC project, with the P2
+  lines, a condition not used before and added post hoc, E2 is 38.2\% of
+  the mean S (90\% CI −7.7 to 84.1) over 39 lines (11 vs 28), with p =
+  0.1077 (shape p = 0.0602). E2 has the same sign as in P1, but p is not
+  below 0.05 and the 90\% CI includes zero. This condition did not
+  confirm the lead.
+\item
+  At the P1b condition, 0.1 µM and 24 h, which an earlier look used, E2
+  is 49.7\% (90\% CI 17.2 to 82.1) over 41 lines (10 vs 31), with p =
+  0.0081 (shape p = 0.0420). This condition is not independent of
+  earlier looks.
+\item
+  Every testable idarubicin condition gives a positive E2 for the Y
+  term. Dose and exposure time differ across these comparisons.
+\end{itemize}
 
 \begin{longtable}[]{@{}llll@{}}
 \caption{\textbf{Table S14. Part B, exploratory X1: the X and Y terms

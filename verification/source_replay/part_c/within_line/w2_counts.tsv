@@ -1,0 +1,4 @@
+line	plates	matched_per_group	n_tested	n_tested_autosomal_X	n_q05	n_q05_abs_gt1	n_q05_abs_gt05	n_q05_up	n_q05_down	n_tested_abs_gt1	n_tested_abs_gt05	n_nan_p_set_to_1	control_n_q05_min	control_n_q05_median	control_n_q05_max	n_q05_also_in_LoVo_W2	n_q05_also_in_NCI-H460_W2	n_q05_also_in_own_control_groupings	n_q05_also_in_any_of_60_control_groupings	n_q05_also_in_control_lines_or_groupings	n_q05_in_none_of_them	n_q05_also_in_A549_W2
+A549	14	8539	11926	11902	256	19	85	105	151	24	404	0	0	6	1207	6	0	97	139	140	116	
+LoVo	14	7094	12239	12215	98	0	6	48	50	0	56	0	0	15	1081		0	37	55	56	42	6
+NCI-H460	12	3139	12014	11988	0	0	0	0	0	12	481	0	0	71	343	0		0	0	0	0	0

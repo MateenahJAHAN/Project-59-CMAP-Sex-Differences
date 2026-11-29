@@ -1,0 +1,4 @@
+line	min_depth	min_matched_per_plate	plates_kept	matched_per_group	run	reason_not_run	w1_n_genes	w1_mean	w1_ci_lo	w1_ci_hi	w2_n_tested	w2_n_tested_autosomal_X	w2_n_q05	w2_n_q05_abs_gt1	w2_n_q05_abs_gt05	w2_n_q05_up	w2_n_q05_down	w2_n_tested_abs_gt1	w2_n_tested_abs_gt05	w2_n_nan_p_set_to_1
+A549	4000	30	10	694	True		4	-3.32532	-3.86231	-2.78399	12048	12023	10	5	9	3	7	391	2136	0
+LoVo	4000	30	13	1060	True		7	-0.180044	-0.318556	-0.036768	12236	12212	2	0	0	1	1	87	1128	0
+NCI-H460	4000	30	0	0	False	fewer than 5 plates keep 30 matched cells per group														

@@ -1,0 +1,1610 @@
+{
+ "plan": {
+  "file": "PLAN_E3_within_line_A549.md",
+  "sha256": "fefd291c1d0a8194592e534bfa8ee32bac930efd1e642c2510268da0903f8153",
+  "frozen_sha256": "fefd291c1d0a8194592e534bfa8ee32bac930efd1e642c2510268da0903f8153",
+  "matches_frozen": true,
+  "frozen_record": "fefd291c1d0a8194592e534bfa8ee32bac930efd1e642c2510268da0903f8153  PLAN_E3_within_line_A549.md\nfrozen 2026-11-27 09:21:08 EST"
+ },
+ "seeds": {
+  "base": 20261127,
+  "matching": "base + plate number",
+  "control_sets": "base + set index (1..20)",
+  "bootstrap": 20261127,
+  "further_matching_seed_bases": [
+   20262127,
+   20263127,
+   20264127,
+   20265127,
+   20266127
+  ]
+ },
+ "inputs": {
+  "six_lines/plate1.parquet": {
+   "path": "plate1.parquet",
+   "bytes": 100224802,
+   "sha256": "da77a51f1d997ba471f1d3ce0b343b4ef4e2ed189978b893b61877596f9a9a4d",
+   "manifest_sha256": "da77a51f1d997ba471f1d3ce0b343b4ef4e2ed189978b893b61877596f9a9a4d",
+   "matches_manifest": true
+  },
+  "six_lines/plate2.parquet": {
+   "path": "plate2.parquet",
+   "bytes": 165177661,
+   "sha256": "8072502e6bb291ffd5a93692813fe1d30c4a4aadd21406ad9c15437f887ff328",
+   "manifest_sha256": "8072502e6bb291ffd5a93692813fe1d30c4a4aadd21406ad9c15437f887ff328",
+   "matches_manifest": true
+  },
+  "six_lines/plate3.parquet": {
+   "path": "plate3.parquet",
+   "bytes": 26127053,
+   "sha256": "37845d6b3394d7b291e64aade95696822ef4fd64bd5ed69756c07e333d1a5252",
+   "manifest_sha256": "37845d6b3394d7b291e64aade95696822ef4fd64bd5ed69756c07e333d1a5252",
+   "matches_manifest": true
+  },
+  "six_lines/plate4.parquet": {
+   "path": "plate4.parquet",
+   "bytes": 78415178,
+   "sha256": "3e6a1b1bb165276f3d70990b4e9f45fb57cd63e4d4886cc075a0ed860b44d9cd",
+   "manifest_sha256": "3e6a1b1bb165276f3d70990b4e9f45fb57cd63e4d4886cc075a0ed860b44d9cd",
+   "matches_manifest": true
+  },
+  "six_lines/plate5.parquet": {
+   "path": "plate5.parquet",
+   "bytes": 91351514,
+   "sha256": "87754d9f0255f95522e68fd6bd6970a280488f57d76607c3d9d4ef2b4cfadcb6",
+   "manifest_sha256": "87754d9f0255f95522e68fd6bd6970a280488f57d76607c3d9d4ef2b4cfadcb6",
+   "matches_manifest": true
+  },
+  "six_lines/plate6.parquet": {
+   "path": "plate6.parquet",
+   "bytes": 127386073,
+   "sha256": "3de69f4d9a1d8df531db6608badfca90be3cd56f3b98dfa741316a48839f85f8",
+   "manifest_sha256": "3de69f4d9a1d8df531db6608badfca90be3cd56f3b98dfa741316a48839f85f8",
+   "matches_manifest": true
+  },
+  "six_lines/plate7.parquet": {
+   "path": "plate7.parquet",
+   "bytes": 32865907,
+   "sha256": "c127fbda51b68bc1516e8d76feca44c4041284ed43783e087a794d075cd2a954",
+   "manifest_sha256": "c127fbda51b68bc1516e8d76feca44c4041284ed43783e087a794d075cd2a954",
+   "matches_manifest": true
+  },
+  "six_lines/plate8.parquet": {
+   "path": "plate8.parquet",
+   "bytes": 93506630,
+   "sha256": "6b6e3c007e5958019a3aa58f0758b554ca2a8099fefa276355f50b9d9419f731",
+   "manifest_sha256": "6b6e3c007e5958019a3aa58f0758b554ca2a8099fefa276355f50b9d9419f731",
+   "matches_manifest": true
+  },
+  "six_lines/plate9.parquet": {
+   "path": "plate9.parquet",
+   "bytes": 48798255,
+   "sha256": "6b62119de6e92beeabef1dc99b5cdb823518df646f66d8e020a01785d0141a07",
+   "manifest_sha256": "6b62119de6e92beeabef1dc99b5cdb823518df646f66d8e020a01785d0141a07",
+   "matches_manifest": true
+  },
+  "six_lines/plate10.parquet": {
+   "path": "plate10.parquet",
+   "bytes": 105058639,
+   "sha256": "2679dc6c081ea230d2b8717a58ef70a8f1f2ee24a091a98fe19a4359ddf4dd4b",
+   "manifest_sha256": "2679dc6c081ea230d2b8717a58ef70a8f1f2ee24a091a98fe19a4359ddf4dd4b",
+   "matches_manifest": true
+  },
+  "six_lines/plate11.parquet": {
+   "path": "plate11.parquet",
+   "bytes": 91830299,
+   "sha256": "cf01e3e29c4d9b4947ece6fb032711d2867291376654e81059d103ebef23bd3b",
+   "manifest_sha256": "cf01e3e29c4d9b4947ece6fb032711d2867291376654e81059d103ebef23bd3b",
+   "matches_manifest": true
+  },
+  "six_lines/plate12.parquet": {
+   "path": "plate12.parquet",
+   "bytes": 92461380,
+   "sha256": "af20a6fa72a9a4ae42f11b31d6a81ce272c771daa12f76d8b597eff80183fdea",
+   "manifest_sha256": "af20a6fa72a9a4ae42f11b31d6a81ce272c771daa12f76d8b597eff80183fdea",
+   "matches_manifest": true
+  },
+  "six_lines/plate13.parquet": {
+   "path": "plate13.parquet",
+   "bytes": 58766306,
+   "sha256": "5d36ab15700c1f21c50d1390ae452f4a366301286af0f4be074f3806d6360cd0",
+   "manifest_sha256": "5d36ab15700c1f21c50d1390ae452f4a366301286af0f4be074f3806d6360cd0",
+   "matches_manifest": true
+  },
+  "six_lines/plate14.parquet": {
+   "path": "plate14.parquet",
+   "bytes": 56008663,
+   "sha256": "0c8172a6786feaec40131930bfa1c485959a6a0c45de790414fe6aa7c64bae99",
+   "manifest_sha256": "0c8172a6786feaec40131930bfa1c485959a6a0c45de790414fe6aa7c64bae99",
+   "matches_manifest": true
+  },
+  "cells_markers.parquet": {
+   "path": "cells_markers.parquet",
+   "bytes": 57704165,
+   "sha256": "60ec6da0f9ffc34d5088358aa61f5c3067ee73090cc98ed435fa15cf71e31483",
+   "manifest_sha256": "60ec6da0f9ffc34d5088358aa61f5c3067ee73090cc98ed435fa15cf71e31483",
+   "matches_manifest": true
+  },
+  "genes.tsv": {
+   "path": "genes.tsv",
+   "bytes": 2030835,
+   "sha256": "08d72bafdfdf08289736d490e0533a4fcdaac76257a656ef10dcea34ad207e76",
+   "manifest_sha256": "08d72bafdfdf08289736d490e0533a4fcdaac76257a656ef10dcea34ad207e76",
+   "matches_manifest": true
+  },
+  "gene_chrom.tsv": {
+   "path": "gene_chrom.tsv",
+   "bytes": 2728754,
+   "sha256": "322dde60ff200a92be9bb83393e834a2ffe43c329e56dc66aa92783506c63fad"
+  },
+  "gtf": {
+   "path": "Homo_sapiens.GRCh38.110.gtf.gz",
+   "bytes": 54325732,
+   "sha256": "5d3c363835bda4cf8ba025f728b190f69d454e894514bb3c81123efdb15ef1b9"
+  },
+  "cytoBand.txt.gz": {
+   "path": "cytoBand.txt.gz",
+   "bytes": 12118,
+   "sha256": "e514e48b0a12a516fd5231b44241a20a282f290bdd6131cadcddc6276ee26082"
+  }
+ },
+ "choices": [
+  "Depth bins: floor(log2(depth) / 0.25), i.e. bin edges at multiples of 0.25 on log2(depth) (anchored at 0, not at log2(2000)).",
+  "Matching RNG: numpy default_rng(seed_base + plate number), one fresh generator per line and plate; bins visited in ascending order; in each bin only the larger group is drawn from, rng.choice(cells, size=smaller, replace=False), cells in cells_markers.parquet order. Equal-sized bins and bins with an empty group make no draw. The number of matched cells per plate does not depend on the seed.",
+  "Plate kept if matched cells per group >= 50 (W7: >= 30); cells of a dropped plate are unused. 'Line pseudobulk over all its matched cells' = sum over kept plates and both groups; CPM = summed counts / summed depth * 1e6, depth = total UMIs over gene tokens.",
+  "Test family per line and grouping: genes (tokens >= 3) with line pseudobulk CPM >= 5 over the matched cells, minus the grouping's 8 marker genes (Y grouping: the 8 Y markers; control grouping: its 8 chosen autosomal genes, the Y markers then stay in the family as ordinary genes). All chromosome classes (autosome, X, Y, MT, other, unannotated) are in the BH family; W2 counts only autosome and X.",
+  "t test: scipy.stats.ttest_1samp(d, 0) over kept plates; a gene whose d has zero variance (p undefined) would be given p = 1 (count recorded).",
+  "BH: statsmodels multipletests(method='fdr_bh') over the test family of the line and grouping.",
+  "Bootstrap over plates: default_rng(20261127).integers(0, n_plates, size=(2000, n_plates)) drawn once per line and grouping and used for W1 and every W4 arm; the statistic is the mean over the resampled plates of the per-plate gene mean (equal to the mean over genes of the per-gene mean); interval = 2.5th and 97.5th percentiles (numpy linear interpolation).",
+  "W1 genes: chrom_class == 'Y' in gene_chrom.tsv, minus the 8 markers, that are in the test family of that grouping.",
+  "W2: counts at q < 0.05 among autosomal and X genes; '|effect| > 1' and '> 0.5' are counted among those q < 0.05 genes (primary) and, as a secondary column, among all tested autosomal and X genes.",
+  "W3 control sets: 'pseudobulk CPM in that line' read as the CPM over all vehicle cells of the line (every depth), as in E1. Candidates: autosomal genes with 0.9*c <= CPM <= 1.1*c (c = the Y marker's CPM); set k (k = 1..20) uses default_rng(20261127 + k), one Y marker at a time in the order RPS4Y1, DDX3Y, KDM5D, UTY, EIF1AY, ZFY, USP9Y, NLGN4Y, one uniform draw from candidates not yet chosen in that set (candidates sorted by token id). A marker with no candidate contributes no gene. Control groupings use matching seed 20261127 + plate.",
+  "W4 arms: gene midpoint (GTF start+end)/2 against the centromere = end of the last 'p' band in UCSC hg38 cytoBand (p if midpoint <= it). Chromosomes 1-22, X, Y only. An arm is reported in a line if it has >= 30 tested genes in the Y-based grouping; each control grouping uses its own tested genes on that arm. Flag: Y-based mean < min or > max of the 20 control means, and its interval excludes zero.",
+  "W5: phase from cells_markers.parquet over matched cells of kept plates, Y-based grouping.",
+  "W6: overlap of the W2 lists (q < 0.05, autosomal and X) and Spearman correlation of effects over genes in both lines' test families. A LoVo vs NCI-H460 row and the three-line intersection are added.",
+  "W7: depth >= 4000; a plate is kept if it has >= 30 matched cells per group; W7 is run for a line only if >= 5 plates are kept; matching seed 20261127 + plate; filter, test and bootstrap as in the main analysis.",
+  "Further seeds (Checks): matching seed bases 20261127 + 1000*s, s = 1..5 (plate number added); only the matching changes; bootstrap seed stays 20261127.",
+  "Reading rule, W2 part: a W2 gene is counted as 'also in the controls' if it is at q < 0.05 in either other line's W2 list or in any of the 60 control groupings (20 per line); the count against the line's own 20 control groupings is given too."
+ ],
+ "checks": {
+  "parse": {
+   "rows_three_lines": 254313,
+   "special_entries": 254313,
+   "cells_first_entry_cls": 254313,
+   "duplicate_token_entries": 0,
+   "zero_value_entries": 5,
+   "non_integer_values": 0,
+   "negative_gene_values": 0
+  },
+  "against_cells_markers": {
+   "A549": {
+    "cells": 60135,
+    "cells_read_once": 60135,
+    "depth_equal": 60135,
+    "y8_sum_equal": 60135,
+    "all_8_genes_equal": 60135,
+    "sample_equal": 60135,
+    "line_total_umi": 114635830.0,
+    "line_total_equals_depth_sum": true
+   },
+   "LoVo": {
+    "cells": 67833,
+    "cells_read_once": 67833,
+    "depth_equal": 67833,
+    "y8_sum_equal": 67833,
+    "all_8_genes_equal": 67833,
+    "sample_equal": 67833,
+    "line_total_umi": 174105752.0,
+    "line_total_equals_depth_sum": true
+   },
+   "NCI-H460": {
+    "cells": 126345,
+    "cells_read_once": 126345,
+    "depth_equal": 126345,
+    "y8_sum_equal": 126345,
+    "all_8_genes_equal": 126345,
+    "sample_equal": 126345,
+    "line_total_umi": 231393838.0,
+    "line_total_equals_depth_sum": true
+   }
+  },
+  "drug_values_in_six_lines_rows": [
+   "DMSO_TF"
+  ],
+  "pseudobulk": "summed depth of every line x plate x grouping x group equals the sum of total_umi over its cells; summed counts equal summed depth"
+ },
+ "lines": {
+  "A549": {
+   "cell_line_id": "CVCL_0023",
+   "vehicle_cells": 60135,
+   "cells_ge_2000": 20833,
+   "y_zero_ge_2000": 8577,
+   "y_positive_ge_2000": 12256,
+   "plates_kept": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "n_plates_kept": 14,
+   "plates_dropped": [],
+   "matched_per_group": 8539,
+   "matched_cells_total": 17078,
+   "matched_per_group_all_plates_before_drop": 8539,
+   "n_tested": 11926,
+   "n_nan_p_set_to_1": 0,
+   "W1": {
+    "n_genes": 4,
+    "mean": -2.446494744196239,
+    "ci_lo": -2.669153705844181,
+    "ci_hi": -2.2364376484666346
+   },
+   "W1_controls": {
+    "means": [
+     0.23855298486654614,
+     0.06031598534555444,
+     0.21886883253304731,
+     -0.11380362032654319,
+     -0.2018058351990539,
+     -0.013918398334879435,
+     -0.11378969324715661,
+     -0.010930006254901434,
+     0.08365558714190259,
+     -0.03582184405166517,
+     -0.19856425250331863,
+     -0.005418711130430649,
+     0.05303664534013667,
+     -0.02428742310815953,
+     -0.17830844204954652,
+     -0.1635686614613759,
+     0.1491893591528379,
+     -0.11075259522738297,
+     -0.008690457981941992,
+     -0.09969357564425704
+    ],
+    "min": -0.2018058351990539,
+    "median": -0.019102910721519484,
+    "max": 0.23855298486654614,
+    "n_below_Y": 0,
+    "n_above_Y": 20
+   },
+   "W2": {
+    "n_tested": 11926,
+    "n_tested_autosomal_X": 11902,
+    "n_q05": 256,
+    "n_q05_abs_gt1": 19,
+    "n_q05_abs_gt05": 85,
+    "n_q05_up": 105,
+    "n_q05_down": 151,
+    "n_tested_abs_gt1": 24,
+    "n_tested_abs_gt05": 404,
+    "n_nan_p_set_to_1": 0
+   },
+   "W2_controls": {
+    "n_q05": [
+     0,
+     1,
+     15,
+     0,
+     0,
+     0,
+     47,
+     50,
+     157,
+     7,
+     1207,
+     5,
+     49,
+     0,
+     0,
+     0,
+     173,
+     0,
+     153,
+     39
+    ],
+    "min": 0,
+    "median": 6.0,
+    "max": 1207
+   },
+   "W2_overlap_with_controls": {
+    "plates": 14,
+    "matched_per_group": 8539,
+    "n_tested": 11926,
+    "n_tested_autosomal_X": 11902,
+    "n_q05": 256,
+    "n_q05_abs_gt1": 19,
+    "n_q05_abs_gt05": 85,
+    "n_q05_up": 105,
+    "n_q05_down": 151,
+    "n_tested_abs_gt1": 24,
+    "n_tested_abs_gt05": 404,
+    "n_nan_p_set_to_1": 0,
+    "control_n_q05_min": 0,
+    "control_n_q05_median": 6.0,
+    "control_n_q05_max": 1207,
+    "n_q05_also_in_LoVo_W2": 6.0,
+    "n_q05_also_in_NCI-H460_W2": 0.0,
+    "n_q05_also_in_own_control_groupings": 97,
+    "n_q05_also_in_any_of_60_control_groupings": 139,
+    "n_q05_also_in_control_lines_or_groupings": 140,
+    "n_q05_in_none_of_them": 116,
+    "n_q05_also_in_A549_W2": null
+   },
+   "W4_arms_reported": 41,
+   "W4_flagged": [
+    {
+     "arm": "12p",
+     "mean_Y": -0.05630263330158263,
+     "ci_lo_Y": -0.09757022124781889,
+     "ci_hi_Y": -0.02723302151731355,
+     "control_min": -0.05245108099457828,
+     "control_max": 0.035002363387675206
+    },
+    {
+     "arm": "18q",
+     "mean_Y": -0.0519635542253621,
+     "ci_lo_Y": -0.08216388235868677,
+     "ci_hi_Y": -0.020595905600794037,
+     "control_min": -0.03919173727988246,
+     "control_max": 0.049174587702865875
+    },
+    {
+     "arm": "Xp",
+     "mean_Y": -0.054796909055375834,
+     "ci_lo_Y": -0.06748266242686557,
+     "ci_hi_Y": -0.04001606644817088,
+     "control_min": -0.050083625599547876,
+     "control_max": 0.04642518434158628
+    }
+   ],
+   "W5": [
+    {
+     "group": "Y-zero",
+     "cells": 8539,
+     "n_G1": 5316,
+     "n_S": 149,
+     "n_G2M": 3074,
+     "share_G1": 0.6225553343482844,
+     "share_S": 0.017449350040988406,
+     "share_G2M": 0.35999531561072723
+    },
+    {
+     "group": "Y-positive",
+     "cells": 8539,
+     "n_G1": 5635,
+     "n_S": 154,
+     "n_G2M": 2750,
+     "share_G1": 0.6599133387984542,
+     "share_S": 0.018034898700081976,
+     "share_G2M": 0.3220517625014639
+    }
+   ],
+   "W7": {
+    "min_depth": 4000,
+    "min_matched_per_plate": 30,
+    "plates_kept": 10,
+    "matched_per_group": 694,
+    "run": true,
+    "reason_not_run": "",
+    "w1_n_genes": 4.0,
+    "w1_mean": -3.3253233551734573,
+    "w1_ci_lo": -3.862312868216816,
+    "w1_ci_hi": -2.783990418825631,
+    "w2_n_tested": 12048.0,
+    "w2_n_tested_autosomal_X": 12023.0,
+    "w2_n_q05": 10.0,
+    "w2_n_q05_abs_gt1": 5.0,
+    "w2_n_q05_abs_gt05": 9.0,
+    "w2_n_q05_up": 3.0,
+    "w2_n_q05_down": 7.0,
+    "w2_n_tested_abs_gt1": 391.0,
+    "w2_n_tested_abs_gt05": 2136.0,
+    "w2_n_nan_p_set_to_1": 0.0
+   },
+   "seeds": {
+    "w1_mean": [
+     -2.446494744196239,
+     -2.335106814775138,
+     -2.46498780718082,
+     -2.4879949482656016,
+     -2.4063168629762983,
+     -2.332654133231434
+    ],
+    "w1_ci_lo": [
+     -2.669153705844181,
+     -2.572094149023788,
+     -2.6631428428583037,
+     -2.705958369853698,
+     -2.6263850903779606,
+     -2.56745053175153
+    ],
+    "w1_ci_hi": [
+     -2.2364376484666346,
+     -2.0793059379961902,
+     -2.2548528663313987,
+     -2.2692064493150603,
+     -2.1849783287969564,
+     -2.111866778380361
+    ],
+    "w2_n_q05": [
+     256,
+     289,
+     285,
+     280,
+     243,
+     285
+    ],
+    "w2_n_q05_abs_gt1": [
+     19,
+     19,
+     21,
+     20,
+     19,
+     19
+    ],
+    "w2_n_q05_abs_gt05": [
+     85,
+     81,
+     85,
+     81,
+     77,
+     91
+    ],
+    "w1_mean_range": [
+     -2.4879949482656016,
+     -2.332654133231434
+    ],
+    "w2_n_q05_range": [
+     243,
+     289
+    ]
+   },
+   "markers_y8": [
+    {
+     "line": "A549",
+     "gene_symbol": "RPS4Y1",
+     "line_cpm_matched": 68.98419596403147,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 137.8813133284466,
+     "effect": -7.203779359684172,
+     "p_ttest": 2.250401834600475e-20,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "DDX3Y",
+     "line_cpm_matched": 91.67390286688294,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 183.23208596677495,
+     "effect": -7.6619932581444985,
+     "p_ttest": 1.3946884731594383e-18,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "KDM5D",
+     "line_cpm_matched": 21.89941463675765,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 43.77118569033894,
+     "effect": -5.521664272862281,
+     "p_ttest": 6.55030447751135e-19,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "UTY",
+     "line_cpm_matched": 129.5455401446946,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 258.92755523753203,
+     "effect": -7.871360105222428,
+     "p_ttest": 1.644199900907419e-19,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "EIF1AY",
+     "line_cpm_matched": 11.854383991407277,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 23.693804219841592,
+     "effect": -4.623036579587135,
+     "p_ttest": 3.0229556447320934e-17,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "ZFY",
+     "line_cpm_matched": 15.098741715371375,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 30.178424322114026,
+     "effect": -4.786655771216573,
+     "p_ttest": 1.3402993541503464e-13,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "USP9Y",
+     "line_cpm_matched": 145.24739964208496,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 290.3114538094275,
+     "effect": -8.212234032595095,
+     "p_ttest": 2.6325653491764003e-25,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "NLGN4Y",
+     "line_cpm_matched": 15.993019805951223,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 31.965851657996815,
+     "effect": -4.895045108216538,
+     "p_ttest": 1.2047856674029036e-15,
+     "plates": 14
+    }
+   ],
+   "W1_genes": [
+    {
+     "line": "A549",
+     "gene_symbol": "PRKY",
+     "ensembl_id": "ENSG00000099725",
+     "token_id": 2110,
+     "arm": "Yp",
+     "line_cpm_matched": 58.56481635053139,
+     "effect": -2.5787683186450465,
+     "p": 1.3607968961471695e-11,
+     "q": 1.0122244964580719e-07,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "TXLNGY",
+     "ensembl_id": "ENSG00000131002",
+     "token_id": 6374,
+     "arm": "Yq",
+     "line_cpm_matched": 16.367368774100925,
+     "effect": -2.636992227810554,
+     "p": 3.0558572982487253e-09,
+     "q": 5.139357136621541e-06,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "LINC00278",
+     "ensembl_id": "ENSG00000231535",
+     "token_id": 30123,
+     "arm": "Yp",
+     "line_cpm_matched": 8.402054618471123,
+     "effect": -2.7034556419893554,
+     "p": 5.067428156257822e-09,
+     "q": 6.043414819153079e-06,
+     "plates": 14
+    },
+    {
+     "line": "A549",
+     "gene_symbol": "TXLNGY-1",
+     "ensembl_id": "ENSG00000291033",
+     "token_id": 62436,
+     "arm": "Yq",
+     "line_cpm_matched": 7.944516990732596,
+     "effect": -1.866762788339996,
+     "p": 0.0008483130001509884,
+     "q": 0.0420543193642482,
+     "plates": 14
+    }
+   ]
+  },
+  "LoVo": {
+   "cell_line_id": "CVCL_0399",
+   "vehicle_cells": 67833,
+   "cells_ge_2000": 31044,
+   "y_zero_ge_2000": 7094,
+   "y_positive_ge_2000": 23950,
+   "plates_kept": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "n_plates_kept": 14,
+   "plates_dropped": [],
+   "matched_per_group": 7094,
+   "matched_cells_total": 14188,
+   "matched_per_group_all_plates_before_drop": 7094,
+   "n_tested": 12239,
+   "n_nan_p_set_to_1": 0,
+   "W1": {
+    "n_genes": 7,
+    "mean": -0.15744550514100636,
+    "ci_lo": -0.21893180319346717,
+    "ci_hi": -0.09262480563446095
+   },
+   "W1_controls": {
+    "means": [
+     -0.08929176674602184,
+     -0.11059093157504632,
+     0.007233056997974853,
+     -0.017902056087587447,
+     -0.12671146931105404,
+     -0.047303340609467386,
+     0.09547736143203203,
+     0.10796502772525743,
+     -0.004506761910626741,
+     -0.013871291431465078,
+     -0.11521023907716588,
+     0.035440694807433996,
+     -0.07954186972023469,
+     -0.037419248157358975,
+     0.013728424687900712,
+     -0.01747306838954839,
+     0.026431750831162244,
+     -0.021460322301885697,
+     -0.01144043321818347,
+     -0.02004514439989311
+    ],
+    "min": -0.12671146931105404,
+    "median": -0.01768756223856792,
+    "max": 0.10796502772525743,
+    "n_below_Y": 0,
+    "n_above_Y": 20
+   },
+   "W2": {
+    "n_tested": 12239,
+    "n_tested_autosomal_X": 12215,
+    "n_q05": 98,
+    "n_q05_abs_gt1": 0,
+    "n_q05_abs_gt05": 6,
+    "n_q05_up": 48,
+    "n_q05_down": 50,
+    "n_tested_abs_gt1": 0,
+    "n_tested_abs_gt05": 56,
+    "n_nan_p_set_to_1": 0
+   },
+   "W2_controls": {
+    "n_q05": [
+     296,
+     1081,
+     0,
+     1,
+     118,
+     17,
+     179,
+     5,
+     105,
+     0,
+     15,
+     11,
+     496,
+     15,
+     154,
+     18,
+     0,
+     0,
+     0,
+     1
+    ],
+    "min": 0,
+    "median": 15.0,
+    "max": 1081
+   },
+   "W2_overlap_with_controls": {
+    "plates": 14,
+    "matched_per_group": 7094,
+    "n_tested": 12239,
+    "n_tested_autosomal_X": 12215,
+    "n_q05": 98,
+    "n_q05_abs_gt1": 0,
+    "n_q05_abs_gt05": 6,
+    "n_q05_up": 48,
+    "n_q05_down": 50,
+    "n_tested_abs_gt1": 0,
+    "n_tested_abs_gt05": 56,
+    "n_nan_p_set_to_1": 0,
+    "control_n_q05_min": 0,
+    "control_n_q05_median": 15.0,
+    "control_n_q05_max": 1081,
+    "n_q05_also_in_LoVo_W2": null,
+    "n_q05_also_in_NCI-H460_W2": 0.0,
+    "n_q05_also_in_own_control_groupings": 37,
+    "n_q05_also_in_any_of_60_control_groupings": 55,
+    "n_q05_also_in_control_lines_or_groupings": 56,
+    "n_q05_in_none_of_them": 42,
+    "n_q05_also_in_A549_W2": 6.0
+   },
+   "W4_arms_reported": 41,
+   "W4_flagged": [
+    {
+     "arm": "6p",
+     "mean_Y": 0.015955499277705645,
+     "ci_lo_Y": 0.0016892849425875882,
+     "ci_hi_Y": 0.029618151924215134,
+     "control_min": -0.013992106073010166,
+     "control_max": 0.010338534613303427
+    },
+    {
+     "arm": "7p",
+     "mean_Y": 0.018323517782034764,
+     "ci_lo_Y": 0.004402503029560716,
+     "ci_hi_Y": 0.03460231429425983,
+     "control_min": -0.032421300672223034,
+     "control_max": 0.00686735386556782
+    },
+    {
+     "arm": "7q",
+     "mean_Y": 0.029985989020949278,
+     "ci_lo_Y": 0.01516346263434891,
+     "ci_hi_Y": 0.04940191417861478,
+     "control_min": -0.029665033985313432,
+     "control_max": 0.01382970348548929
+    },
+    {
+     "arm": "17q",
+     "mean_Y": 0.015562162115891549,
+     "ci_lo_Y": 0.0027333072259173507,
+     "ci_hi_Y": 0.030004210967206433,
+     "control_min": -0.03801357091472955,
+     "control_max": 0.010662939517939717
+    },
+    {
+     "arm": "19q",
+     "mean_Y": 0.018423767287110482,
+     "ci_lo_Y": 0.006281596531073603,
+     "ci_hi_Y": 0.0323857613611949,
+     "control_min": -0.01357349445079402,
+     "control_max": 0.013872275151061406
+    },
+    {
+     "arm": "20q",
+     "mean_Y": 0.03051754874836819,
+     "ci_lo_Y": 0.014772434965071147,
+     "ci_hi_Y": 0.04762525667133442,
+     "control_min": -0.028226032088222355,
+     "control_max": 0.016889292421985634
+    }
+   ],
+   "W5": [
+    {
+     "group": "Y-zero",
+     "cells": 7094,
+     "n_G1": 4832,
+     "n_S": 378,
+     "n_G2M": 1884,
+     "share_G1": 0.6811389906963631,
+     "share_S": 0.053284465745700595,
+     "share_G2M": 0.2655765435579363
+    },
+    {
+     "group": "Y-positive",
+     "cells": 7094,
+     "n_G1": 4997,
+     "n_S": 424,
+     "n_G2M": 1673,
+     "share_G1": 0.7043980828869467,
+     "share_S": 0.05976881872004511,
+     "share_G2M": 0.23583309839300817
+    }
+   ],
+   "W7": {
+    "min_depth": 4000,
+    "min_matched_per_plate": 30,
+    "plates_kept": 13,
+    "matched_per_group": 1060,
+    "run": true,
+    "reason_not_run": "",
+    "w1_n_genes": 7.0,
+    "w1_mean": -0.18004415478382862,
+    "w1_ci_lo": -0.31855593509970037,
+    "w1_ci_hi": -0.036768029014703225,
+    "w2_n_tested": 12236.0,
+    "w2_n_tested_autosomal_X": 12212.0,
+    "w2_n_q05": 2.0,
+    "w2_n_q05_abs_gt1": 0.0,
+    "w2_n_q05_abs_gt05": 0.0,
+    "w2_n_q05_up": 1.0,
+    "w2_n_q05_down": 1.0,
+    "w2_n_tested_abs_gt1": 87.0,
+    "w2_n_tested_abs_gt05": 1128.0,
+    "w2_n_nan_p_set_to_1": 0.0
+   },
+   "seeds": {
+    "w1_mean": [
+     -0.15744550514100636,
+     -0.20999736798949914,
+     -0.20563841973445487,
+     -0.18802924776873156,
+     -0.14907288624455628,
+     -0.1830143699352603
+    ],
+    "w1_ci_lo": [
+     -0.21893180319346717,
+     -0.2938714480485086,
+     -0.29863518201774897,
+     -0.2759312112654642,
+     -0.2367593533769914,
+     -0.27441542841567107
+    ],
+    "w1_ci_hi": [
+     -0.09262480563446095,
+     -0.131175561381347,
+     -0.11646236146692594,
+     -0.10318686790379476,
+     -0.054475368713338225,
+     -0.09481271694229322
+    ],
+    "w2_n_q05": [
+     98,
+     132,
+     94,
+     108,
+     73,
+     103
+    ],
+    "w2_n_q05_abs_gt1": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "w2_n_q05_abs_gt05": [
+     6,
+     5,
+     4,
+     6,
+     4,
+     8
+    ],
+    "w1_mean_range": [
+     -0.20999736798949914,
+     -0.14907288624455628
+    ],
+    "w2_n_q05_range": [
+     73,
+     132
+    ]
+   },
+   "markers_y8": [
+    {
+     "line": "LoVo",
+     "gene_symbol": "RPS4Y1",
+     "line_cpm_matched": 91.53759812014769,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 182.67609535546256,
+     "effect": -7.5308179917427305,
+     "p_ttest": 1.7950097932296562e-22,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "DDX3Y",
+     "line_cpm_matched": 71.24668770310046,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 142.18274221625867,
+     "effect": -7.1850091636340805,
+     "p_ttest": 2.3295965795893673e-21,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "KDM5D",
+     "line_cpm_matched": 25.569289140400713,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 51.027097030145434,
+     "effect": -5.696528902413422,
+     "p_ttest": 4.0737600949760124e-19,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "UTY",
+     "line_cpm_matched": 53.126539098687815,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 106.02144825298313,
+     "effect": -6.70297135565783,
+     "p_ttest": 9.865443747424476e-21,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "EIF1AY",
+     "line_cpm_matched": 14.829730698945545,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 29.59480426502626,
+     "effect": -4.938857972434578,
+     "p_ttest": 3.6236586984103094e-18,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "ZFY",
+     "line_cpm_matched": 17.02334263592362,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 33.97246406385911,
+     "effect": -5.064889673490029,
+     "p_ttest": 4.4600966351606356e-17,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "USP9Y",
+     "line_cpm_matched": 47.91671074836488,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 95.62450623075512,
+     "effect": -6.608559449693848,
+     "p_ttest": 3.5064686700593045e-20,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "NLGN4Y",
+     "line_cpm_matched": 0.9825553467714305,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 1.9608267848938816,
+     "effect": -1.6276453601207208,
+     "p_ttest": 6.541062570941824e-08,
+     "plates": 14
+    }
+   ],
+   "W1_genes": [
+    {
+     "line": "LoVo",
+     "gene_symbol": "PRKY",
+     "ensembl_id": "ENSG00000099725",
+     "token_id": 2110,
+     "arm": "Yp",
+     "line_cpm_matched": 70.6297343458254,
+     "effect": -0.12430470377799005,
+     "p": 0.14896640451472357,
+     "q": 0.6085629377262213,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "TXLNGY",
+     "ensembl_id": "ENSG00000131002",
+     "token_id": 6374,
+     "arm": "Yq",
+     "line_cpm_matched": 46.477152914723014,
+     "effect": -0.12499775942051085,
+     "p": 0.06125535635989155,
+     "q": 0.4560245173289007,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "TTTY14",
+     "ensembl_id": "ENSG00000176728",
+     "token_id": 14120,
+     "arm": "Yq",
+     "line_cpm_matched": 14.852580823289067,
+     "effect": -0.33656639627647106,
+     "p": 0.014127971857230226,
+     "q": 0.2650615290765352,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "LINC00278",
+     "ensembl_id": "ENSG00000231535",
+     "token_id": 30123,
+     "arm": "Yp",
+     "line_cpm_matched": 42.11277916511038,
+     "effect": -0.0653656880141085,
+     "p": 0.2979489896202986,
+     "q": 0.7487653155562817,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "ZNF736P9Y",
+     "ensembl_id": "ENSG00000239893",
+     "token_id": 35246,
+     "arm": "Yp",
+     "line_cpm_matched": 70.99533633532174,
+     "effect": 0.13667193337793862,
+     "p": 0.18008411543416653,
+     "q": 0.6398623876398652,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "ANOS2P",
+     "ensembl_id": "ENSG00000241859",
+     "token_id": 36043,
+     "arm": "Yq",
+     "line_cpm_matched": 20.93071389866582,
+     "effect": -0.46444084426033655,
+     "p": 0.004946349596348587,
+     "q": 0.16892478034627642,
+     "plates": 14
+    },
+    {
+     "line": "LoVo",
+     "gene_symbol": "TXLNGY-1",
+     "ensembl_id": "ENSG00000291033",
+     "token_id": 62436,
+     "arm": "Yq",
+     "line_cpm_matched": 23.444227576453205,
+     "effect": -0.12311507761556581,
+     "p": 0.32149111795543317,
+     "q": 0.762897900089826,
+     "plates": 14
+    }
+   ]
+  },
+  "NCI-H460": {
+   "cell_line_id": "CVCL_0459",
+   "vehicle_cells": 126345,
+   "cells_ge_2000": 39212,
+   "y_zero_ge_2000": 3205,
+   "y_positive_ge_2000": 36007,
+   "plates_kept": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "n_plates_kept": 12,
+   "plates_dropped": [
+    3,
+    7
+   ],
+   "matched_per_group": 3139,
+   "matched_cells_total": 6278,
+   "matched_per_group_all_plates_before_drop": 3205,
+   "n_tested": 12014,
+   "n_nan_p_set_to_1": 0,
+   "W1": {
+    "n_genes": 8,
+    "mean": -0.1923391347083182,
+    "ci_lo": -0.2951936662463058,
+    "ci_hi": -0.09461178966294101
+   },
+   "W1_controls": {
+    "means": [
+     0.13873759612175418,
+     0.057367639456875445,
+     -0.16331088841019198,
+     -0.10557820105338388,
+     0.03620031573534541,
+     0.09360038656646623,
+     0.14555129037585968,
+     0.13636235315034054,
+     0.18070684691809755,
+     -0.024309139769006293,
+     -0.038963353671791115,
+     0.1365837482240731,
+     -0.0672244708955352,
+     0.06236549300839524,
+     0.10111740994022093,
+     0.13427435059030937,
+     -0.06041780464696159,
+     0.11826598384798903,
+     0.04758842443213344,
+     0.03957644143220491
+    ],
+    "min": -0.16331088841019198,
+    "median": 0.05986656623263534,
+    "max": 0.18070684691809755,
+    "n_below_Y": 0,
+    "n_above_Y": 20
+   },
+   "W2": {
+    "n_tested": 12014,
+    "n_tested_autosomal_X": 11988,
+    "n_q05": 0,
+    "n_q05_abs_gt1": 0,
+    "n_q05_abs_gt05": 0,
+    "n_q05_up": 0,
+    "n_q05_down": 0,
+    "n_tested_abs_gt1": 12,
+    "n_tested_abs_gt05": 481,
+    "n_nan_p_set_to_1": 0
+   },
+   "W2_controls": {
+    "n_q05": [
+     32,
+     62,
+     41,
+     107,
+     0,
+     232,
+     343,
+     0,
+     138,
+     6,
+     13,
+     93,
+     1,
+     114,
+     80,
+     13,
+     218,
+     170,
+     5,
+     245
+    ],
+    "min": 0,
+    "median": 71.0,
+    "max": 343
+   },
+   "W2_overlap_with_controls": {
+    "plates": 12,
+    "matched_per_group": 3139,
+    "n_tested": 12014,
+    "n_tested_autosomal_X": 11988,
+    "n_q05": 0,
+    "n_q05_abs_gt1": 0,
+    "n_q05_abs_gt05": 0,
+    "n_q05_up": 0,
+    "n_q05_down": 0,
+    "n_tested_abs_gt1": 12,
+    "n_tested_abs_gt05": 481,
+    "n_nan_p_set_to_1": 0,
+    "control_n_q05_min": 0,
+    "control_n_q05_median": 71.0,
+    "control_n_q05_max": 343,
+    "n_q05_also_in_LoVo_W2": 0.0,
+    "n_q05_also_in_NCI-H460_W2": null,
+    "n_q05_also_in_own_control_groupings": 0,
+    "n_q05_also_in_any_of_60_control_groupings": 0,
+    "n_q05_also_in_control_lines_or_groupings": 0,
+    "n_q05_in_none_of_them": 0,
+    "n_q05_also_in_A549_W2": 0.0
+   },
+   "W4_arms_reported": 41,
+   "W4_flagged": [
+    {
+     "arm": "6p",
+     "mean_Y": 0.05169201114683312,
+     "ci_lo_Y": 0.02263059819995407,
+     "ci_hi_Y": 0.08702815884314104,
+     "control_min": -0.05492387640391214,
+     "control_max": 0.03559029304627639
+    },
+    {
+     "arm": "7p",
+     "mean_Y": 0.02478112358979269,
+     "ci_lo_Y": 0.005962253447131193,
+     "ci_hi_Y": 0.044945460467980085,
+     "control_min": -0.033521315705317405,
+     "control_max": 0.016535402550860452
+    },
+    {
+     "arm": "20q",
+     "mean_Y": 0.044121079202654206,
+     "ci_lo_Y": 0.011927126257809652,
+     "ci_hi_Y": 0.07780566696316486,
+     "control_min": -0.050234763343795556,
+     "control_max": 0.029116885668184753
+    },
+    {
+     "arm": "22q",
+     "mean_Y": 0.03171859976414792,
+     "ci_lo_Y": 0.009920301669307265,
+     "ci_hi_Y": 0.052976990885703,
+     "control_min": -0.051109818588734014,
+     "control_max": 0.02288491590261412
+    }
+   ],
+   "W5": [
+    {
+     "group": "Y-zero",
+     "cells": 3139,
+     "n_G1": 2125,
+     "n_S": 161,
+     "n_G2M": 853,
+     "share_G1": 0.67696718700223,
+     "share_S": 0.05129021981522778,
+     "share_G2M": 0.27174259318254224
+    },
+    {
+     "group": "Y-positive",
+     "cells": 3139,
+     "n_G1": 2194,
+     "n_S": 186,
+     "n_G2M": 759,
+     "share_G1": 0.6989487097801848,
+     "share_S": 0.05925453966231284,
+     "share_G2M": 0.24179675055750238
+    }
+   ],
+   "W7": {
+    "min_depth": 4000,
+    "min_matched_per_plate": 30,
+    "plates_kept": 0,
+    "matched_per_group": 0,
+    "run": false,
+    "reason_not_run": "fewer than 5 plates keep 30 matched cells per group",
+    "w1_n_genes": null,
+    "w1_mean": null,
+    "w1_ci_lo": null,
+    "w1_ci_hi": null,
+    "w2_n_tested": null,
+    "w2_n_tested_autosomal_X": null,
+    "w2_n_q05": null,
+    "w2_n_q05_abs_gt1": null,
+    "w2_n_q05_abs_gt05": null,
+    "w2_n_q05_up": null,
+    "w2_n_q05_down": null,
+    "w2_n_tested_abs_gt1": null,
+    "w2_n_tested_abs_gt05": null,
+    "w2_n_nan_p_set_to_1": null
+   },
+   "seeds": {
+    "w1_mean": [
+     -0.1923391347083182,
+     -0.13804378686772562,
+     -0.16504348280485787,
+     -0.15811761047853048,
+     -0.1340795195620417,
+     -0.15117871070150024
+    ],
+    "w1_ci_lo": [
+     -0.2951936662463058,
+     -0.23390128987035844,
+     -0.27544968960983673,
+     -0.3064521299862662,
+     -0.24545401760885108,
+     -0.3124507820215071
+    ],
+    "w1_ci_hi": [
+     -0.09461178966294101,
+     -0.05300420934445948,
+     -0.051171764155891815,
+     -0.013082670752630851,
+     -0.020683309986238997,
+     -0.00039994719434425304
+    ],
+    "w2_n_q05": [
+     0,
+     0,
+     3,
+     1,
+     0,
+     0
+    ],
+    "w2_n_q05_abs_gt1": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "w2_n_q05_abs_gt05": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "w1_mean_range": [
+     -0.1923391347083182,
+     -0.1340795195620417
+    ],
+    "w2_n_q05_range": [
+     0,
+     3
+    ]
+   },
+   "markers_y8": [
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "RPS4Y1",
+     "line_cpm_matched": 106.47109647632949,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 212.3158716030573,
+     "effect": -7.736335257726165,
+     "p_ttest": 1.5108360047607587e-19,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "DDX3Y",
+     "line_cpm_matched": 127.7653157715954,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 254.77904592366875,
+     "effect": -7.958676993377112,
+     "p_ttest": 1.0654484915744875e-15,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "KDM5D",
+     "line_cpm_matched": 30.347450253133438,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 60.51638016949418,
+     "effect": -5.825206345543744,
+     "p_ttest": 1.6985788053115842e-13,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "UTY",
+     "line_cpm_matched": 181.1283743049414,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 361.1912522301113,
+     "effect": -8.445434479360658,
+     "p_ttest": 1.9055255035913239e-19,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "EIF1AY",
+     "line_cpm_matched": 16.2575626356072,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 32.41948937651474,
+     "effect": -5.071131510112147,
+     "p_ttest": 2.8238028993646263e-15,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "ZFY",
+     "line_cpm_matched": 23.206873722984394,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 46.27723189431907,
+     "effect": -5.462980466995552,
+     "p_ttest": 3.4063789188985256e-14,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "USP9Y",
+     "line_cpm_matched": 32.19634953326132,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 64.20330249074487,
+     "effect": -5.949561338827112,
+     "p_ttest": 2.3298781535571172e-15,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "NLGN4Y",
+     "line_cpm_matched": 80.71401684972045,
+     "cpm_yzero_pooled": 0.0,
+     "cpm_ypositive_pooled": 160.9532296104614,
+     "effect": -7.261012759894025,
+     "p_ttest": 2.3941632241330656e-15,
+     "plates": 12
+    }
+   ],
+   "W1_genes": [
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "PRKY",
+     "ensembl_id": "ENSG00000099725",
+     "token_id": 2110,
+     "arm": "Yp",
+     "line_cpm_matched": 193.30560749474913,
+     "effect": -0.10421857226077175,
+     "p": 0.055245691821151265,
+     "q": 0.7290371315278644,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "TXLNGY",
+     "ensembl_id": "ENSG00000131002",
+     "token_id": 6374,
+     "arm": "Yq",
+     "line_cpm_matched": 57.18836738878297,
+     "effect": -0.1219624482273931,
+     "p": 0.46978525666152704,
+     "q": 0.9145080928510928,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "TTTY14",
+     "ensembl_id": "ENSG00000176728",
+     "token_id": 14120,
+     "arm": "Yq",
+     "line_cpm_matched": 47.6250952501905,
+     "effect": -0.42508813921174143,
+     "p": 0.0022329515633984294,
+     "q": 0.41940437248665585,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "TTTY10",
+     "ensembl_id": "ENSG00000229236",
+     "token_id": 28550,
+     "arm": "Yq",
+     "line_cpm_matched": 10.455844204861101,
+     "effect": -0.39432468681108884,
+     "p": 0.3850300387840605,
+     "q": 0.8999039253983384,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "LINC00278",
+     "ensembl_id": "ENSG00000231535",
+     "token_id": 30123,
+     "arm": "Yp",
+     "line_cpm_matched": 12.240988337398361,
+     "effect": -0.4431724081500403,
+     "p": 0.1564128761040197,
+     "q": 0.8107543201570355,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "ZNF736P9Y",
+     "ensembl_id": "ENSG00000239893",
+     "token_id": 35246,
+     "arm": "Yp",
+     "line_cpm_matched": 33.59896278025488,
+     "effect": 0.4232401679881641,
+     "p": 0.013418213399650717,
+     "q": 0.6015164768037452,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "ENSG00000291032",
+     "ensembl_id": "ENSG00000291032",
+     "token_id": 62435,
+     "arm": "Yq",
+     "line_cpm_matched": 35.89414809351707,
+     "effect": -0.296463336993926,
+     "p": 0.026629823719191065,
+     "q": 0.679234598367808,
+     "plates": 12
+    },
+    {
+     "line": "NCI-H460",
+     "gene_symbol": "TXLNGY-1",
+     "ensembl_id": "ENSG00000291033",
+     "token_id": 62436,
+     "arm": "Yq",
+     "line_cpm_matched": 29.19985759650234,
+     "effect": -0.1767236539997482,
+     "p": 0.19068259498286846,
+     "q": 0.8345884276519363,
+     "plates": 12
+    }
+   ]
+  }
+ },
+ "gene_annotation": {
+  "genes": 62710,
+  "gtf_gene_records": 62754,
+  "genes_without_gtf_record": 17,
+  "gtf_chrom_mismatches": 0,
+  "genes_with_arm": 62602,
+  "centromere_bp": {
+   "1": 123400000,
+   "2": 93900000,
+   "3": 90900000,
+   "4": 50000000,
+   "5": 48800000,
+   "6": 59800000,
+   "7": 60100000,
+   "8": 45200000,
+   "9": 43000000,
+   "10": 39800000,
+   "11": 53400000,
+   "12": 35500000,
+   "13": 17700000,
+   "14": 17200000,
+   "15": 19000000,
+   "16": 36800000,
+   "17": 25100000,
+   "18": 18500000,
+   "19": 26200000,
+   "20": 28100000,
+   "21": 12000000,
+   "22": 15000000,
+   "X": 61000000,
+   "Y": 10400000
+  },
+  "y_genes_in_gene_chrom": 553
+ },
+ "W6": [
+  {
+   "pair": "A549 vs LoVo",
+   "added_beyond_plan": false,
+   "n_W2_first": 256.0,
+   "n_W2_second": 98.0,
+   "n_overlap": 6,
+   "n_overlap_same_sign": 3,
+   "n_tested_both": 10736.0,
+   "spearman_rho": 0.009565127528690152,
+   "spearman_p": 0.3216881153455924
+  },
+  {
+   "pair": "A549 vs NCI-H460",
+   "added_beyond_plan": false,
+   "n_W2_first": 256.0,
+   "n_W2_second": 0.0,
+   "n_overlap": 0,
+   "n_overlap_same_sign": 0,
+   "n_tested_both": 10908.0,
+   "spearman_rho": 0.002229423352308086,
+   "spearman_p": 0.8159030169617719
+  },
+  {
+   "pair": "LoVo vs NCI-H460",
+   "added_beyond_plan": true,
+   "n_W2_first": 98.0,
+   "n_W2_second": 0.0,
+   "n_overlap": 0,
+   "n_overlap_same_sign": 0,
+   "n_tested_both": 10679.0,
+   "spearman_rho": 0.06306774930934327,
+   "spearman_p": 6.886666670614255e-11
+  },
+  {
+   "pair": "all three lines",
+   "added_beyond_plan": true,
+   "n_W2_first": null,
+   "n_W2_second": null,
+   "n_overlap": 0,
+   "n_overlap_same_sign": 0,
+   "n_tested_both": null,
+   "spearman_rho": null,
+   "spearman_p": null
+  }
+ ],
+ "reading_rule": {
+  "statement": "A549's Y-zero cells include a population with lower Y expression across the chromosome",
+  "a549_w1_mean": -2.446494744196239,
+  "a549_w1_ci": [
+   -2.669153705844181,
+   -2.2364376484666346
+  ],
+  "cond1_negative_and_interval_excludes_zero": true,
+  "control_line_w1_means": {
+   "LoVo": -0.15744550514100636,
+   "NCI-H460": -0.1923391347083182
+  },
+  "cond2_below_both_control_lines": true,
+  "a549_control_groupings_w1_range": [
+   -0.2018058351990539,
+   0.23855298486654614
+  ],
+  "cond3_outside_range_of_20_control_groupings": true,
+  "met": true
+ },
+ "software": {
+  "python": "3.12.11",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "statsmodels": "0.15.0",
+  "pyarrow": "26.0.1"
+ }
+}

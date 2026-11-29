@@ -23,7 +23,7 @@ def command(*args, cwd=ROOT):
 def verify():
     for script in ("verification/check_links.py", "verification/verify_results.py", "verification/source_replay/part_a/scripts/verify.py",
                    "verification/source_replay/part_b/verify.py", "verification/source_replay/l1000/verify.py",
-                   "verification/source_replay/power/replay_data/replay_s3.py"):
+                   "verification/source_replay/power/replay_data/replay_s3.py", "verification/source_replay/part_c/verify.py"):
         command(sys.executable, "-B", ROOT / script)
     from collections import Counter
     fields = {"source", "source_file", "row_source", "col_source", "source_line", "source_column"}
@@ -61,7 +61,7 @@ def environment(work, name, version, requirements):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    stages = ("verify", "paper", "fellowship", "part-a", "part-b", "transfer", "claims", "l1000", "power", "paper-from-run", "follow-up", "all")
+    stages = ("verify", "paper", "fellowship", "part-a", "part-b", "part-c", "part-c-note", "transfer", "claims", "l1000", "power", "paper-from-run", "follow-up", "all")
     parser.add_argument("stage", choices=stages)
     parser.add_argument("--work", type=Path, help="Data, environments and results directory outside the checkout")
     parser.add_argument("--workers", type=int, default=4, help="Parallel workers for the fellowship, LINCS and power runs")
@@ -75,7 +75,7 @@ def main():
         parser.error("The power simulation supports 1–8 workers.")
     work = args.work.expanduser().resolve()
     work.mkdir(parents=True, exist_ok=True)
-    selected = ("fellowship", "part-b", "part-a", "transfer", "claims", "l1000", "power", "paper-from-run", "verify") if args.stage == "all" else (args.stage,)
+    selected = ("fellowship", "part-b", "part-a", "part-c", "transfer", "claims", "l1000", "power", "paper-from-run", "part-c-note", "verify") if args.stage == "all" else (args.stage,)
     for stage in selected:
         print(f"Starting {stage}", flush=True)
         if stage == "verify":
@@ -108,6 +108,13 @@ def main():
                 command(py, ROOT / "analysis/part_a/run.py", "--work", work, "--stage", step)
             else:
                 command(py, ROOT / "analysis/marker_stability/reproduce.py", "--work", work)
+        elif stage == "part-c":
+            py = environment(work, stage, "3.12.11", "analysis/part_c/requirements.txt")
+            command(py, ROOT / "analysis/part_c/run.py", "--work", work)
+        elif stage == "part-c-note":
+            py = environment(work, "plots", "3.12.11", "manuscript/requirements.txt")
+            tables = ["--inputs", work / "results"] if (work / "results/part_c").is_dir() else []    # else the released tables
+            command(py, ROOT / "analysis/part_c/note/build.py", "--out", work / stage, *tables)
         else:
             py = environment(work, "lincs", "3.13.12", "analysis/lincs/requirements.txt")
             script = "analysis/lincs/reproduce.py" if stage == "part-b" else "verification/source_replay/power/run.py"

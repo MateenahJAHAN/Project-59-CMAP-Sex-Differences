@@ -1,0 +1,93 @@
+{
+ "seed": 20261127,
+ "lines": [
+  "A549",
+  "LoVo",
+  "NCI-H460"
+ ],
+ "notes": [],
+ "tmsb4y": [
+  {
+   "line": "A549",
+   "n_cells": 60135,
+   "cells_without_UMI_of_8_genes": 31130,
+   "of_those_with_TMSB4Y_UMI": 5,
+   "share": 0.00016061676839062,
+   "zero_share_8_genes": 0.5176685790305147,
+   "zero_share_9_genes": 0.5175854327762535,
+   "TMSB4Y_share_of_9_gene_UMIs": 0.0005043462733738124
+  },
+  {
+   "line": "LoVo",
+   "n_cells": 67833,
+   "cells_without_UMI_of_8_genes": 28442,
+   "of_those_with_TMSB4Y_UMI": 35,
+   "share": 0.0012305745024963084,
+   "zero_share_8_genes": 0.4192944437073401,
+   "zero_share_9_genes": 0.4187784706558755,
+   "TMSB4Y_share_of_9_gene_UMIs": 0.0019725074525922537
+  },
+  {
+   "line": "NCI-H460",
+   "n_cells": 126345,
+   "cells_without_UMI_of_8_genes": 26671,
+   "of_those_with_TMSB4Y_UMI": 17,
+   "share": 0.0006373964230812493,
+   "zero_share_8_genes": 0.21109660057778307,
+   "zero_share_9_genes": 0.21096204835965016,
+   "TMSB4Y_share_of_9_gene_UMIs": 0.00037061391049064696
+  }
+ ],
+ "tmsb4y_rule": {
+  "threshold_share": 0.01,
+  "re_extract_for_all_lines": false
+ },
+ "m9_overall": [
+  {
+   "line": "A549",
+   "depth_bin": "all",
+   "n_cells": 60135,
+   "y_zero_share": 0.5176685790305147,
+   "control_zero_share_median": 0.39035503450569553,
+   "control_p05": 0.3740176270059034,
+   "control_p95": 0.4144400099775505,
+   "control_min": 0.36883678390288516,
+   "control_max": 0.4354535628169951,
+   "ratio_y_to_control_median": 1.3261480787253983,
+   "share_of_control_sets_at_or_above_y": 0.0,
+   "y_sum_cpm": 587.7743459440212,
+   "control_sum_cpm_median": 583.7878087505451
+  },
+  {
+   "line": "LoVo",
+   "depth_bin": "all",
+   "n_cells": 67833,
+   "y_zero_share": 0.4192944437073401,
+   "control_zero_share_median": 0.408753851370277,
+   "control_p05": 0.39097268291244675,
+   "control_p95": 0.42850898530213904,
+   "control_min": 0.38686185190099215,
+   "control_max": 0.4535992805861454,
+   "ratio_y_to_control_median": 1.0257871388898907,
+   "share_of_control_sets_at_or_above_y": 0.19,
+   "y_sum_cpm": 467.88230178633046,
+   "control_sum_cpm_median": 464.9128421673283
+  },
+  {
+   "line": "NCI-H460",
+   "depth_bin": "all",
+   "n_cells": 126345,
+   "y_zero_share": 0.21109660057778307,
+   "control_zero_share_median": 0.21537061221259252,
+   "control_p05": 0.19774427163718392,
+   "control_p95": 0.2553104594562507,
+   "control_min": 0.18667933040484389,
+   "control_max": 0.2765127230994499,
+   "ratio_y_to_control_median": 0.9801550843408916,
+   "share_of_control_sets_at_or_above_y": 0.61,
+   "y_sum_cpm": 1084.0478820356486,
+   "control_sum_cpm_median": 1073.6629901095293
+  }
+ ],
+ "checks": "depth and the 8-gene Y sum of every cell equal the per-cell marker table"
+}

@@ -1,0 +1,8 @@
+tissue	n_group0	n_group1	kept
+Central Nervous System	1	2	False
+Esophagus	0	3	False
+Haematopoietic and Lymphoid	6	2	True
+Large Intestine	4	5	True
+Lung	0	4	False
+Pancreas	1	1	False
+Skin	2	0	False

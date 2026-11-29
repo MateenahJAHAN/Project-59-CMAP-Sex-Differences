@@ -1,0 +1,50 @@
+{
+ "A549": {
+  "par1_genes_tested": 18,
+  "par1_q05": 9,
+  "par1_negative": 18,
+  "par1_mean_effect": -0.6094420333333335,
+  "par1_median_effect": -0.6698835000000001,
+  "par2_genes_tested": 1,
+  "par_genes_tested": 19,
+  "par_q05": 9,
+  "other_genes_tested": 11883,
+  "other_mean_effect": -0.008943340690945047,
+  "other_effect_p05": -0.3539872,
+  "other_effect_p95": 0.3169768,
+  "other_effect_p01": -0.60517608,
+  "other_effect_p99": 0.5242072400000005
+ },
+ "LoVo": {
+  "par1_genes_tested": 14,
+  "par1_q05": 0,
+  "par1_negative": 7,
+  "par1_mean_effect": 0.0019399213571428548,
+  "par1_median_effect": 0.0031745545,
+  "par2_genes_tested": 1,
+  "par_genes_tested": 15,
+  "par_q05": 0,
+  "other_genes_tested": 12200,
+  "other_mean_effect": -0.0022493669338524585,
+  "other_effect_p05": -0.2242108,
+  "other_effect_p95": 0.21712654999999992,
+  "other_effect_p01": -0.37566283,
+  "other_effect_p99": 0.3638048100000002
+ },
+ "NCI-H460": {
+  "par1_genes_tested": 19,
+  "par1_q05": 0,
+  "par1_negative": 9,
+  "par1_mean_effect": -0.009412704736842104,
+  "par1_median_effect": 0.00412515,
+  "par2_genes_tested": 1,
+  "par_genes_tested": 20,
+  "par_q05": 0,
+  "other_genes_tested": 11968,
+  "other_mean_effect": 0.006153993121636865,
+  "other_effect_p05": -0.33981085,
+  "other_effect_p95": 0.3733568999999999,
+  "other_effect_p01": -0.59552993,
+  "other_effect_p99": 0.62531455
+ }
+}
